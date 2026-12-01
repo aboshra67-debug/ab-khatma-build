@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "status": "quarantine_not_for_playback",
+  "sources": [
+    {
+      "id": "1-1000-abd-albaset-abd-alsamad----reeding-quran-____telawat--khashe3ah---7afla",
+      "reader": "عبد الباسط عبد الصمد",
+      "error": "fetch failed"
+    }
+  ],
+  "candidates": [],
+  "limitations": [
+    "No playback, rights or acoustic duplicates verified."
+  ]
+}
