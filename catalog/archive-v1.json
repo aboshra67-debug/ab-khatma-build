@@ -1,0 +1,2826 @@
+{
+  "schema": 1,
+  "source": "Internet Archive",
+  "recordings": [
+    {
+      "key": "ia-cce51a445865c5db39a08ed340690422db28679e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "آل عمران من الاية 169 الى الاية 175 والطارق والفجر الجامع الأموي دمشق تلاوة ناقصة",
+      "item": "Alminshawy005",
+      "file": "Al.Imran.From.169.To.175.Tarek.Fajr.Al.Amoy.Demashk.mp3",
+      "sha1": "cce51a445865c5db39a08ed340690422db28679e",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-0e571cf64ce9bcf485a17d73a8fb124dc6b74cbc",
+      "reader": "محمد صديق المنشاوي",
+      "title": "آل عمران من الاية 169 الى الاية 175 والطـارق والفجر والعلق والفاتحة مع تتمة للتسجيل سوريا",
+      "item": "Alminshawy005",
+      "file": "Al.Imran.From.169.To.175.Tarek.Fajr.Alak.Fateha.mp3",
+      "sha1": "0e571cf64ce9bcf485a17d73a8fb124dc6b74cbc",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-9ca5788f13cb6c45a96ce1f458839ac53b710972",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الصف كاملة والعلق أولها والقارعة والنصر بجودة عالية الاموى بدمشق",
+      "item": "Alminshawy005",
+      "file": "Al.Saf.Complete.Alak.The.Start.Karea.Nasr.Al.Amoy.Demashk.High.Quality.mp3",
+      "sha1": "9ca5788f13cb6c45a96ce1f458839ac53b710972",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-e4b9032c5b91cfc4ff123adc26e8530705e5f7a3",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الصف كاملة والعلق أولها والقارعة النصر الجامع الاموى",
+      "item": "Alminshawy005",
+      "file": "Al.Saf.Complete.Alak.The.Start.Karea.Nasr.Al.Amoy.Demashk.mp3",
+      "sha1": "e4b9032c5b91cfc4ff123adc26e8530705e5f7a3",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-e6f1983433754db25b6c6ad9981b1540914da648",
+      "reader": "محمد صديق المنشاوي",
+      "title": "العلق و القارعة و النصر نادر من المسجد الاموى سنة 1958",
+      "item": "Alminshawy005",
+      "file": "Alak.Karea.Nasr.Nader.Al.Amoy.Demashk.1958.mp3",
+      "sha1": "e6f1983433754db25b6c6ad9981b1540914da648",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-e88ce9499891df0e3c6f606859804bd4ff1e17ba",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الفاتحة من الأموي",
+      "item": "Alminshawy005",
+      "file": "Fateha.Al.Amoy.Demashk.mp3",
+      "sha1": "e88ce9499891df0e3c6f606859804bd4ff1e17ba",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-60cc8238951c9a871d0dfd4a92d3d1d29e8bf771",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والعلق",
+      "item": "Alminshawy005",
+      "file": "Hashr.From.18.To.The.End.Alak.mp3",
+      "sha1": "60cc8238951c9a871d0dfd4a92d3d1d29e8bf771",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-59f46d75769729d36bd8f1930a11e6e2aa7f0be5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها و الفجر و العلق و التكاثر لالا مصطفى باشا بدمشق 1958",
+      "item": "Alminshawy005",
+      "file": "Hashr.From.18.To.The.End.Fajr.Alak.Takasor.Lala.Mostafa.Basha.Demashk.1958.mp3",
+      "sha1": "59f46d75769729d36bd8f1930a11e6e2aa7f0be5",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-b0a324bab4ef637be8f2ce6e766d93e6ff794d6f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والطارق والفجر والفاتحة وأول البقرة الجامع الأموي دمشق",
+      "item": "Alminshawy005",
+      "file": "Hashr.From.18.To.The.End.Tarek.Fajr.Fateha.Bakara.The.Start.Al.Amoy.Demashk.mp3",
+      "sha1": "b0a324bab4ef637be8f2ce6e766d93e6ff794d6f",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-eae8c797686baece48704462710d0b3c53830b4a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والطارق والفجر والفاتحة وأول البقرة لالا مصطفى باشا",
+      "item": "Alminshawy005",
+      "file": "Hashr.From.18.To.The.End.Tarek.Fajr.Fateha.Bakara.The.Start.Lala.Mostafa.Basha.mp3",
+      "sha1": "eae8c797686baece48704462710d0b3c53830b4a",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-77510ae0cda60e5a34cf97e936766dc8e91b1fd9",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الانفطار من الاية 6 الى آخرها والطارق والفجر والفاتحة وأول البقرة وآخرها من الجامع الاموى الكبير مع المقدمة",
+      "item": "Alminshawy005",
+      "file": "Infetar.From.6.To.The.End.Tarek.Fajr.Fateha.Bakara.The.Start.And.The.End..With.Mokadema.Al.Amoy.Demashk.mp3",
+      "sha1": "77510ae0cda60e5a34cf97e936766dc8e91b1fd9",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-0a22c1fe87188340e48436ab67f6cf97c53f219b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الإنفطار من الاية 6 الى آخرها و الطارق و الفجر و الفاتحة وأول البقرة وآخرها الجامع الأموي دمشق",
+      "item": "Alminshawy005",
+      "file": "Infetar.From.6.To.The.End.Tarek.Fajr.Fateha.Bakara.The.Start.And.The.End.Al.Amoy.Demashk.mp3",
+      "sha1": "0a22c1fe87188340e48436ab67f6cf97c53f219b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-ae11a6c48e6f4685678cd9d7deb7d77a54ce48e3",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الاسراء من الاية 70 الى الاية 87 من المسجد الاموى سنة 1958 وهى تلاوة نادرة مع المقدمة",
+      "item": "Alminshawy005",
+      "file": "Israa.From.70.To.87.Al.Amoy.1958.Nader.With.Mokadema.mp3",
+      "sha1": "ae11a6c48e6f4685678cd9d7deb7d77a54ce48e3",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-518495f5ac4281e65e29c6b0cb1af3ae3c0f2dec",
+      "reader": "محمد صديق المنشاوي",
+      "title": "لقمان من الاية 8 الى الاية 15",
+      "item": "Alminshawy005",
+      "file": "Lokman.From.8.To.15.mp3",
+      "sha1": "518495f5ac4281e65e29c6b0cb1af3ae3c0f2dec",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-4cfbf4b877b30c13f5e943e56bfa7acfe7419d05",
+      "reader": "محمد صديق المنشاوي",
+      "title": "المؤمنون من أولها الى الاية 22 والفجر والبلد والعلق لالا مصطفى باشا_دمشق_1958",
+      "item": "Alminshawy005",
+      "file": "Momenoon.From.1.To.22.Fajr.Balad.Alak.Lala.Mostafa.Basha.Demashk.1958.mp3",
+      "sha1": "4cfbf4b877b30c13f5e943e56bfa7acfe7419d05",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-e2128c9df2cd3f77e2a76d7b4a861b277657ce9b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "المؤمنون من الاية 84 الى آخرها والرحمن من اولها الى الاية 16",
+      "item": "Alminshawy005",
+      "file": "Momenoon.From.84.To.The.End.Rahman.From.1.To.16.mp3",
+      "sha1": "e2128c9df2cd3f77e2a76d7b4a861b277657ce9b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-01143daf39bd691c0392b1bf259488b8721f71a1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "القصص من الاية 68 الى آخرها",
+      "item": "Alminshawy005",
+      "file": "Qasas.From.68.To.The.End.mp3",
+      "sha1": "01143daf39bd691c0392b1bf259488b8721f71a1",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-e03aa52c312f52536ac93f38714025560a17aae0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 30 والضحى والشرح والفاتحة وأول البقرة",
+      "item": "Alminshawy005",
+      "file": "Room.From.17.To.30.Doha.Sharh.Fateha.Bakara.The.Start.mp3",
+      "sha1": "e03aa52c312f52536ac93f38714025560a17aae0",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-2d047c4f526d91a78b0d567aabbca68d6bfa47ab",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 40 الجامع الأموي دمشق1960",
+      "item": "Alminshawy005",
+      "file": "Room.From.17.To.40.Al.Amoy-1.1960-2.mp3",
+      "sha1": "2d047c4f526d91a78b0d567aabbca68d6bfa47ab",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-a6a8d69e190f8d412066388aea475facc51d608d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 40 الجامع الأموي دمشق1960",
+      "item": "Alminshawy005",
+      "file": "Room.From.17.To.40.Al.Amoy-1.1960-3.mp3",
+      "sha1": "a6a8d69e190f8d412066388aea475facc51d608d",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-c7d905853bc2bdcc6c5d551386637fa0ab686936",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 40 الجامع الأموي دمشق",
+      "item": "Alminshawy005",
+      "file": "Room.From.17.To.40.Al.Amoy-1.mp3",
+      "sha1": "c7d905853bc2bdcc6c5d551386637fa0ab686936",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-894950a7639214e52194469caac2ab90f1bcfca6",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الشعراء من الاية 72 الى الاية 89 والفجر والعلق والقارعة والهمزة والاخلاص الجامع الأموي دمشق نسخة الاخ شفيق",
+      "item": "Alminshawy005",
+      "file": "Shoaraa.From.72.To.89.Fajr.Alak.Karea.Homaza.Ikhlas.Al.Amoy.Demashk.mp3",
+      "sha1": "894950a7639214e52194469caac2ab90f1bcfca6",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-fe819c0b42b3f936901e5518450dfabcb1427f25",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الطور من الاية 17 الى الاية 49 والحديد من أولها الى الاية 6 الجامع الأموي دمشق",
+      "item": "Alminshawy005",
+      "file": "Toor.From.17.To.49.Hadeed.From.1.To.6.Al.Amoy.Demashk.mp3",
+      "sha1": "fe819c0b42b3f936901e5518450dfabcb1427f25",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-1c0dd25c45fcfd40db3915013d997fd2bdb4c64a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الواقعة من الاية 58 الى آخرها والحديد من أولها الى الاية 6 والعلق والفاتحة وأول البقرة مع المقدمة",
+      "item": "Alminshawy005",
+      "file": "Wakea.From.58.To.The.End.Hadeed.From.1.To.6.Alak.Fateha.Bakara.The.Start.With.Mokadema.mp3",
+      "sha1": "1c0dd25c45fcfd40db3915013d997fd2bdb4c64a",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-b7c443475d2f33bf45c23fae481f6bc56ade0ad2",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف من أولها الى الاية 27",
+      "item": "Alminshawy005",
+      "file": "Yosef.From.1.To.27.mp3",
+      "sha1": "b7c443475d2f33bf45c23fae481f6bc56ade0ad2",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-243c40deb2600fb8a50221d26f77e4b747db0b2b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف لالا مصطفى باشا",
+      "item": "Alminshawy005",
+      "file": "Yosef.From.Lala.Mostafa.Basha.mp3",
+      "sha1": "243c40deb2600fb8a50221d26f77e4b747db0b2b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy005"
+    },
+    {
+      "key": "ia-88c91a61017b8f89f86cbee777e8b4cc964b456c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الأنفال من أولها الى الاية 28",
+      "item": "Alminshawy008",
+      "file": "Al.Anfal.From.1.To.28.mp3",
+      "sha1": "88c91a61017b8f89f86cbee777e8b4cc964b456c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-23cd5e4b99b9d0525e9a563fb88ea82dcaa4ea60",
+      "reader": "محمد صديق المنشاوي",
+      "title": "العنكبوت من الاية 45 الى آخرها والروم من أولها الى الاية 5",
+      "item": "Alminshawy008",
+      "file": "Al.Ankabot.From.45.To.End.Al.Room.From.1.To.5.mp3",
+      "sha1": "23cd5e4b99b9d0525e9a563fb88ea82dcaa4ea60",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-bbde37d38acc784345eb9119acd8cccfb98a7699",
+      "reader": "محمد صديق المنشاوي",
+      "title": "ال عمران من الاية 95 الى الاية 104",
+      "item": "Alminshawy008",
+      "file": "Al.Imran.From.95.To.104.mp3",
+      "sha1": "bbde37d38acc784345eb9119acd8cccfb98a7699",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-a72b1e8d22da434e8fd9295702a3d8421a2ed61a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الانسان كاملة",
+      "item": "Alminshawy008",
+      "file": "Al.Insan.Complete.mp3",
+      "sha1": "a72b1e8d22da434e8fd9295702a3d8421a2ed61a",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-c581cd802ec5bdea3fab1a436d6bb749fa16af33",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الصف والجمعة كاملتين",
+      "item": "Alminshawy008",
+      "file": "Al.Saf.And.Al.Goma.Complete.mp3",
+      "sha1": "c581cd802ec5bdea3fab1a436d6bb749fa16af33",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-ae41b7589e2a1952bac20b1b855bd7ba4aefe1f0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الصف كاملة",
+      "item": "Alminshawy008",
+      "file": "Al.Saf.Complete.mp3",
+      "sha1": "ae41b7589e2a1952bac20b1b855bd7ba4aefe1f0",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-977653000d13e797c910090085d77e346be68555",
+      "reader": "محمد صديق المنشاوي",
+      "title": "البقرة من الاية 284 الى آخرها وأول آل عمران",
+      "item": "Alminshawy008",
+      "file": "Bakara.From.284.To.The.End.Al.Imran.From.Start.mp3",
+      "sha1": "977653000d13e797c910090085d77e346be68555",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-0b8a40a5e290e54e07505e17a4e74fdf1ee082eb",
+      "reader": "محمد صديق المنشاوي",
+      "title": "فصلت من الاية 30 الى الاية 46 والحجرات من الاية 13 الى آخرها وق من أولها الى الاية 22",
+      "item": "Alminshawy008",
+      "file": "Foselat.From.30.To.46.Hojorat.From.13.To.End.Kaf.From.1.To.22.mp3",
+      "sha1": "0b8a40a5e290e54e07505e17a4e74fdf1ee082eb",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-981e274875521de42dc0c98849355e114dc2a481",
+      "reader": "محمد صديق المنشاوي",
+      "title": "فصلت من الاية 30 الى الاية 46",
+      "item": "Alminshawy008",
+      "file": "Foselat.From.30.To.46.mp3",
+      "sha1": "981e274875521de42dc0c98849355e114dc2a481",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-36d2d4028902316eefc2d693b244d0afdeb2b898",
+      "reader": "محمد صديق المنشاوي",
+      "title": "غافر من الاية 39 الى الاية 68",
+      "item": "Alminshawy008",
+      "file": "Ghafer.From.39.To.68.mp3",
+      "sha1": "36d2d4028902316eefc2d693b244d0afdeb2b898",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-1a1c2b5e1bbc3acf98afa128302d0fd1bc68ae3e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحديد من الاية 7 الى آخرها",
+      "item": "Alminshawy008",
+      "file": "Hadeed.From.7.To.The.End.mp3",
+      "sha1": "1a1c2b5e1bbc3acf98afa128302d0fd1bc68ae3e",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-85a6800fb42d3bb5a2776bd595037ba54254326a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحج من الاية 23 الى الاية 40 ناقصة من أولها",
+      "item": "Alminshawy008",
+      "file": "Haj.From.23.To.40.Not.Complete.mp3",
+      "sha1": "85a6800fb42d3bb5a2776bd595037ba54254326a",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-ee432915a8d0a1a2b5d229b981cd36d6f83b849b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والعلق كاملة حفلة كاملة",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Alak.Complete.Hafla.mp3",
+      "sha1": "ee432915a8d0a1a2b5d229b981cd36d6f83b849b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-2a840d899c395d0b9459c2097ce62e13408a024c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والعلق كاملة",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Alak.Complete.mp3",
+      "sha1": "2a840d899c395d0b9459c2097ce62e13408a024c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-9333443b6a1457f9e39c2be764e766645cf26fa9",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والعلق والفاتحة وأول البقرة وآخرها الى الاية 285 حفلة كاملة",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Alak.Fateha.Bakara.The.Start.And.The.End.Till.285.Complete.Version.mp3",
+      "sha1": "9333443b6a1457f9e39c2be764e766645cf26fa9",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-2322e0cc4c1bde1fc0171d7a801c2fae6c5a1e8e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والعلق والفاتحة وأول البقرة وآخرها",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Alak.Fateha.Bakara.The.Start.And.The.End.mp3",
+      "sha1": "2322e0cc4c1bde1fc0171d7a801c2fae6c5a1e8e",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-448c383dc25bc7fb5d91e2b2f26677191bd53863",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى اخرها والفجر كاملة واول العلق والفاتحة واول البقرة",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Fajr.Complete.Alak.The.Start.Fateha.Bakara.The.Start.mp3",
+      "sha1": "448c383dc25bc7fb5d91e2b2f26677191bd53863",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-f1af8ccda03fc9b33187b0b968bed3a1d23b94cc",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والطارق والفجر والبلد والعلق",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Tarik.Fajr.Balad.Alak.mp3",
+      "sha1": "f1af8ccda03fc9b33187b0b968bed3a1d23b94cc",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-913932a360e027d758a6d8dfd79a731e8b49d66b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها والطارق والفجر والفاتحة وأول البقرة",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.End.Tarik.Fajr.Fateha.Bakara.The.Start.mp3",
+      "sha1": "913932a360e027d758a6d8dfd79a731e8b49d66b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-1bbc525021bf9a9eb32fa54602452265ade98e6f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحشر من الاية 18 الى آخرها",
+      "item": "Alminshawy008",
+      "file": "Hashr.From.18.To.The.End.mp3",
+      "sha1": "1bbc525021bf9a9eb32fa54602452265ade98e6f",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-c476d699c36a0fd6050d71c938201f476ec878b1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحجرات من 13 الى اخرها وق من أولها الى الاية 22",
+      "item": "Alminshawy008",
+      "file": "Hojorat.From.13.To.End.Kaf.From.1.To.22.-.1.mp3",
+      "sha1": "c476d699c36a0fd6050d71c938201f476ec878b1",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-6955e00c575e546320cf00d8ac7a4f20fe5a03d1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الحجرات من 13 الى اخرها وق من أولها الى الاية 22 تلاوة اخرى",
+      "item": "Alminshawy008",
+      "file": "Hojorat.From.13.To.End.Kaf.From.1.To.22.-.2.mp3",
+      "sha1": "6955e00c575e546320cf00d8ac7a4f20fe5a03d1",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-12fca02c1b3c3f89cac345986bd9ca6ee5336bce",
+      "reader": "محمد صديق المنشاوي",
+      "title": "هود من الاية 108 الى آخرها ويوسف من أولها الى الاية 6",
+      "item": "Alminshawy008",
+      "file": "Hood.From.108.To.End.Yosef.From.1.To.6.mp3",
+      "sha1": "12fca02c1b3c3f89cac345986bd9ca6ee5336bce",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-fbae4921b88666f5b464a9941fadc1b07747c21f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "هود من الاية 41 الى الاية 61 اول الاية غير كاملة",
+      "item": "Alminshawy008",
+      "file": "Hood.From.41.To.61.Not.Complete.mp3",
+      "sha1": "fbae4921b88666f5b464a9941fadc1b07747c21f",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-ffd623f74a88800b2e024954d4a2ee2c3e06924c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "ابراهيم من الاية 31 الى الاية 41",
+      "item": "Alminshawy008",
+      "file": "Ibraheem.From.31.To.41.mp3",
+      "sha1": "ffd623f74a88800b2e024954d4a2ee2c3e06924c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-d065b721f925a082ad67c7b132e2ffc7cd603727",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الإنفطار والفجر والبلد الى الاية 18 = 2",
+      "item": "Alminshawy008",
+      "file": "Infetar.Fajr.Balad.From.1.To.18.-.2.mp3",
+      "sha1": "d065b721f925a082ad67c7b132e2ffc7cd603727",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-3cb0805f8f2adc50a3fbbae2f4e4e8d2b11ccc1c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الانفطار من الاية 6 الى آخرها والطارق والفاتحة وأول البقرة",
+      "item": "Alminshawy008",
+      "file": "Infetar.From.6.To.End.Tarek.Fateha.Bakara.The.Start.mp3",
+      "sha1": "3cb0805f8f2adc50a3fbbae2f4e4e8d2b11ccc1c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-96965971847bed1c62cd42e3ef1a60b4a2b6fc36",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الاسراء من اولها الى الاية 14",
+      "item": "Alminshawy008",
+      "file": "Israa.From.1.To.14.mp3",
+      "sha1": "96965971847bed1c62cd42e3ef1a60b4a2b6fc36",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-143e32bf6298c98aa98af300650044d45acb6c82",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الإسراء من الاية 70 الى الاية 87 تلاوة 1",
+      "item": "Alminshawy008",
+      "file": "Israa.From.70.To.87.-.1.mp3",
+      "sha1": "143e32bf6298c98aa98af300650044d45acb6c82",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-7e063f5bb4f20ede61c74483ca19238cfa5de44c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الإسراء من الاية 70 الى الاية 87 تلاوة 2",
+      "item": "Alminshawy008",
+      "file": "Israa.From.70.To.87.-.2.mp3",
+      "sha1": "7e063f5bb4f20ede61c74483ca19238cfa5de44c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-b9ea4c0823509ae6f8017a020504bc5efdcc3d5a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الاسراء من الاية 70 الى الاية 87 التوبة من الاية 38 الى الاية 44",
+      "item": "Alminshawy008",
+      "file": "Israa.From.70.To.87.Tawba.From.38.To.44.mp3",
+      "sha1": "b9ea4c0823509ae6f8017a020504bc5efdcc3d5a",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-3b6b6e495281cc8b64693509136367948c4a8f58",
+      "reader": "محمد صديق المنشاوي",
+      "title": "ق من الاية 16 الى آخرها والرحمن من أولها الى الاية 14",
+      "item": "Alminshawy008",
+      "file": "Kaf.From.16.To.End.Rahman.From.1.To.14.-.1.mp3",
+      "sha1": "3b6b6e495281cc8b64693509136367948c4a8f58",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-a6b9984220b9515842387d9e9f5a5aca8e2f4deb",
+      "reader": "محمد صديق المنشاوي",
+      "title": "ق من الاية 16 الى آخرها والرحمن من أولها الى الاية 14 نسخة اخرى حجم اقل",
+      "item": "Alminshawy008",
+      "file": "Kaf.From.16.To.End.Rahman.From.1.To.14.-.2.mp3",
+      "sha1": "a6b9984220b9515842387d9e9f5a5aca8e2f4deb",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-1881617d6b8e7a62ef463995c64f42bfbe68b0c1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "لقمان من الاية 8 الى آول الاية 20 غير كاملة",
+      "item": "Alminshawy008",
+      "file": "Lokman.From.8.To.20.Not.Complete.mp3",
+      "sha1": "1881617d6b8e7a62ef463995c64f42bfbe68b0c1",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-592de01bf02e6e21c62797cec898eb255f73d1f0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "لقمان من الاية 8 الى آخرها والسجدة من أولها الى الاية 7",
+      "item": "Alminshawy008",
+      "file": "Lokman.From.8.To.End.Al.Sajda.From.1.To.7.mp3",
+      "sha1": "592de01bf02e6e21c62797cec898eb255f73d1f0",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-55b24c03953f568187c45bd3a5a287c040d6f026",
+      "reader": "محمد صديق المنشاوي",
+      "title": "مريم من اولها الى الاية 34",
+      "item": "Alminshawy008",
+      "file": "Marium.From.1.To.34.mp3",
+      "sha1": "55b24c03953f568187c45bd3a5a287c040d6f026",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-5fbbb8574a8bed23c168cfa7518efa17b5fbacec",
+      "reader": "محمد صديق المنشاوي",
+      "title": "مريم من اولها الى الاية 36",
+      "item": "Alminshawy008",
+      "file": "Marium.From.1.To.36.mp3",
+      "sha1": "5fbbb8574a8bed23c168cfa7518efa17b5fbacec",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-af73d0b6a5208eacf3c9819554057a1920b2c474",
+      "reader": "محمد صديق المنشاوي",
+      "title": "المؤمنون من أولها الى الاية 22 والفجر كاملة والبلد والعلق",
+      "item": "Alminshawy008",
+      "file": "Momenoon.From.1.To.22.Fajr.Complete.Balad.Alak.mp3",
+      "sha1": "af73d0b6a5208eacf3c9819554057a1920b2c474",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-85629b40b184789b3605312523f7bbcb25b4f0f1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "المؤمنون من الاية 51 الى آخرها",
+      "item": "Alminshawy008",
+      "file": "Momenoon.From.51.To.End.mp3",
+      "sha1": "85629b40b184789b3605312523f7bbcb25b4f0f1",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-d0636ddafdbe2ddd93218b3f123921c9a01fe0a1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "المؤمنون من الاية 84 الى آخرها والرحمن من أولها الى الاية 16",
+      "item": "Alminshawy008",
+      "file": "Momenoon.From.84.To.End.Rahman.From.1.To.16.mp3",
+      "sha1": "d0636ddafdbe2ddd93218b3f123921c9a01fe0a1",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-7aa9c5e97df35c4945fbb869434e69fd3b836902",
+      "reader": "محمد صديق المنشاوي",
+      "title": "النحل من الاية 51 الى الاية 81",
+      "item": "Alminshawy008",
+      "file": "Nahl.From.51.To.81.-.2.mp3",
+      "sha1": "7aa9c5e97df35c4945fbb869434e69fd3b836902",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-6f80e12921fa933eb5b0cc10c13f162979d3f58b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "النحل من الاية 51 الى الاية 81 تلاوة اخرى",
+      "item": "Alminshawy008",
+      "file": "Nahl.From.51.To.81.mp3",
+      "sha1": "6f80e12921fa933eb5b0cc10c13f162979d3f58b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-f5f7733bcd292cc55e7a6bebe3352f0e3f7d7f88",
+      "reader": "محمد صديق المنشاوي",
+      "title": "النساء من الاية 94 الى الاية 114",
+      "item": "Alminshawy008",
+      "file": "Nesaa.From.94.To.114.mp3",
+      "sha1": "f5f7733bcd292cc55e7a6bebe3352f0e3f7d7f88",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-e503dc7397616d60614231b491015c578a4006a5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "القصص من الاية 68 الى الاية 85",
+      "item": "Alminshawy008",
+      "file": "Qasas.From.68.To.85.mp3",
+      "sha1": "e503dc7397616d60614231b491015c578a4006a5",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-589e71ad89056bbcd2690c062d76b68c2d2c25df",
+      "reader": "محمد صديق المنشاوي",
+      "title": "القصص من الاية 68 الى آخرها الاية 88 =1",
+      "item": "Alminshawy008",
+      "file": "Qasas.From.68.To.88.The.End.-.1.mp3",
+      "sha1": "589e71ad89056bbcd2690c062d76b68c2d2c25df",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-23bee024b39690353b6c374c45e985f015a4e96d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "القصص من الاية 68 الى آخرها الاية 88 =2",
+      "item": "Alminshawy008",
+      "file": "Qasas.From.68.To.88.The.End.-.2.mp3",
+      "sha1": "23bee024b39690353b6c374c45e985f015a4e96d",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-f8a24113152d0bbeceead6ee601f92d2094b032c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "القصص من الاية 68 الى آخرها الاية 88",
+      "item": "Alminshawy008",
+      "file": "Qasas.From.68.To.88.The.End.mp3",
+      "sha1": "f8a24113152d0bbeceead6ee601f92d2094b032c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-5272b34918e4145b42b4f33ab01b5a3d197710e5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الرعد من أولها الى الاية 32",
+      "item": "Alminshawy008",
+      "file": "Raad.From.1.To.32.mp3",
+      "sha1": "5272b34918e4145b42b4f33ab01b5a3d197710e5",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-5508c31e41ef84e0795d393c883fe0f9f49bc6b0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الرعد من الاية 20 الى الاية 31",
+      "item": "Alminshawy008",
+      "file": "Raad.From.20.To.31.-.1.mp3",
+      "sha1": "5508c31e41ef84e0795d393c883fe0f9f49bc6b0",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-3c522c694d9c7597518bf21a07309f0078736820",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الرعد من الاية 20 الى الاية 31 تلاوة اخرى",
+      "item": "Alminshawy008",
+      "file": "Raad.From.20.To.31.-.2.mp3",
+      "sha1": "3c522c694d9c7597518bf21a07309f0078736820",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-5c4ba62ad6b9887799bc1888fdf204ed0e765c9b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 30 والضحى والشرح والفاتحة وأول البقرة",
+      "item": "Alminshawy008",
+      "file": "Room.From.17.To.30.Doha.Sharh.Fateha.Bakara.The.Start.mp3",
+      "sha1": "5c4ba62ad6b9887799bc1888fdf204ed0e765c9b",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-650761b53508afa76f774ceb3082a9a105bfcbad",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 36",
+      "item": "Alminshawy008",
+      "file": "Room.From.17.To.36.mp3",
+      "sha1": "650761b53508afa76f774ceb3082a9a105bfcbad",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-2409268fc11de4baf671347590e3d9d8ed809bb4",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى الاية 40",
+      "item": "Alminshawy008",
+      "file": "Room.From.17.To.40.mp3",
+      "sha1": "2409268fc11de4baf671347590e3d9d8ed809bb4",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-b82497e4b988d19e79b5bc571f22f5bccf84a696",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الروم من الاية 17 الى آخرها والانفطار والقمر والبلد",
+      "item": "Alminshawy008",
+      "file": "Room.From.17.To.End.Infetar.Kamer.Balad.mp3",
+      "sha1": "b82497e4b988d19e79b5bc571f22f5bccf84a696",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-0f2a4ed893a54b02f40433797be2925e96099151",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الشعراء من 52 الى 89",
+      "item": "Alminshawy008",
+      "file": "Shoaraa.From.52.To.89.mp3",
+      "sha1": "0f2a4ed893a54b02f40433797be2925e96099151",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-4fae22ab59409bb73d672c0f37f8ba9c9931801c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الشعراء من الاية 69 الى الاية 90 والفجر من اولها الى اول الاية 17",
+      "item": "Alminshawy008",
+      "file": "Shoaraa.From.69.To.90.Fajr.From.1.To.17.mp3",
+      "sha1": "4fae22ab59409bb73d672c0f37f8ba9c9931801c",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-fc029a4bd1918f278ace4e3f7c788d624b0949da",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الطارق من اولها والقصار",
+      "item": "Alminshawy008",
+      "file": "Tarek.And.Qesar.mp3",
+      "sha1": "fc029a4bd1918f278ace4e3f7c788d624b0949da",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-c06b97a7d7abbd174cd759282c943d893c6c775a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "التوبة من الاية 38 الى الاية 41 غير كاملة",
+      "item": "Alminshawy008",
+      "file": "Tawba.From.38.To.41.Not.Complete.mp3",
+      "sha1": "c06b97a7d7abbd174cd759282c943d893c6c775a",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-c485e9020712a43b0a6e24432b8fa444adecaa8f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "التوبة من الاية 38 الى الاية 43 مكررة",
+      "item": "Alminshawy008",
+      "file": "Tawba.From.38.To.43.Repeated.mp3",
+      "sha1": "c485e9020712a43b0a6e24432b8fa444adecaa8f",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-5d283b146bc65ca20acf67b931a7239a2734a3c0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "التوبة من الاية 38 الى الاية 43",
+      "item": "Alminshawy008",
+      "file": "Tawba.From.38.To.43.mp3",
+      "sha1": "5d283b146bc65ca20acf67b931a7239a2734a3c0",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-eee39126d72a710f19323b46e95ccefb6cd3d8d3",
+      "reader": "محمد صديق المنشاوي",
+      "title": "التوبة من الاية 38 الى الاية 44",
+      "item": "Alminshawy008",
+      "file": "Tawba.From.38.To.44.mp3",
+      "sha1": "eee39126d72a710f19323b46e95ccefb6cd3d8d3",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-6fd3adf93390f0421863a78e8bb8ca8c9f69fceb",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الطور من الاية 17 الى آخرها والحديد من أولها الى الاية 6",
+      "item": "Alminshawy008",
+      "file": "Toor.From.17.To.End.Hadeed.From.1.To.6.mp3",
+      "sha1": "6fd3adf93390f0421863a78e8bb8ca8c9f69fceb",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-f70086c2213060fa359cf7608b5246fff3417558",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الواقعة كاملة والحديد من اولها الى الاية 6",
+      "item": "Alminshawy008",
+      "file": "Wakea.Complete.Hadeed.From.1.To.6.mp3",
+      "sha1": "f70086c2213060fa359cf7608b5246fff3417558",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-f7d328a4aeda8841cc0b93bb042ed6af84bd09bc",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الواقعة من الاية 58 الى آخرها والحديد من أولها الى الاية 3",
+      "item": "Alminshawy008",
+      "file": "Wakea.From.58.To.End.Hadeed.From.1.To.3.mp3",
+      "sha1": "f7d328a4aeda8841cc0b93bb042ed6af84bd09bc",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-a275a208f3ac909ff21d90e6ec5049f92133a302",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الواقعة من الاية 58 الى آخرها والحديد من أولها الى الاية 6",
+      "item": "Alminshawy008",
+      "file": "Wakea.From.58.To.End.Hadeed.From.1.To.6.mp3",
+      "sha1": "a275a208f3ac909ff21d90e6ec5049f92133a302",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-30a50fe9b04356e21d96a4f538823761206f0a52",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الواقعة والحشر",
+      "item": "Alminshawy008",
+      "file": "Wakea.Hashr.Not.Complete.mp3",
+      "sha1": "30a50fe9b04356e21d96a4f538823761206f0a52",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-6b142b7d908247052f3da44b8ccf22d505be0762",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف من اولها الى الاية 22",
+      "item": "Alminshawy008",
+      "file": "Yosef.From.1.To.22.mp3",
+      "sha1": "6b142b7d908247052f3da44b8ccf22d505be0762",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-884c5ce3ae00219a1f93a4f6d4df544d82651388",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف من اولها الى الاية 27",
+      "item": "Alminshawy008",
+      "file": "Yosef.From.1.To.27.mp3",
+      "sha1": "884c5ce3ae00219a1f93a4f6d4df544d82651388",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-e79df5ebce3ab152cc5004634a4f1e86a60b2900",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف من الاية 30 الى الاية 48",
+      "item": "Alminshawy008",
+      "file": "Yosef.From.30.To.48.mp3",
+      "sha1": "e79df5ebce3ab152cc5004634a4f1e86a60b2900",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-324aab5b6b7403d9ac9f97b6546633379cb29109",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف من الاية 30 الى الاية 57",
+      "item": "Alminshawy008",
+      "file": "Yosef.From.30.To.57.mp3",
+      "sha1": "324aab5b6b7403d9ac9f97b6546633379cb29109",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-08fb8ad29d9848b6cff033634da9e1e7fa1b6c85",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف من الاية 7 الى الاية 29",
+      "item": "Alminshawy008",
+      "file": "Yosef.From.7.To.29.mp3",
+      "sha1": "08fb8ad29d9848b6cff033634da9e1e7fa1b6c85",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-376f6327bf024d9ec360b8db6a18b039f98322a5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يونس من الاية 1الى الاية 26",
+      "item": "Alminshawy008",
+      "file": "Younos.From.1.To.26.mp3",
+      "sha1": "376f6327bf024d9ec360b8db6a18b039f98322a5",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-ea1b1d50e11ab2642c09789724b0472816a8bf94",
+      "reader": "محمد صديق المنشاوي",
+      "title": "يونس من الاية 3 الى الاية 17",
+      "item": "Alminshawy008",
+      "file": "Younos.From.3.To.17.mp3",
+      "sha1": "ea1b1d50e11ab2642c09789724b0472816a8bf94",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-79732929696a2e82174ee001e5f34b74f03dde25",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الزخرف من 68 الى آخرها والدخان من أولها الى الاية 8 والقدر نسخة كاملة",
+      "item": "Alminshawy008",
+      "file": "Zokhrof.From.68.To.End.Dokhan.From.1.To.8.Kadr.-.1.mp3",
+      "sha1": "79732929696a2e82174ee001e5f34b74f03dde25",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-4cbbb57085431faf346d72a2d22ec2d7774ee375",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الزخرف من 68 الى آخرها والدخان من أولها الى الاية 8 والقدر تلاوة 2",
+      "item": "Alminshawy008",
+      "file": "Zokhrof.From.68.To.End.Dokhan.From.1.To.8.Kadr.-.2.mp3",
+      "sha1": "4cbbb57085431faf346d72a2d22ec2d7774ee375",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-e79c627b59df2adcfcf869d5c5d099a15bf94dad",
+      "reader": "محمد صديق المنشاوي",
+      "title": "الزمر من أولها الى الاية 31",
+      "item": "Alminshawy008",
+      "file": "Zomer.From.1.To.31.mp3",
+      "sha1": "e79c627b59df2adcfcf869d5c5d099a15bf94dad",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "source": "https://archive.org/details/Alminshawy008"
+    },
+    {
+      "key": "ia-e1f449ea5932ce53ba9b274c7aee41e2c6f3be67",
+      "reader": "محمد صديق المنشاوي",
+      "title": "001   2  الفاتحه ومن البقرة تجلي خاشع بصوت ندي يسحر الألباب",
+      "item": "20231007_20231007_1515",
+      "file": "001   2  الفاتحه ومن البقرة تجلي خاشع بصوت ندي يسحر الألباب.mp3",
+      "sha1": "e1f449ea5932ce53ba9b274c7aee41e2c6f3be67",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-fd59ae51b2b5dd1247c8783faa7bcbe6618bc298",
+      "reader": "محمد صديق المنشاوي",
+      "title": "002 s 2   3    لا اخر البقرة واول ال عمران     HD",
+      "item": "20231007_20231007_1515",
+      "file": "002 s 2   3    لا اخر البقرة واول ال عمران     HD.mp3",
+      "sha1": "fd59ae51b2b5dd1247c8783faa7bcbe6618bc298",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-30ac105a90c8ab4d959ff1094cd52ed30bbe4624",
+      "reader": "محمد صديق المنشاوي",
+      "title": "003 s 3  من ال عمران الشيخ المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "003 s 3  من ال عمران الشيخ المنشاوي.mp3",
+      "sha1": "30ac105a90c8ab4d959ff1094cd52ed30bbe4624",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-0ef35a47a2509d7f2e5f2c274a66b0f297213fb0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "008  s 8 من الانفال أروع ما جود  _. إبداع يفوق الخيال",
+      "item": "20231007_20231007_1515",
+      "file": "008  s 8 من الانفال أروع ما جود  _. إبداع يفوق الخيال.mp3",
+      "sha1": "0ef35a47a2509d7f2e5f2c274a66b0f297213fb0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-b0c1e0bedc8057e8a1351ec900fc0671150ff3e7",
+      "reader": "محمد صديق المنشاوي",
+      "title": "009 s 9  10  تلاوة نادرة  من سورة التوبة ويونس الشيخ محمد صديق المنشاوى",
+      "item": "20231007_20231007_1515",
+      "file": "009 s 9  10  تلاوة نادرة  من سورة التوبة ويونس الشيخ محمد صديق المنشاوى.mp3",
+      "sha1": "b0c1e0bedc8057e8a1351ec900fc0671150ff3e7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-6de58b3324ae385ab44fe9e5dbe504dcaf087d23",
+      "reader": "محمد صديق المنشاوي",
+      "title": "014 s 14 من ابراهيم في أجمل تلاواته الخاشعة المؤثرة",
+      "item": "20231007_20231007_1515",
+      "file": "014 s 14 من ابراهيم في أجمل تلاواته الخاشعة المؤثرة.mp3",
+      "sha1": "6de58b3324ae385ab44fe9e5dbe504dcaf087d23",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-eaf58a950f845c2e01e7cda87cfcabde7fe00399",
+      "reader": "محمد صديق المنشاوي",
+      "title": "016  s 16 من النحل كنوز المنشاوي _تلاوات خاشعه",
+      "item": "20231007_20231007_1515",
+      "file": "016  s 16 من النحل كنوز المنشاوي _تلاوات خاشعه.mp3",
+      "sha1": "eaf58a950f845c2e01e7cda87cfcabde7fe00399",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-d216ce9edda261dbbf20a1e9de82a2b1c56b1eb8",
+      "reader": "محمد صديق المنشاوي",
+      "title": "016 s 16  تلاوة نادرة  من سورة النحل - محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "016 s 16  تلاوة نادرة  من سورة النحل - محمد صديق المنشاوي.mp3",
+      "sha1": "d216ce9edda261dbbf20a1e9de82a2b1c56b1eb8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-8036301b4b6a8b4e3456c90695c69e8186b8c1bc",
+      "reader": "محمد صديق المنشاوي",
+      "title": "016 s 16  ما تيسر من سورة النحل المنشاوي تلاوة نادرة",
+      "item": "20231007_20231007_1515",
+      "file": "016 s 16  ما تيسر من سورة النحل المنشاوي تلاوة نادرة.mp3",
+      "sha1": "8036301b4b6a8b4e3456c90695c69e8186b8c1bc",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-e84aa0c83b439d7d8df31e1cf9f41b7d9e1dfd51",
+      "reader": "محمد صديق المنشاوي",
+      "title": "017   17   من سورة التوبة والإسراء  تقشعر لها الابدان 1958 _",
+      "item": "20231007_20231007_1515",
+      "file": "017   17   من سورة التوبة والإسراء  تقشعر لها الابدان 1958 _.mp3",
+      "sha1": "e84aa0c83b439d7d8df31e1cf9f41b7d9e1dfd51",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-e89a2772470144ee2c172c168870aaff9987a93a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "017 s 17  الشيخ محمد صديق المنشاوي  تلاوة مرئية تأسر القلوب - فيديو نادر عام 1963",
+      "item": "20231007_20231007_1515",
+      "file": "017 s 17  الشيخ محمد صديق المنشاوي  تلاوة مرئية تأسر القلوب - فيديو نادر عام 1963.mp3",
+      "sha1": "e89a2772470144ee2c172c168870aaff9987a93a",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-c30b1d76debbb749a52d0d68c48921c9f4d9e8e3",
+      "reader": "محمد صديق المنشاوي",
+      "title": "017 s 17  تلاوه نادرة من سورة الإسراء الشيخ محمد صديق المنشاوى",
+      "item": "20231007_20231007_1515",
+      "file": "017 s 17  تلاوه نادرة من سورة الإسراء الشيخ محمد صديق المنشاوى.mp3",
+      "sha1": "c30b1d76debbb749a52d0d68c48921c9f4d9e8e3",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-9ef5e1475e5416a1a94d05110fb5c4ce5fc317b7",
+      "reader": "محمد صديق المنشاوي",
+      "title": "020  s 20  من افضل التلاوات النادرة _. نادرة سورة طه  للمنشاوي !!",
+      "item": "20231007_20231007_1515",
+      "file": "020  s 20  من افضل التلاوات النادرة _. نادرة سورة طه  للمنشاوي !!.mp3",
+      "sha1": "9ef5e1475e5416a1a94d05110fb5c4ce5fc317b7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-b1b86426f46608d3cb3702f75f8d5926ff2c792e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "026  s 26  89  تلاوة نادرة للمنشاوى ماتيسر من سورة الشعراء والفجر والفاتحه والبقرة",
+      "item": "20231007_20231007_1515",
+      "file": "026  s 26  89  تلاوة نادرة للمنشاوى ماتيسر من سورة الشعراء والفجر والفاتحه والبقرة.mp3",
+      "sha1": "b1b86426f46608d3cb3702f75f8d5926ff2c792e",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-f026007e6e44d52f6910a8400a856f0629f4c39f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "026  s 26 من الشعراء « الَّذِي خَلَقَنِي فَهُوَ يَهْدِينِ » مؤثرة المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "026  s 26 من الشعراء « الَّذِي خَلَقَنِي فَهُوَ يَهْدِينِ » مؤثرة المنشاوي.mp3",
+      "sha1": "f026007e6e44d52f6910a8400a856f0629f4c39f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-95155195d3e0da12d45eaffa35a1965a84f9cf05",
+      "reader": "محمد صديق المنشاوي",
+      "title": "028  s 28  55   تلاوة نادرة من سورة القصص  والرحمن للشيخ  للمنشاوى",
+      "item": "20231007_20231007_1515",
+      "file": "028  s 28  55   تلاوة نادرة من سورة القصص  والرحمن للشيخ  للمنشاوى.mp3",
+      "sha1": "95155195d3e0da12d45eaffa35a1965a84f9cf05",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-353a31daa27e390930fb18d42b4c3166c66c58cb",
+      "reader": "محمد صديق المنشاوي",
+      "title": "028  s 28 من القصص وَرَبُّكَ يَخْلُقُ مَا يَشَاءُ وَيَخْتَارُ ● رواية خلف عن حمزة",
+      "item": "20231007_20231007_1515",
+      "file": "028  s 28 من القصص وَرَبُّكَ يَخْلُقُ مَا يَشَاءُ وَيَخْتَارُ ● رواية خلف عن حمزة.mp3",
+      "sha1": "353a31daa27e390930fb18d42b4c3166c66c58cb",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-1e54ba968271e016828c515234ac68565ecb920c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "03  s 3 من ال عمران تلاوة مرئية رهيبة",
+      "item": "20231007_20231007_1515",
+      "file": "03  s 3 من ال عمران تلاوة مرئية رهيبة.mp3",
+      "sha1": "1e54ba968271e016828c515234ac68565ecb920c",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a934a2acbc630f5dd78165acf44a6ce82a235292",
+      "reader": "محمد صديق المنشاوي",
+      "title": "030    30 من الروم فانظر إلى آثار رحمة الله   القارئ المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "030    30 من الروم فانظر إلى آثار رحمة الله   القارئ المنشاوي.mp3",
+      "sha1": "a934a2acbc630f5dd78165acf44a6ce82a235292",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-b440acedfdaa7c83faeaab9bb957b55189086056",
+      "reader": "محمد صديق المنشاوي",
+      "title": "031 s 31  الشيخ محمد صديق المنشاوي سورة لقمان والسجدةتلاوة نادرة فى الستينات",
+      "item": "20231007_20231007_1515",
+      "file": "031 s 31  الشيخ محمد صديق المنشاوي سورة لقمان والسجدةتلاوة نادرة فى الستينات.mp3",
+      "sha1": "b440acedfdaa7c83faeaab9bb957b55189086056",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-e268cb9cbb3eff2c6e2221ea97cfbad719e2df72",
+      "reader": "محمد صديق المنشاوي",
+      "title": "033 s 33   31 من لقمان « هَٰذَا خَلْقُ اللَّهِ » نهاوند خاشع جداً للقلوب الباكيةه",
+      "item": "20231007_20231007_1515",
+      "file": "033 s 33   31 من لقمان « هَٰذَا خَلْقُ اللَّهِ » نهاوند خاشع جداً للقلوب الباكيةه.mp3",
+      "sha1": "e268cb9cbb3eff2c6e2221ea97cfbad719e2df72",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-f8589e3c4f655eb0a2b30dd3c964174c825b2874",
+      "reader": "محمد صديق المنشاوي",
+      "title": "034 s 34  تلاوة  سبأ   المنشاوي  من فقرة تلاوات نادرة - قناة المجد للقرآن الكريم",
+      "item": "20231007_20231007_1515",
+      "file": "034 s 34  تلاوة  سبأ   المنشاوي  من فقرة تلاوات نادرة - قناة المجد للقرآن الكريم.mp3",
+      "sha1": "f8589e3c4f655eb0a2b30dd3c964174c825b2874",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-504dd588be72e5041e81ef02c57d0f962ac971e0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "040  s 40  تلاوة نادرة سورة غافر للشيخ محمد صديق المنشاوى",
+      "item": "20231007_20231007_1515",
+      "file": "040  s 40  تلاوة نادرة سورة غافر للشيخ محمد صديق المنشاوى.mp3",
+      "sha1": "504dd588be72e5041e81ef02c57d0f962ac971e0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-b6952faa93f641eccc023a5ff3f002d323489389",
+      "reader": "محمد صديق المنشاوي",
+      "title": "040  s 40 من غافر غادر الدنيا قليلا مع الصــــوت الباكي",
+      "item": "20231007_20231007_1515",
+      "file": "040  s 40 من غافر غادر الدنيا قليلا مع الصــــوت الباكي.mp3",
+      "sha1": "b6952faa93f641eccc023a5ff3f002d323489389",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a71307a9b5d4463268ebdc9f150bf9c55661f11e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "040 s 40 من غافر يَا قَوْمِ إِنَّمَا هَذِهِ الْحَيَاةُ الدُّنْيَا مَتَاعٌ الشيخ محمد صديق المنشاوي  سورة",
+      "item": "20231007_20231007_1515",
+      "file": "040 s 40 من غافر يَا قَوْمِ إِنَّمَا هَذِهِ الْحَيَاةُ الدُّنْيَا مَتَاعٌ الشيخ محمد صديق المنشاوي  سورة.mp3",
+      "sha1": "a71307a9b5d4463268ebdc9f150bf9c55661f11e",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-69088d54bf52e65bdb2e02b8d2e7fd1c31dd053d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "041  s 41 من فصلت كنوز منشاوية_. تلاوة خاشعة تذوب القلوب خشوعا عند سماعها",
+      "item": "20231007_20231007_1515",
+      "file": "041  s 41 من فصلت كنوز منشاوية_. تلاوة خاشعة تذوب القلوب خشوعا عند سماعها.mp3",
+      "sha1": "69088d54bf52e65bdb2e02b8d2e7fd1c31dd053d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-c91a60677460e7a7a19122fdada0adb032c25786",
+      "reader": "محمد صديق المنشاوي",
+      "title": "046 s من قصار السور مقام البيات ما تيسر من قصار",
+      "item": "20231007_20231007_1515",
+      "file": "046 s من قصار السور مقام البيات ما تيسر من قصار.mp3",
+      "sha1": "c91a60677460e7a7a19122fdada0adb032c25786",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-d81a9114ece3a7a1b09a2a05a468a147a875943e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "047 s - هو الله الخالق البارئ المصور _ اداء اعجازي  _ الشيخ محمد صديق المنشاوي ♥♥",
+      "item": "20231007_20231007_1515",
+      "file": "047 s - هو الله الخالق البارئ المصور _ اداء اعجازي  _ الشيخ محمد صديق المنشاوي ♥♥.mp3",
+      "sha1": "d81a9114ece3a7a1b09a2a05a468a147a875943e",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-f301958b6e6d8849a6a79c0fc4e818696b87a4a7",
+      "reader": "محمد صديق المنشاوي",
+      "title": "048   48  48  50  نادرة النوادر   من سور الفتح والحجرات وق  لقارئ القلوب ♥",
+      "item": "20231007_20231007_1515",
+      "file": "048   48  48  50  نادرة النوادر   من سور الفتح والحجرات وق  لقارئ القلوب ♥.mp3",
+      "sha1": "f301958b6e6d8849a6a79c0fc4e818696b87a4a7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-900118eb220050b559675eecc2203868db7f3de4",
+      "reader": "محمد صديق المنشاوي",
+      "title": "048 s 48 من الفتح المنشاوي عبقري التلاوة يغوص في بحر الخشوع بصوته الشجي الباكي",
+      "item": "20231007_20231007_1515",
+      "file": "048 s 48 من الفتح المنشاوي عبقري التلاوة يغوص في بحر الخشوع بصوته الشجي الباكي.mp3",
+      "sha1": "900118eb220050b559675eecc2203868db7f3de4",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-3d99c21009e3df0423d4463f4ab479cdde6d2fce",
+      "reader": "محمد صديق المنشاوي",
+      "title": "048 s المنشاوي يمتلك بصوته قلوب محمد صديق المنشاوي #الصوت الباكى",
+      "item": "20231007_20231007_1515",
+      "file": "048 s المنشاوي يمتلك بصوته قلوب محمد صديق المنشاوي #الصوت الباكى.mp3",
+      "sha1": "3d99c21009e3df0423d4463f4ab479cdde6d2fce",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-441657fef86edb4cd72de3156491f6c2f6600214",
+      "reader": "محمد صديق المنشاوي",
+      "title": "049  s 49  50  تلاوة نادرة سورة الحجرات وق للشيخ  محمد صديق المنشاوى",
+      "item": "20231007_20231007_1515",
+      "file": "049  s 49  50  تلاوة نادرة سورة الحجرات وق للشيخ  محمد صديق المنشاوى.mp3",
+      "sha1": "441657fef86edb4cd72de3156491f6c2f6600214",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-efd62d1dc6e4053eb3abf67efd7fa0643486a07c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "049  s 49  50  هل هذا يعقل ! هذا الصوت كأنه قادم من الجنة ! قارئ القلوب ❤️   الحجرات و ق",
+      "item": "20231007_20231007_1515",
+      "file": "049  s 49  50  هل هذا يعقل ! هذا الصوت كأنه قادم من الجنة ! قارئ القلوب ❤️   الحجرات و ق.mp3",
+      "sha1": "efd62d1dc6e4053eb3abf67efd7fa0643486a07c",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-56887ef0488f0af3d18aa82d7eff148aac709921",
+      "reader": "محمد صديق المنشاوي",
+      "title": "049 s - #وله الملك يوم بنفخ فى",
+      "item": "20231007_20231007_1515",
+      "file": "049 s - #وله الملك يوم بنفخ فى.mp3",
+      "sha1": "56887ef0488f0af3d18aa82d7eff148aac709921",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-356e705dac4e332125238c9f61d7f0ce097de199",
+      "reader": "محمد صديق المنشاوي",
+      "title": "050  s 50  55  اجمل تلاوة نادرة للشيخ المنشاوي سورة ق والرحمن عام 1966 م",
+      "item": "20231007_20231007_1515",
+      "file": "050  s 50  55  اجمل تلاوة نادرة للشيخ المنشاوي سورة ق والرحمن عام 1966 م.mp3",
+      "sha1": "356e705dac4e332125238c9f61d7f0ce097de199",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-5b55de04ae6247ab35d81cd023384d6559e8e4a7",
+      "reader": "محمد صديق المنشاوي",
+      "title": "050 s - أنين المنشاوي _ تمالك دموعك #shorts (128 kbps)",
+      "item": "20231007_20231007_1515",
+      "file": "050 s - أنين المنشاوي _ تمالك دموعك #shorts (128 kbps).mp3",
+      "sha1": "5b55de04ae6247ab35d81cd023384d6559e8e4a7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-ff7151bba9340207f779f4ef07e8a72f21cfb697",
+      "reader": "محمد صديق المنشاوي",
+      "title": "050 s 50 من ق. عندما يبدع الشيخ المنشاوي تلاوة خاشعه تهز القلوب وتقشعر لها الأبدان",
+      "item": "20231007_20231007_1515",
+      "file": "050 s 50 من ق. عندما يبدع الشيخ المنشاوي تلاوة خاشعه تهز القلوب وتقشعر لها الأبدان.mp3",
+      "sha1": "ff7151bba9340207f779f4ef07e8a72f21cfb697",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-2c23b163fc6942ebb0387c14c85b9a0c4047a6d1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "051 s - المنشاوي #shorts (128 kbps) (1)",
+      "item": "20231007_20231007_1515",
+      "file": "051 s - المنشاوي #shorts (128 kbps) (1).mp3",
+      "sha1": "2c23b163fc6942ebb0387c14c85b9a0c4047a6d1",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-8c6091e9690488b81f0786ee196b8eabdcaa692c",
+      "reader": "محمد صديق المنشاوي",
+      "title": "051 s 51 من الذاريات « فَفِرُّوا إِلَى اللَّهِ » خشوع وتجلي  برواية ورش عن نافع",
+      "item": "20231007_20231007_1515",
+      "file": "051 s 51 من الذاريات « فَفِرُّوا إِلَى اللَّهِ » خشوع وتجلي  برواية ورش عن نافع.mp3",
+      "sha1": "8c6091e9690488b81f0786ee196b8eabdcaa692c",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-4f56d90de4d885235fe9f130e22e8de2c6065b1d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "052  s 52    إبداع لا متناهي في تلاوة رائعة !! أرح بها بالك ومسمعك ♡   جودة عالية",
+      "item": "20231007_20231007_1515",
+      "file": "052  s 52    إبداع لا متناهي في تلاوة رائعة !! أرح بها بالك ومسمعك ♡   جودة عالية.mp3",
+      "sha1": "4f56d90de4d885235fe9f130e22e8de2c6065b1d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-6596dd78407d0b4eb2e8cdbffb1f7884cb76745a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "054 s تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله shorts",
+      "item": "20231007_20231007_1515",
+      "file": "054 s تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله shorts.mp3",
+      "sha1": "6596dd78407d0b4eb2e8cdbffb1f7884cb76745a",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-637e4fb2be664217e0c73bffd9161cafbc3329e2",
+      "reader": "محمد صديق المنشاوي",
+      "title": "055 s تلاوة خاشعه بصوت الشيخ محمد صديق المنشاوي رحمه الله shorts",
+      "item": "20231007_20231007_1515",
+      "file": "055 s تلاوة خاشعه بصوت الشيخ محمد صديق المنشاوي رحمه الله shorts.mp3",
+      "sha1": "637e4fb2be664217e0c73bffd9161cafbc3329e2",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-03f36ff269d8662fce23876e40487cae2f77949b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "056 s - #قالوا أتجعل فيها من يفسد فيها#Shorts#",
+      "item": "20231007_20231007_1515",
+      "file": "056 s - #قالوا أتجعل فيها من يفسد فيها#Shorts#.mp3",
+      "sha1": "03f36ff269d8662fce23876e40487cae2f77949b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-ac337ae6ce86724ee682e1551ebce093302ebd8d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "057 s - #يقرأ المنشاوي تهتز القلوب بالقرآن#Shorts#",
+      "item": "20231007_20231007_1515",
+      "file": "057 s - #يقرأ المنشاوي تهتز القلوب بالقرآن#Shorts#.mp3",
+      "sha1": "ac337ae6ce86724ee682e1551ebce093302ebd8d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-8f9b7c12402a92eacd0c937761f973d80d75ce5b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "058 s 3 من ال عمران تلاوة خاشعة للشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "058 s 3 من ال عمران تلاوة خاشعة للشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "8f9b7c12402a92eacd0c937761f973d80d75ce5b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-ff4a6c02f230416f164146e341a9484530f1181e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "059  s 59 من الحشر « هُوَ اللَّهُ » استمع كيف حبَّرها الشيخ محمد صديق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "059  s 59 من الحشر « هُوَ اللَّهُ » استمع كيف حبَّرها الشيخ محمد صديق المنشاوي رحمه الله.mp3",
+      "sha1": "ff4a6c02f230416f164146e341a9484530f1181e",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-168021d5be41e11e1a1277f493a198a5c412864b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "059 s 10 من يونس المنشاوى - مقام نهاوند تلاوات خاشعة",
+      "item": "20231007_20231007_1515",
+      "file": "059 s 10 من يونس المنشاوى - مقام نهاوند تلاوات خاشعة.mp3",
+      "sha1": "168021d5be41e11e1a1277f493a198a5c412864b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-5438828e5c638c771aabf4e6971d7f26b65e0f6e",
+      "reader": "محمد صديق المنشاوي",
+      "title": "060 s 17 من الاسراء « وَقُرْآنَ الْفَجْرِ » نهاوند خاشع للشيخ محمد صدّيق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "060 s 17 من الاسراء « وَقُرْآنَ الْفَجْرِ » نهاوند خاشع للشيخ محمد صدّيق المنشاوي رحمه الله.mp3",
+      "sha1": "5438828e5c638c771aabf4e6971d7f26b65e0f6e",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-0b1e8262d8ca7209294b3e7b7baeb6fa4aff47d6",
+      "reader": "محمد صديق المنشاوي",
+      "title": "061  s 61  سورة الصف وقصار السور - الشيخ المنشاوى - تلاوة نادرة",
+      "item": "20231007_20231007_1515",
+      "file": "061  s 61  سورة الصف وقصار السور - الشيخ المنشاوى - تلاوة نادرة.mp3",
+      "sha1": "0b1e8262d8ca7209294b3e7b7baeb6fa4aff47d6",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-55e2c799e3b69a280ef38f69b8a554328984278a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "061 s 28 من القصص عندما يبدع الشيخ المنشاوي تلاوة خاشعه تهز القلوب وتقشعر لها الأبدان",
+      "item": "20231007_20231007_1515",
+      "file": "061 s 28 من القصص عندما يبدع الشيخ المنشاوي تلاوة خاشعه تهز القلوب وتقشعر لها الأبدان.mp3",
+      "sha1": "55e2c799e3b69a280ef38f69b8a554328984278a",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-9453675ab83b04ec4585b57fbe3ce515f9740a33",
+      "reader": "محمد صديق المنشاوي",
+      "title": "062 s 31 « هَٰذَا خَلْقُ اللَّهِ » نهاوند خاشع جداً للقلوب الباكية بصوت الشيخ المنشاوي رحمه الله (1)",
+      "item": "20231007_20231007_1515",
+      "file": "062 s 31 « هَٰذَا خَلْقُ اللَّهِ » نهاوند خاشع جداً للقلوب الباكية بصوت الشيخ المنشاوي رحمه الله (1).mp3",
+      "sha1": "9453675ab83b04ec4585b57fbe3ce515f9740a33",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-3bb9d9e309c483ab49625ce63942d3c341614f38",
+      "reader": "محمد صديق المنشاوي",
+      "title": "063 s 96 من اواخر العلق _. قمة التجلي في مقطع تتفطر له القلوب",
+      "item": "20231007_20231007_1515",
+      "file": "063 s 96 من اواخر العلق _. قمة التجلي في مقطع تتفطر له القلوب.mp3",
+      "sha1": "3bb9d9e309c483ab49625ce63942d3c341614f38",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-ac8215bf963325484d2af25ed2e7e9357c826597",
+      "reader": "محمد صديق المنشاوي",
+      "title": "064 s - #إبداع وخشوع رهيب#Shorts#",
+      "item": "20231007_20231007_1515",
+      "file": "064 s - #إبداع وخشوع رهيب#Shorts#.mp3",
+      "sha1": "ac8215bf963325484d2af25ed2e7e9357c826597",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-35221e392a25e8c559ec7a470d7194ed6ed52155",
+      "reader": "محمد صديق المنشاوي",
+      "title": "065 s - #المنشاوي  برواية #خلف_عن_حمزة",
+      "item": "20231007_20231007_1515",
+      "file": "065 s - #المنشاوي  برواية #خلف_عن_حمزة.mp3",
+      "sha1": "35221e392a25e8c559ec7a470d7194ed6ed52155",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-1ed259d92902acb0b5c309b607e81d0db56f8523",
+      "reader": "محمد صديق المنشاوي",
+      "title": "067  s 67 الملك سورة الملك - الشيخ محمد صديق المنشاوي  -",
+      "item": "20231007_20231007_1515",
+      "file": "067  s 67 الملك سورة الملك - الشيخ محمد صديق المنشاوي  -.mp3",
+      "sha1": "1ed259d92902acb0b5c309b607e81d0db56f8523",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-4fc2dfc2065b47eb58166365f5f46232785468c6",
+      "reader": "محمد صديق المنشاوي",
+      "title": "067 s - #قال إنما أشكو بثى وحزنى إلى محمد صديق المنشاوي#الصوت الباكى",
+      "item": "20231007_20231007_1515",
+      "file": "067 s - #قال إنما أشكو بثى وحزنى إلى محمد صديق المنشاوي#الصوت الباكى.mp3",
+      "sha1": "4fc2dfc2065b47eb58166365f5f46232785468c6",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-d1371f7027b58c0c3660998c9b9e51d0076a661d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "068 s - #ولسوف يعطيك ربك فترضى#Shorts#محمد صديق المنشاوي رحمه الله عليه",
+      "item": "20231007_20231007_1515",
+      "file": "068 s - #ولسوف يعطيك ربك فترضى#Shorts#محمد صديق المنشاوي رحمه الله عليه.mp3",
+      "sha1": "d1371f7027b58c0c3660998c9b9e51d0076a661d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-dd341e405f4fe51ef2cbb56d0aec2cdf2e6ecce3",
+      "reader": "محمد صديق المنشاوي",
+      "title": "069 s - المنشاوي #shorts (128 kbps)",
+      "item": "20231007_20231007_1515",
+      "file": "069 s - المنشاوي #shorts (128 kbps).mp3",
+      "sha1": "dd341e405f4fe51ef2cbb56d0aec2cdf2e6ecce3",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-2efa7b864d6cf37ea0c68585916cbb21df671d5f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "070 s - ان ربك لبالمرصاد .. لا تنسى ## المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "070 s - ان ربك لبالمرصاد .. لا تنسى ## المنشاوي.mp3",
+      "sha1": "2efa7b864d6cf37ea0c68585916cbb21df671d5f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-30a7e6c0a2b8e5cbe5a5b7e3beba8e493b5a62ed",
+      "reader": "محمد صديق المنشاوي",
+      "title": "071 s - تلاوة اعجازية من الشيخ محمد صديق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "071 s - تلاوة اعجازية من الشيخ محمد صديق المنشاوي رحمه الله.mp3",
+      "sha1": "30a7e6c0a2b8e5cbe5a5b7e3beba8e493b5a62ed",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-9d517d85fcd4410773af97d0e958a7ead2bc0faf",
+      "reader": "محمد صديق المنشاوي",
+      "title": "072 s- تلاوة خاشعه الشيخ محمد صديق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "072 s- تلاوة خاشعه الشيخ محمد صديق المنشاوي رحمه الله.mp3",
+      "sha1": "9d517d85fcd4410773af97d0e958a7ead2bc0faf",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-010ab90edad35d9863f5f9b91d49be9734a91bc6",
+      "reader": "محمد صديق المنشاوي",
+      "title": "073 s - تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "073 s - تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله.mp3",
+      "sha1": "010ab90edad35d9863f5f9b91d49be9734a91bc6",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-f9eb6914dc15d95ef250e142f92fb3806b1e89b7",
+      "reader": "محمد صديق المنشاوي",
+      "title": "074 s - تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "074 s - تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله.mp3",
+      "sha1": "f9eb6914dc15d95ef250e142f92fb3806b1e89b7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-27557e42b13635b36d2bc2a7cbb7d8b52d2b8178",
+      "reader": "محمد صديق المنشاوي",
+      "title": "074 s 74 من المدثر تلاوة خاشعة جدا جدا  للشيخ المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "074 s 74 من المدثر تلاوة خاشعة جدا جدا  للشيخ المنشاوي رحمه الله.mp3",
+      "sha1": "27557e42b13635b36d2bc2a7cbb7d8b52d2b8178",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-dee8eb848ee8b135b22feb8abec006212a584981",
+      "reader": "محمد صديق المنشاوي",
+      "title": "075  s 75 من القيامة سورة القيامة - تلاوة خاشعة تخشع لها القلوب بإذن الله",
+      "item": "20231007_20231007_1515",
+      "file": "075  s 75 من القيامة سورة القيامة - تلاوة خاشعة تخشع لها القلوب بإذن الله.mp3",
+      "sha1": "dee8eb848ee8b135b22feb8abec006212a584981",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-16cf17a54e473c17dbda48670f15800e60b9f1e8",
+      "reader": "محمد صديق المنشاوي",
+      "title": "075 s - تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "075 s - تلاوة خاشعه من القرآن الكريم الشيخ محمد صديق المنشاوي رحمه الله.mp3",
+      "sha1": "16cf17a54e473c17dbda48670f15800e60b9f1e8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a899a304d02738a7c0b54d85f72d416875f477bc",
+      "reader": "محمد صديق المنشاوي",
+      "title": "076  s 76 من الانسان تلاوة خاشعة لسورة الانسان الشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "076  s 76 من الانسان تلاوة خاشعة لسورة الانسان الشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "a899a304d02738a7c0b54d85f72d416875f477bc",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-50e9409c1c3a67f7b98e75ddda105c7a4256e393",
+      "reader": "محمد صديق المنشاوي",
+      "title": "076 s - تلاوة رائعه من راوئع الشيخ محمد المنشاوى رحمه الله",
+      "item": "20231007_20231007_1515",
+      "file": "076 s - تلاوة رائعه من راوئع الشيخ محمد المنشاوى رحمه الله.mp3",
+      "sha1": "50e9409c1c3a67f7b98e75ddda105c7a4256e393",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-54eb0f2fe5731be32b38301613c1adae50fac33b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "077 s - تلاوه نادره للشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "077 s - تلاوه نادره للشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "54eb0f2fe5731be32b38301613c1adae50fac33b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-727ebe635d4ead5ce0fff0ada6d19d17fd773dfb",
+      "reader": "محمد صديق المنشاوي",
+      "title": "078 s - تلاوة عطرة للقارئ الشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "078 s - تلاوة عطرة للقارئ الشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "727ebe635d4ead5ce0fff0ada6d19d17fd773dfb",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-1112eae4785e6cd4160049b751fdf65dc7a2d2f0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "079 s - روائع الصوت الباكى محمد صديق المنشاوي رحمه الله عليه",
+      "item": "20231007_20231007_1515",
+      "file": "079 s - روائع الصوت الباكى محمد صديق المنشاوي رحمه الله عليه.mp3",
+      "sha1": "1112eae4785e6cd4160049b751fdf65dc7a2d2f0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-d27622fb426140999ce87422dc5a8258532e3ad9",
+      "reader": "محمد صديق المنشاوي",
+      "title": "080 s - روائع المنشاوي 💙 🌸 💙 (128 kbps)",
+      "item": "20231007_20231007_1515",
+      "file": "080 s - روائع المنشاوي 💙 🌸 💙 (128 kbps).mp3",
+      "sha1": "d27622fb426140999ce87422dc5a8258532e3ad9",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-3580ae820440dcf4d2c0b4d92bd070dba672db56",
+      "reader": "محمد صديق المنشاوي",
+      "title": "081 s - روائع!! الشيخ المنشاوي معلم قرأه القرآن الكريم رحمه الله عليه",
+      "item": "20231007_20231007_1515",
+      "file": "081 s - روائع!! الشيخ المنشاوي معلم قرأه القرآن الكريم رحمه الله عليه.mp3",
+      "sha1": "3580ae820440dcf4d2c0b4d92bd070dba672db56",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-e831152036628a3b77d850cba13d8a7cddb8c305",
+      "reader": "محمد صديق المنشاوي",
+      "title": "081 s - صوت_ من السماء Shorts#محمد صديق المنشاوي عملاق قراءه القران الكريم",
+      "item": "20231007_20231007_1515",
+      "file": "081 s - صوت_ من السماء Shorts#محمد صديق المنشاوي عملاق قراءه القران الكريم.mp3",
+      "sha1": "e831152036628a3b77d850cba13d8a7cddb8c305",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a399bc1949050a88c1b2ab00c08625eefa6208d5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "083 s - عملاق قراءه القرأن الكريم !!! الشيخ المنشاوي رحمه الله عليه",
+      "item": "20231007_20231007_1515",
+      "file": "083 s - عملاق قراءه القرأن الكريم !!! الشيخ المنشاوي رحمه الله عليه.mp3",
+      "sha1": "a399bc1949050a88c1b2ab00c08625eefa6208d5",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-45c49c019f0901bc43ff3a0f6991ff4b623e03d3",
+      "reader": "محمد صديق المنشاوي",
+      "title": "084 s - قراءه من قلب خاشع للقراءن !!! محمد صديق المنشاوي !! الصوت الباكى",
+      "item": "20231007_20231007_1515",
+      "file": "084 s - قراءه من قلب خاشع للقراءن !!! محمد صديق المنشاوي !! الصوت الباكى.mp3",
+      "sha1": "45c49c019f0901bc43ff3a0f6991ff4b623e03d3",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-4d9ee12f1d60899edf69d073e3fa974f43f895c9",
+      "reader": "محمد صديق المنشاوي",
+      "title": "085  s 85 من البروج سورة البروج تلاوة خاشعة للقارئ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "085  s 85 من البروج سورة البروج تلاوة خاشعة للقارئ محمد صديق المنشاوي.mp3",
+      "sha1": "4d9ee12f1d60899edf69d073e3fa974f43f895c9",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-20d97f56fc0901878a516a4d592139d1040ef688",
+      "reader": "محمد صديق المنشاوي",
+      "title": "086 s - قران الكريم بصوت الشيخ محمد صديق المنشاوي (رحمه الله )تلاوة خاشعة",
+      "item": "20231007_20231007_1515",
+      "file": "086 s - قران الكريم بصوت الشيخ محمد صديق المنشاوي (رحمه الله )تلاوة خاشعة.mp3",
+      "sha1": "20d97f56fc0901878a516a4d592139d1040ef688",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-f5ce8f87629ad9f1fd31b2bea0a310046cafa916",
+      "reader": "محمد صديق المنشاوي",
+      "title": "087 s - قرأن كريم !!! بصوت الشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "087 s - قرأن كريم !!! بصوت الشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "f5ce8f87629ad9f1fd31b2bea0a310046cafa916",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-86c85a984929587a9a22641aea9416f29108eb07",
+      "reader": "محمد صديق المنشاوي",
+      "title": "088 s - من أروع ماقرأ المنشاوى !! هو فيه بعد كده حلاوه وخشوع !!! محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "088 s - من أروع ماقرأ المنشاوى !! هو فيه بعد كده حلاوه وخشوع !!! محمد صديق المنشاوي.mp3",
+      "sha1": "86c85a984929587a9a22641aea9416f29108eb07",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a4652071a59815bea9876756feef6d7a7f8a6e30",
+      "reader": "محمد صديق المنشاوي",
+      "title": "089  s 89 من النجم إبداع وخشوع في تلاوة جميلة جداً من سورة النجم",
+      "item": "20231007_20231007_1515",
+      "file": "089  s 89 من النجم إبداع وخشوع في تلاوة جميلة جداً من سورة النجم.mp3",
+      "sha1": "a4652071a59815bea9876756feef6d7a7f8a6e30",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-25d395a16c86ac27a124ba16956b6bb77eb43726",
+      "reader": "محمد صديق المنشاوي",
+      "title": "089 s - من اندر التلاوات للشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "089 s - من اندر التلاوات للشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "25d395a16c86ac27a124ba16956b6bb77eb43726",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-f01771e4b2c6d0333f297438b033200a63f70aa0",
+      "reader": "محمد صديق المنشاوي",
+      "title": "09  s 9 من التوبة « لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا » تجليات عجيبة في هذه التلاوة الخاش",
+      "item": "20231007_20231007_1515",
+      "file": "09  s 9 من التوبة « لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا » تجليات عجيبة في هذه التلاوة الخاش.mp3",
+      "sha1": "f01771e4b2c6d0333f297438b033200a63f70aa0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a69286dfe1af71dc6329604887db6c42776f009f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "090 s - من روائع الشيخ المنشاوي (128 kbps)",
+      "item": "20231007_20231007_1515",
+      "file": "090 s - من روائع الشيخ المنشاوي (128 kbps).mp3",
+      "sha1": "a69286dfe1af71dc6329604887db6c42776f009f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-328c34bac4d27b34d656d062c3a041ce527cb506",
+      "reader": "محمد صديق المنشاوي",
+      "title": "091 s - والأمر يومئذ لله #المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "091 s - والأمر يومئذ لله #المنشاوي.mp3",
+      "sha1": "328c34bac4d27b34d656d062c3a041ce527cb506",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-85b912f9def03d81f494391e629792b1c55aeee2",
+      "reader": "محمد صديق المنشاوي",
+      "title": "093 s - وجئ يومئذ بجهنم 😭😭 المقطع القرآني المنتظر بشدة للشيخ المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "093 s - وجئ يومئذ بجهنم 😭😭 المقطع القرآني المنتظر بشدة للشيخ المنشاوي.mp3",
+      "sha1": "85b912f9def03d81f494391e629792b1c55aeee2",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-1bf7215bb50bf074eec3af956917c085cc792108",
+      "reader": "محمد صديق المنشاوي",
+      "title": "094 s أفضل نهاوند في التاريخ للمنشاوي ♥️",
+      "item": "20231007_20231007_1515",
+      "file": "094 s أفضل نهاوند في التاريخ للمنشاوي ♥️.mp3",
+      "sha1": "1bf7215bb50bf074eec3af956917c085cc792108",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-1e4d48a368229c5b671fdeeabdb52d0428aba4a6",
+      "reader": "محمد صديق المنشاوي",
+      "title": "095 s تتچافى چنوبهم عن المضاچع يدعون ربهم خوفاً وطمعا !!! الشيخ المنشاوي 😭😭",
+      "item": "20231007_20231007_1515",
+      "file": "095 s تتچافى چنوبهم عن المضاچع يدعون ربهم خوفاً وطمعا !!! الشيخ المنشاوي 😭😭.mp3",
+      "sha1": "1e4d48a368229c5b671fdeeabdb52d0428aba4a6",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-065d40401d60361a4a47b7bed05209da478162c7",
+      "reader": "محمد صديق المنشاوي",
+      "title": "096 s 96 العلق الشيخ محمد صديق المنشاوي  تلاوة خاشعة سورة العلق",
+      "item": "20231007_20231007_1515",
+      "file": "096 s 96 العلق الشيخ محمد صديق المنشاوي  تلاوة خاشعة سورة العلق.mp3",
+      "sha1": "065d40401d60361a4a47b7bed05209da478162c7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-77cb3eff38b2ee940832c5311385323f19935cf8",
+      "reader": "محمد صديق المنشاوي",
+      "title": "096 s روائع المنشاوي_                 shorts",
+      "item": "20231007_20231007_1515",
+      "file": "096 s روائع المنشاوي_                 shorts.mp3",
+      "sha1": "77cb3eff38b2ee940832c5311385323f19935cf8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-d8074a168ea8c03885818c12ded076f8cf1144d2",
+      "reader": "محمد صديق المنشاوي",
+      "title": "097 s سورة الرحمن تلاوة خالدة من روائع الشيخ المنشاوي 💙",
+      "item": "20231007_20231007_1515",
+      "file": "097 s سورة الرحمن تلاوة خالدة من روائع الشيخ المنشاوي 💙.mp3",
+      "sha1": "d8074a168ea8c03885818c12ded076f8cf1144d2",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-e67aa4da2a7162f2a495a3707eabe066091086c1",
+      "reader": "محمد صديق المنشاوي",
+      "title": "098 s مقطع قصير للشيخ محمد صديق المنشاوي سيبهرك",
+      "item": "20231007_20231007_1515",
+      "file": "098 s مقطع قصير للشيخ محمد صديق المنشاوي سيبهرك.mp3",
+      "sha1": "e67aa4da2a7162f2a495a3707eabe066091086c1",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-7d61dac4c40af79472bfa00fdc457c98bb0f6d8b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "099 s مقطع يبكى الحجر !!! محمد صديق المنشاوي !!! القلب الخاشع للقرأن 😭😭",
+      "item": "20231007_20231007_1515",
+      "file": "099 s مقطع يبكى الحجر !!! محمد صديق المنشاوي !!! القلب الخاشع للقرأن 😭😭.mp3",
+      "sha1": "7d61dac4c40af79472bfa00fdc457c98bb0f6d8b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-b260bdf0c981f0d48eeb1e9389d4e57047ceaf0d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "100 s من روائع المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "100 s من روائع المنشاوي.mp3",
+      "sha1": "b260bdf0c981f0d48eeb1e9389d4e57047ceaf0d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-31db7a39a101dffab186c273b19b2e081cc12c09",
+      "reader": "محمد صديق المنشاوي",
+      "title": "101 s ابتهال نادر للشيخ محمد صديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "101 s ابتهال نادر للشيخ محمد صديق المنشاوي.mp3",
+      "sha1": "31db7a39a101dffab186c273b19b2e081cc12c09",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-a71e0c304b5aa4fb2b8f96e29f1fbaedd0e2f8d2",
+      "reader": "محمد صديق المنشاوي",
+      "title": "102 s إبتهال للشيخين عبد الباسط عبد الصمد وصديق المنشاوي",
+      "item": "20231007_20231007_1515",
+      "file": "102 s إبتهال للشيخين عبد الباسط عبد الصمد وصديق المنشاوي.mp3",
+      "sha1": "a71e0c304b5aa4fb2b8f96e29f1fbaedd0e2f8d2",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20231007_20231007_1515"
+    },
+    {
+      "key": "ia-bc3d690580e833a7aa40f3979c45738c5fb43681",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Fussilet (30-51)-Syria Radio",
+      "item": "MuhammedMinshawi",
+      "file": "Fussilet30-51-syriaRadio.mp3",
+      "sha1": "bc3d690580e833a7aa40f3979c45738c5fb43681",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-ae68cf774e69204e081800796417b3a0e469274d",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Nahl(125-128)-Isra(1-14)-Mescidi Huseyin",
+      "item": "MuhammedMinshawi",
+      "file": "Nahl125-128-isra1-14-mescidiHuseyin.mp3",
+      "sha1": "ae68cf774e69204e081800796417b3a0e469274d",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-392a59fdb0fc3c399f0999d17d0c4d8120a74329",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Neml(1-35)-Iraq",
+      "item": "MuhammedMinshawi",
+      "file": "Neml1-35-Iraq.mp3",
+      "sha1": "392a59fdb0fc3c399f0999d17d0c4d8120a74329",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-7542d0138a0db1aebc303ef84b03a1d1037d8207",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Nisa(40-43)",
+      "item": "MuhammedMinshawi",
+      "file": "Nisa40-43.mp3",
+      "sha1": "7542d0138a0db1aebc303ef84b03a1d1037d8207",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-38c264ecda493a6e063b8ea7f8c46a61aad28451",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Nisa(58-70)",
+      "item": "MuhammedMinshawi",
+      "file": "Nisa58-70.mp3",
+      "sha1": "38c264ecda493a6e063b8ea7f8c46a61aad28451",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-efdd5304bf05001a1fa4b90075809933586a32a5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Nisa(58-77)",
+      "item": "MuhammedMinshawi",
+      "file": "Nisa58-77.mp3",
+      "sha1": "efdd5304bf05001a1fa4b90075809933586a32a5",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-b56b1d36b39a33ab125ead0b8ec159bbd8a6f74f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Nisa(74-87)",
+      "item": "MuhammedMinshawi",
+      "file": "Nisa74-87.mp3",
+      "sha1": "b56b1d36b39a33ab125ead0b8ec159bbd8a6f74f",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-00259b633b70486bc623d1c2e31f87e912b3cf03",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Nisa(94-113)-Libya-1958",
+      "item": "MuhammedMinshawi",
+      "file": "Nisa94-113-Libya-1958.mp3",
+      "sha1": "00259b633b70486bc623d1c2e31f87e912b3cf03",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-fa56314fdf658aa6447e8ce3286891c524b856ac",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Rahman(1-78)",
+      "item": "MuhammedMinshawi",
+      "file": "Rahman1-78.mp3",
+      "sha1": "fa56314fdf658aa6447e8ce3286891c524b856ac",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-034b1186b76afca5cad32455660a071beca89f34",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Rahman(46-78)-Fecr(1-30)-Shems(1-15)-Tekasur(1-4cut)",
+      "item": "MuhammedMinshawi",
+      "file": "Rahman46-78-Fecr1-30-Shems1-15-Tekasur1-4cut.mp3",
+      "sha1": "034b1186b76afca5cad32455660a071beca89f34",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-7857d8eb8a5f7e7507cf5c4fac81676a99e2de1b",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Saf(1-14)-Cuma(1-11)-Syria Radio",
+      "item": "MuhammedMinshawi",
+      "file": "Saf1-14-cuma1-11-syriaRadio.mp3",
+      "sha1": "7857d8eb8a5f7e7507cf5c4fac81676a99e2de1b",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-e34f4d4ce9b604f4f98b0bc26239d34c5fdafa58",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Tevbe(122-129)-Yunus(1-17)",
+      "item": "MuhammedMinshawi",
+      "file": "Tevbe122-129-Yunus1-17.mp3",
+      "sha1": "e34f4d4ce9b604f4f98b0bc26239d34c5fdafa58",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-b4f28291407899426c1ea07fdb7c2f90298c5cd8",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Tevbe(25-41)-Libya",
+      "item": "MuhammedMinshawi",
+      "file": "Tevbe25-41-Libya.mp3",
+      "sha1": "b4f28291407899426c1ea07fdb7c2f90298c5cd8",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-32cc5506611012a4f6e425a01db5ee2253c6f4af",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Tevbe(36-40)-Mescidi Huseyin",
+      "item": "MuhammedMinshawi",
+      "file": "Tevbe36-40-mescidiHuseyin.mp3",
+      "sha1": "32cc5506611012a4f6e425a01db5ee2253c6f4af",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-4a3c3b01d18d9e2196a2846ab0aaf98c89cf4dec",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Tevbe(38-42)-Mescidi Aksa",
+      "item": "MuhammedMinshawi",
+      "file": "Tevbe38-42-mescidiAksa.mp3",
+      "sha1": "4a3c3b01d18d9e2196a2846ab0aaf98c89cf4dec",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-1b7fdfc87cf796ff9e5872fe700a916f257e103a",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Tevbe(38-44)-Mescidi Emevi-1958",
+      "item": "MuhammedMinshawi",
+      "file": "Tevbe38-44-mescidiEmevi-1958.mp3",
+      "sha1": "1b7fdfc87cf796ff9e5872fe700a916f257e103a",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-958d1056e877e9d5fa01976fee8b3da427ca1fb5",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Tevbe(38-56)-Syria Radio",
+      "item": "MuhammedMinshawi",
+      "file": "Tevbe38-56-syriaRadio.mp3",
+      "sha1": "958d1056e877e9d5fa01976fee8b3da427ca1fb5",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-89d071e18fdd76b383cf94c2edb12bbdc759069f",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Zuhruf(67-89)-Libya",
+      "item": "MuhammedMinshawi",
+      "file": "Zuhruf67-89-Libya.mp3",
+      "sha1": "89d071e18fdd76b383cf94c2edb12bbdc759069f",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-22306de9b531dfdcf5f81ad490ce23e5efbaca88",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Zuhruf(68-89)-Duhan(1-37)-Libya",
+      "item": "MuhammedMinshawi",
+      "file": "Zuhruf68-89-Duhan1-37-Libya.mp3",
+      "sha1": "22306de9b531dfdcf5f81ad490ce23e5efbaca88",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-a77f90659083ddcdcc7b3e09384d079f298f2120",
+      "reader": "محمد صديق المنشاوي",
+      "title": "Zuhruf(68-89)-Duhan(1-8)-Kadir-Mescidi Huseyin",
+      "item": "MuhammedMinshawi",
+      "file": "Zuhruf68-89-duhan1-8-kadir-mescidiHuseyin.mp3",
+      "sha1": "a77f90659083ddcdcc7b3e09384d079f298f2120",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/MuhammedMinshawi"
+    },
+    {
+      "key": "ia-07d216478cec6cbd58220e797743a7f0a3ab2f9b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "002  2  الشيخ السعيد عبد الصمد الزناتي-مقطع نادر من سورة البقرة-Sheikh Saiid Abdessamad Zanati",
+      "item": "20240303_20240303_1720",
+      "file": "002  2  الشيخ السعيد عبد الصمد الزناتي-مقطع نادر من سورة البقرة-Sheikh Saiid Abdessamad Zanati.mp3",
+      "sha1": "07d216478cec6cbd58220e797743a7f0a3ab2f9b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-05ad125e10292c2c16212fa1b6f72ebfc6c04cc8",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "002 s 2  ما تيسر من سورة البقرة  تسجيل رائع ونادر  الشيخ السعيد عبدالصمد الزناتي HD",
+      "item": "20240303_20240303_1720",
+      "file": "002 s 2  ما تيسر من سورة البقرة  تسجيل رائع ونادر  الشيخ السعيد عبدالصمد الزناتي HD.mp3",
+      "sha1": "05ad125e10292c2c16212fa1b6f72ebfc6c04cc8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-c2dadedaa2fb86cf33ea7e9cacc6f08ba920cf1a",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "003 s 3   الشيخ السعيد عبد الصمد الزناتي سورة ال عمران ١٩٦٥",
+      "item": "20240303_20240303_1720",
+      "file": "003 s 3   الشيخ السعيد عبد الصمد الزناتي سورة ال عمران ١٩٦٥.mp3",
+      "sha1": "c2dadedaa2fb86cf33ea7e9cacc6f08ba920cf1a",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-b75d8663acf3c163ffe602c29b00fe6f67bd8285",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "004 s 4 الشيخ  السعيد عبدالصمد الزناتي  ماتيسر من سورة النساء",
+      "item": "20240303_20240303_1720",
+      "file": "004 s 4 الشيخ  السعيد عبدالصمد الزناتي  ماتيسر من سورة النساء.mp3",
+      "sha1": "b75d8663acf3c163ffe602c29b00fe6f67bd8285",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-7a6c8833c95eb8a35b1cc24efb9608ea2946fad4",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "011 s 11  الشيخ السعيد عبد الصمد الزناتي سورة هود لاول مرة على اليوتيوب JAFAR",
+      "item": "20240303_20240303_1720",
+      "file": "011 s 11  الشيخ السعيد عبد الصمد الزناتي سورة هود لاول مرة على اليوتيوب JAFAR.mp3",
+      "sha1": "7a6c8833c95eb8a35b1cc24efb9608ea2946fad4",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-d28dfa283d63107b3b7091c230493fceb402c80b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "012  12  الشيخ كامل يوسف البهتيمي مقطع خاشع من سورة المزمل",
+      "item": "20240303_20240303_1720",
+      "file": "012  12  الشيخ كامل يوسف البهتيمي مقطع خاشع من سورة المزمل.mp3",
+      "sha1": "d28dfa283d63107b3b7091c230493fceb402c80b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-04da8d41d9b503b234c307e7ccfd1cbabbe66caa",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "012 s 12  إبداع منـقـطـع النظيـر لم أسـمع به تلاوة نادرة من  سورة يوسف   للشيخ السعيد الزناتي  نسخة نقية",
+      "item": "20240303_20240303_1720",
+      "file": "012 s 12  إبداع منـقـطـع النظيـر لم أسـمع به تلاوة نادرة من  سورة يوسف   للشيخ السعيد الزناتي  نسخة نقية.mp3",
+      "sha1": "04da8d41d9b503b234c307e7ccfd1cbabbe66caa",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-eac04d43d0b7de4c67eb3ec51ef95dcdc5f35adc",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "017  17  رااااائعة الاسراء للشيخ السعيد عبدالصمد الزناتى",
+      "item": "20240303_20240303_1720",
+      "file": "017  17  رااااائعة الاسراء للشيخ السعيد عبدالصمد الزناتى.mp3",
+      "sha1": "eac04d43d0b7de4c67eb3ec51ef95dcdc5f35adc",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-cf5eac30376efda04f925c986ae4bee7447a71ab",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "017 s 17  كيف لهذا النور ان يخفت  تلاوة نادرة خاشعة  الإسراء والقصار  للشيخ السعيد الزناتي نسخة نقية",
+      "item": "20240303_20240303_1720",
+      "file": "017 s 17  كيف لهذا النور ان يخفت  تلاوة نادرة خاشعة  الإسراء والقصار  للشيخ السعيد الزناتي نسخة نقية.mp3",
+      "sha1": "cf5eac30376efda04f925c986ae4bee7447a71ab",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-cb946892dfb1ab40d6aeea0d1bcdf9778334560d",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "018 s 18  19   تلاوة نقية للشيخ السعيد عبد الصمد الزناتي ما تيسر من سورتي الكهف ومريم",
+      "item": "20240303_20240303_1720",
+      "file": "018 s 18  19   تلاوة نقية للشيخ السعيد عبد الصمد الزناتي ما تيسر من سورتي الكهف ومريم.mp3",
+      "sha1": "cb946892dfb1ab40d6aeea0d1bcdf9778334560d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-8cec3fb46cabeee475804da65e793e1dabaa943b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "019  19   - وَمَرْيَمَ إبنَتَ عِمْرانَ❤__ الشيخ السعيد عبد الصمد الزناتي__ مقطع جميل جداً بمقام الحجاز (128 kbps)",
+      "item": "20240303_20240303_1720",
+      "file": "019  19   - وَمَرْيَمَ إبنَتَ عِمْرانَ❤__ الشيخ السعيد عبد الصمد الزناتي__ مقطع جميل جداً بمقام الحجاز (128 kbps).mp3",
+      "sha1": "8cec3fb46cabeee475804da65e793e1dabaa943b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-84bdcfe4e582017d52aa766ef97cd1c5a2fbd7ee",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "019 s 19  اروع تلاوات نادره للشيخ السعيد عبدالصمد الزناتى سورة مريم",
+      "item": "20240303_20240303_1720",
+      "file": "019 s 19  اروع تلاوات نادره للشيخ السعيد عبدالصمد الزناتى سورة مريم.mp3",
+      "sha1": "84bdcfe4e582017d52aa766ef97cd1c5a2fbd7ee",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-e3ef22c03b196652fef9f0e36d265b1f0d0600f2",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "020 s 20  تلاوة خاشعة للشيخ السعيد عبد الصمد الزناتي ماتيسر من سورة طه",
+      "item": "20240303_20240303_1720",
+      "file": "020 s 20  تلاوة خاشعة للشيخ السعيد عبد الصمد الزناتي ماتيسر من سورة طه.mp3",
+      "sha1": "e3ef22c03b196652fef9f0e36d265b1f0d0600f2",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-54fe328f6f3811e2b83ea6fe162dee84aee9b57b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "021  21  آخر الانبياء والبلد _بمقام الحجاز بصوت الشيخ السعيد عبدالصمد الزناتى رحمه الله",
+      "item": "20240303_20240303_1720",
+      "file": "021  21  آخر الانبياء والبلد _بمقام الحجاز بصوت الشيخ السعيد عبدالصمد الزناتى رحمه الله.mp3",
+      "sha1": "54fe328f6f3811e2b83ea6fe162dee84aee9b57b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-30794d0b6b083afaca9fe570d0d647c12dc65716",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "021 s 21  تلاوة خاشعة للشيخ السعيد عبد الصمد الزناتي من سورة الأنبياء",
+      "item": "20240303_20240303_1720",
+      "file": "021 s 21  تلاوة خاشعة للشيخ السعيد عبد الصمد الزناتي من سورة الأنبياء.mp3",
+      "sha1": "30794d0b6b083afaca9fe570d0d647c12dc65716",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-e02edc55ea02a122f93da55ad1317edd164454df",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "021 s 48  الشيخ السعيد عبد الصمد الزناتي سورة سوره الفتح",
+      "item": "20240303_20240303_1720",
+      "file": "021 s 48  الشيخ السعيد عبد الصمد الزناتي سورة سوره الفتح.mp3",
+      "sha1": "e02edc55ea02a122f93da55ad1317edd164454df",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-3043a5da5cc9796b79c2dab1adde58a4ae13a327",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "022 s 22  تلاوة نادرة جدا ولأول مرة من سورة الحج والقصار للشيخ السعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "022 s 22  تلاوة نادرة جدا ولأول مرة من سورة الحج والقصار للشيخ السعيد عبد الصمد الزناتي.mp3",
+      "sha1": "3043a5da5cc9796b79c2dab1adde58a4ae13a327",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-1bc6ffefb1c28f019b338691b294064198180b36",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "022 s 49   50  الشيخ السعيد عبد الصمد الزناتي مايتيسر من سورتي الحجرات وق",
+      "item": "20240303_20240303_1720",
+      "file": "022 s 49   50  الشيخ السعيد عبد الصمد الزناتي مايتيسر من سورتي الحجرات وق.mp3",
+      "sha1": "1bc6ffefb1c28f019b338691b294064198180b36",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-6401088cddab8c9c05c271b9764f4d8f6ae6d145",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "023 s 54   55  الشيخ السعيد عبدالصمد الزناتى تلاوة نادرة لما تيسر من سورة  النجم والقمر",
+      "item": "20240303_20240303_1720",
+      "file": "023 s 54   55  الشيخ السعيد عبدالصمد الزناتى تلاوة نادرة لما تيسر من سورة  النجم والقمر.mp3",
+      "sha1": "6401088cddab8c9c05c271b9764f4d8f6ae6d145",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-d39884eeb5c7908c76cb4f7e0fa0eb4801ea49f2",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "024 s 54  55  الشيخ السعيد عبد الصمد الزناتى مايتيسر من اخر القمر والرحمن غزالة 1989",
+      "item": "20240303_20240303_1720",
+      "file": "024 s 54  55  الشيخ السعيد عبد الصمد الزناتى مايتيسر من اخر القمر والرحمن غزالة 1989.mp3",
+      "sha1": "d39884eeb5c7908c76cb4f7e0fa0eb4801ea49f2",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-21cd912fabac46ea7a3131563eb625ee16126be9",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "025  25   الشيخ سعيد عبدالصمد الزناتي_مقطع جميل من سورة الفرقان",
+      "item": "20240303_20240303_1720",
+      "file": "025  25   الشيخ سعيد عبدالصمد الزناتي_مقطع جميل من سورة الفرقان.mp3",
+      "sha1": "21cd912fabac46ea7a3131563eb625ee16126be9",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-b3fe97fa0833e408c12a62cb513fa52015b25d5f",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "025 s 25  الشيخ السعيد عبد الصمد الزناتي سورة الفرقان من روائع الثمانينات",
+      "item": "20240303_20240303_1720",
+      "file": "025 s 25  الشيخ السعيد عبد الصمد الزناتي سورة الفرقان من روائع الثمانينات.mp3",
+      "sha1": "b3fe97fa0833e408c12a62cb513fa52015b25d5f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-e66cf3c1524db7ff5e9f6e4c97822571fbe6f786",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "025 s 59  66   69   الشيخ السعيد عبدالصمد الزناتى- ما تيسر من سور الحشر والتحريم والحاقة",
+      "item": "20240303_20240303_1720",
+      "file": "025 s 59  66   69   الشيخ السعيد عبدالصمد الزناتى- ما تيسر من سور الحشر والتحريم والحاقة.mp3",
+      "sha1": "e66cf3c1524db7ff5e9f6e4c97822571fbe6f786",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-765f7318e26dc3a7c397be383d882417a4684ab0",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "026 s 59  69  من سورتى الحشر و الحاقة 020414  السعيد عبدالصمد الزناتى",
+      "item": "20240303_20240303_1720",
+      "file": "026 s 59  69  من سورتى الحشر و الحاقة 020414  السعيد عبدالصمد الزناتى.mp3",
+      "sha1": "765f7318e26dc3a7c397be383d882417a4684ab0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-7f1d45066fa2cc39ac7898d4e5d9a40dd28c0d66",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "028  الشيخ سعيد عبدالصمد الزناتي - سورة القصص - مقطع ممتاز",
+      "item": "20240303_20240303_1720",
+      "file": "028  الشيخ سعيد عبدالصمد الزناتي - سورة القصص - مقطع ممتاز.mp3",
+      "sha1": "7f1d45066fa2cc39ac7898d4e5d9a40dd28c0d66",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-192cef77c97b453f0ea377d47ccddc15de98b41a",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "028 s 28  تلاوة روعة لسورة القصص للشيخ السعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "028 s 28  تلاوة روعة لسورة القصص للشيخ السعيد عبد الصمد الزناتي.mp3",
+      "sha1": "192cef77c97b453f0ea377d47ccddc15de98b41a",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-183a1d7c3c91036505c22d238ea75989ce220149",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "033 s 33  الشيخ السعيد عبد الصمد الزناتي سورة الاحزاب والقصار",
+      "item": "20240303_20240303_1720",
+      "file": "033 s 33  الشيخ السعيد عبد الصمد الزناتي سورة الاحزاب والقصار.mp3",
+      "sha1": "183a1d7c3c91036505c22d238ea75989ce220149",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-63bec9cbca0d745c4af6afd6ef77b9538c6c03e0",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "035 s 35 الشيخ  السعيد عبدالصمد الزناتي  ماتيسر من سورة فاطر",
+      "item": "20240303_20240303_1720",
+      "file": "035 s 35 الشيخ  السعيد عبدالصمد الزناتي  ماتيسر من سورة فاطر.mp3",
+      "sha1": "63bec9cbca0d745c4af6afd6ef77b9538c6c03e0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-07fefb3771ceb1268702e425397d63d9944b2a58",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "040s 40 سورة غافر - الشيخ السعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "040s 40 سورة غافر - الشيخ السعيد عبد الصمد الزناتي.mp3",
+      "sha1": "07fefb3771ceb1268702e425397d63d9944b2a58",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-1baf0085983092cfd7446ba1db69c2ec4fc115ef",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "041 s 41  تلاوة نادرة سورة فصلت الشيخ سعيد عبدالصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "041 s 41  تلاوة نادرة سورة فصلت الشيخ سعيد عبدالصمد الزناتي.mp3",
+      "sha1": "1baf0085983092cfd7446ba1db69c2ec4fc115ef",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-a2cfb10cb197af7981a08b166605980981b64ed4",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "042 s 42  الشيخ السعيد عبد الصمد الزناتى سورة الشورى عام 1989 بجودة عالية 🌻",
+      "item": "20240303_20240303_1720",
+      "file": "042 s 42  الشيخ السعيد عبد الصمد الزناتى سورة الشورى عام 1989 بجودة عالية 🌻.mp3",
+      "sha1": "a2cfb10cb197af7981a08b166605980981b64ed4",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-28e69bcb6cb847ded8709528f749066752ec1d9f",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "048 s 48    الشيخ السعيد عبدالصمد الزناتى وما تيسر من سور الفتح والبلد والضحى",
+      "item": "20240303_20240303_1720",
+      "file": "048 s 48    الشيخ السعيد عبدالصمد الزناتى وما تيسر من سور الفتح والبلد والضحى.mp3",
+      "sha1": "28e69bcb6cb847ded8709528f749066752ec1d9f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-b70827eff52b36205214287a6dc7b35b5b417032",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "055  55   الشيخ سعيد عبد الصمد الزناتي مقطع من سورة الرحمن",
+      "item": "20240303_20240303_1720",
+      "file": "055  55   الشيخ سعيد عبد الصمد الزناتي مقطع من سورة الرحمن.mp3",
+      "sha1": "b70827eff52b36205214287a6dc7b35b5b417032",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-0912165b2ff1b91e23da5850498eeef1eb6ce2ae",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "059 s 59  من سورة الحشر و قصار السور  السعيد عبدالصمد الزناتى",
+      "item": "20240303_20240303_1720",
+      "file": "059 s 59  من سورة الحشر و قصار السور  السعيد عبدالصمد الزناتى.mp3",
+      "sha1": "0912165b2ff1b91e23da5850498eeef1eb6ce2ae",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-ad0ef66ebcf0c6acaede1a6737ee822482b466c6",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "066 s 66  تلاوة نادرة خاشعة سورة التحريم الشيخ  السعيد عبدالصمد الزناتى",
+      "item": "20240303_20240303_1720",
+      "file": "066 s 66  تلاوة نادرة خاشعة سورة التحريم الشيخ  السعيد عبدالصمد الزناتى.mp3",
+      "sha1": "ad0ef66ebcf0c6acaede1a6737ee822482b466c6",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-07079fe2d6c3d398c98e9b0ea1c8d58f1ae2d97d",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "067  67  مقطع رائع لملك الحجاز الشيخ السعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "067  67  مقطع رائع لملك الحجاز الشيخ السعيد عبد الصمد الزناتي.mp3",
+      "sha1": "07079fe2d6c3d398c98e9b0ea1c8d58f1ae2d97d",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-246fc73e641dc8c4f117e15a3b5ce640131d9fcd",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "068 s 16  الفرقان مقطع مقام نهاوند جميل الشيخ سعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "068 s 16  الفرقان مقطع مقام نهاوند جميل الشيخ سعيد عبد الصمد الزناتي.mp3",
+      "sha1": "246fc73e641dc8c4f117e15a3b5ce640131d9fcd",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-f5b96ffef803d5e08da55d9efac5d902a7532fe0",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "069  69    الشيخ السعيد عبدالصمد الزناتى   _.. سورة الحاقة من التسجيلات الخالدة",
+      "item": "20240303_20240303_1720",
+      "file": "069  69    الشيخ السعيد عبدالصمد الزناتى   _.. سورة الحاقة من التسجيلات الخالدة.mp3",
+      "sha1": "f5b96ffef803d5e08da55d9efac5d902a7532fe0",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-a8e9c7e191af47133fcb840b938674526d67339b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "069 s 69  تلاوة نادرة روعة سورة الحاقة - للشيخ السعيد عبد الصمد الزناتى",
+      "item": "20240303_20240303_1720",
+      "file": "069 s 69  تلاوة نادرة روعة سورة الحاقة - للشيخ السعيد عبد الصمد الزناتى.mp3",
+      "sha1": "a8e9c7e191af47133fcb840b938674526d67339b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-4e790c24b6e0750d2251d82398685c6feecc2564",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "071 s 71 قل من استمع لهذه التلاوة النادرة من  سورة نوح   للشيخ السعيد الزناتي  نسخة نقية",
+      "item": "20240303_20240303_1720",
+      "file": "071 s 71 قل من استمع لهذه التلاوة النادرة من  سورة نوح   للشيخ السعيد الزناتي  نسخة نقية.mp3",
+      "sha1": "4e790c24b6e0750d2251d82398685c6feecc2564",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-715f9da44e12e76ee1dc62cb44214b332c64da1c",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "073 s 73  الشيخ السعيد عبد الصمد الزناتي تلاوة نادرة من سورة المزمل وقصار السور من القيطون 1988",
+      "item": "20240303_20240303_1720",
+      "file": "073 s 73  الشيخ السعيد عبد الصمد الزناتي تلاوة نادرة من سورة المزمل وقصار السور من القيطون 1988.mp3",
+      "sha1": "715f9da44e12e76ee1dc62cb44214b332c64da1c",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-c3038762ca9af74b1586cdcdcdcabfae4896fdb8",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "075  75  مقطع رائع للشيخ السعيد عبد الصمد الزناتي من سورة القيامة",
+      "item": "20240303_20240303_1720",
+      "file": "075  75  مقطع رائع للشيخ السعيد عبد الصمد الزناتي من سورة القيامة.mp3",
+      "sha1": "c3038762ca9af74b1586cdcdcdcabfae4896fdb8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-c38510b11e339f001555994bb059d3a716fd9c1c",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "079 s 79  مكتبة احمد فاروق الشيخ  السعيد عبد الصمد الزناتى سورة النازعات ٠٥٠٢٣٣٣١٢٠",
+      "item": "20240303_20240303_1720",
+      "file": "079 s 79  مكتبة احمد فاروق الشيخ  السعيد عبد الصمد الزناتى سورة النازعات ٠٥٠٢٣٣٣١٢٠.mp3",
+      "sha1": "c38510b11e339f001555994bb059d3a716fd9c1c",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-35840b84568eb8742ee92949dc431f2e351304a8",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "086 s 86  87  89  الشيخ السعيد عبدالصمد الزناتى وما تيسر من سور الطارق والأعلى والفجر",
+      "item": "20240303_20240303_1720",
+      "file": "086 s 86  87  89  الشيخ السعيد عبدالصمد الزناتى وما تيسر من سور الطارق والأعلى والفجر.mp3",
+      "sha1": "35840b84568eb8742ee92949dc431f2e351304a8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-1b11a790c2f2d5a1a95878a9a3eb0709e30f7af5",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "089 s 89 سوره الفجر  السعيد عبدالصمد الزناتى  أصدار قرآني عالي الجودة",
+      "item": "20240303_20240303_1720",
+      "file": "089 s 89 سوره الفجر  السعيد عبدالصمد الزناتى  أصدار قرآني عالي الجودة.mp3",
+      "sha1": "1b11a790c2f2d5a1a95878a9a3eb0709e30f7af5",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-6e861fa19c4a501f5d2940824e1f5aedee2d9d02",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "090 s 90  سورة البلد       مولانا الشيخ السعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "090 s 90  سورة البلد       مولانا الشيخ السعيد عبد الصمد الزناتي.mp3",
+      "sha1": "6e861fa19c4a501f5d2940824e1f5aedee2d9d02",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-538c8078b1c16bd6503ea192901732134362de97",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "091 s 91 مقطع رائع من سورة الشمس  الشيخ السعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "091 s 91 مقطع رائع من سورة الشمس  الشيخ السعيد عبد الصمد الزناتي.mp3",
+      "sha1": "538c8078b1c16bd6503ea192901732134362de97",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-59eeea89fe69401bca1838b12b582d04a28c0c92",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "095 s 95  الشيخ سعيد عبد الصمد الزناتي مقطع خاشع من سورة التين",
+      "item": "20240303_20240303_1720",
+      "file": "095 s 95  الشيخ سعيد عبد الصمد الزناتي مقطع خاشع من سورة التين.mp3",
+      "sha1": "59eeea89fe69401bca1838b12b582d04a28c0c92",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-d40995883fca9c03754242fae34279d97d642d92",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "096 s 96  العلق كاملة من روائع الشيخ سعيد عبد الصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "096 s 96  العلق كاملة من روائع الشيخ سعيد عبد الصمد الزناتي.mp3",
+      "sha1": "d40995883fca9c03754242fae34279d97d642d92",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-8dc45013b2ff886ccc6bf1db5486ae14ba883264",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "102s 102  الشيخ السعيد عبدالصمد الزناتي - سورة التكاثر - روووعة",
+      "item": "20240303_20240303_1720",
+      "file": "102s 102  الشيخ السعيد عبدالصمد الزناتي - سورة التكاثر - روووعة.mp3",
+      "sha1": "8dc45013b2ff886ccc6bf1db5486ae14ba883264",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-dd7647fc08f1ccc01b9f3c41657a7fefb652f178",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "105 s 105  تلاوة خاشعة لسورة الفيل للشيخ السعيد عبدالصمد الزناتى",
+      "item": "20240303_20240303_1720",
+      "file": "105 s 105  تلاوة خاشعة لسورة الفيل للشيخ السعيد عبدالصمد الزناتى.mp3",
+      "sha1": "dd7647fc08f1ccc01b9f3c41657a7fefb652f178",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-9c44c92b9c0a3ccc4bb086b53fa6bd48454571b7",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "109  109   109نوادر السعيد عبد الصمد الزناتى سورة الكافرون",
+      "item": "20240303_20240303_1720",
+      "file": "109  109   109نوادر السعيد عبد الصمد الزناتى سورة الكافرون.mp3",
+      "sha1": "9c44c92b9c0a3ccc4bb086b53fa6bd48454571b7",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-04bb9247de0f0bafb978a987d0a2acaa49a6a835",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "110s 110  الشيخ السعيد عبدالصمد الزناتي سوره النصر روعه",
+      "item": "20240303_20240303_1720",
+      "file": "110s 110  الشيخ السعيد عبدالصمد الزناتي سوره النصر روعه.mp3",
+      "sha1": "04bb9247de0f0bafb978a987d0a2acaa49a6a835",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-01f090cb4902a55778f6894fede2abed3c9fca0f",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "115  (يَوۡمَ نَطۡوِي ٱلسَّمَآءَ_..) بصوت الشيخ سعيد عبد الصمد زناتي(مقام الحجاز)",
+      "item": "20240303_20240303_1720",
+      "file": "115  (يَوۡمَ نَطۡوِي ٱلسَّمَآءَ_..) بصوت الشيخ سعيد عبد الصمد زناتي(مقام الحجاز).mp3",
+      "sha1": "01f090cb4902a55778f6894fede2abed3c9fca0f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-465e5677b2f5a505b5bf8feb3a484a36e2829bfb",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "115 s الشيخ  السعيد عبدالصمد الزناتي  ماتيسر من قصار السور",
+      "item": "20240303_20240303_1720",
+      "file": "115 s الشيخ  السعيد عبدالصمد الزناتي  ماتيسر من قصار السور.mp3",
+      "sha1": "465e5677b2f5a505b5bf8feb3a484a36e2829bfb",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-907a62ac73efe5e69daa89428d04e00ea17d079f",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "116  الشيخ الذي كان يتواضع مع جميع الطبقات_!؟... السعيد عبدالصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "116  الشيخ الذي كان يتواضع مع جميع الطبقات_!؟... السعيد عبدالصمد الزناتي.mp3",
+      "sha1": "907a62ac73efe5e69daa89428d04e00ea17d079f",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-76e10eeb9920d21648d17a9f5026521e2514b668",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "116YouTube   مقطع للقارئ السعيد عبدالصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "116YouTube   مقطع للقارئ السعيد عبدالصمد الزناتي.mp3",
+      "sha1": "76e10eeb9920d21648d17a9f5026521e2514b668",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-8e18311ca3437920b9482f32a6791e8eb76db7b8",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "117 الشيخ السعيد الزناتي والاداء الساحر بمقام الحجاز",
+      "item": "20240303_20240303_1720",
+      "file": "117 الشيخ السعيد الزناتي والاداء الساحر بمقام الحجاز.mp3",
+      "sha1": "8e18311ca3437920b9482f32a6791e8eb76db7b8",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-56f9de0604235902a52998219543263726963e78",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "118  118 مقطع مبكي للجوهرة  💚 الشيخ السعيد عبدالصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "118  118 مقطع مبكي للجوهرة  💚 الشيخ السعيد عبدالصمد الزناتي.mp3",
+      "sha1": "56f9de0604235902a52998219543263726963e78",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-84408c39acf501bcc1f497189c40ba9369139e6b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "119  مولانا فضيلة الشيخ السعيد عبدالصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "119  مولانا فضيلة الشيخ السعيد عبدالصمد الزناتي.mp3",
+      "sha1": "84408c39acf501bcc1f497189c40ba9369139e6b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-e312172952ef4cb1cdc9da336ed8a8570136ae91",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "120   🔥 عبد الصمد الزناتي 💞 والأرض وما طحاها 💞 مقام النهاوند 💗 مقطع نادر",
+      "item": "20240303_20240303_1720",
+      "file": "120   🔥 عبد الصمد الزناتي 💞 والأرض وما طحاها 💞 مقام النهاوند 💗 مقطع نادر.mp3",
+      "sha1": "e312172952ef4cb1cdc9da336ed8a8570136ae91",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-8f8516cc30a8fa764dbbcecbcb3bccdcfb449c3b",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "121 الشيخ السعيد عبد الصمد الزناتى مقطع رائع جدا",
+      "item": "20240303_20240303_1720",
+      "file": "121 الشيخ السعيد عبد الصمد الزناتى مقطع رائع جدا.mp3",
+      "sha1": "8f8516cc30a8fa764dbbcecbcb3bccdcfb449c3b",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-fb15baf356a68c2d5b1babd0958e6710a03e1e24",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "122  نهاوند للشيخ السعيد عبدالصمد الزناتي",
+      "item": "20240303_20240303_1720",
+      "file": "122  نهاوند للشيخ السعيد عبدالصمد الزناتي.mp3",
+      "sha1": "fb15baf356a68c2d5b1babd0958e6710a03e1e24",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    },
+    {
+      "key": "ia-8d3cdc80d740ceee4975fff7487e197065037cdf",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "title": "123  جواب الجواب خرافي مقام الحجاز المشهور للشيخ السعيد عبدالصمد الزناتي رووووووعة",
+      "item": "20240303_20240303_1720",
+      "file": "123  جواب الجواب خرافي مقام الحجاز المشهور للشيخ السعيد عبدالصمد الزناتي رووووووعة.mp3",
+      "sha1": "8d3cdc80d740ceee4975fff7487e197065037cdf",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/20240303_20240303_1720"
+    }
+  ]
+}
