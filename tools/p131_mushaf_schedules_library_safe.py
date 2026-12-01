@@ -561,4 +561,15 @@ class P131ListenSchedulesTest {
     }
 }
 ''')
+
+# P131 compile fix: forward the initial reminder to the private index composable
+# and consume it once at the parent level so returning from the reader does not reopen it.
+edit(ui+'QuranScreen.kt',[
+('    var showSearch by remember { mutableStateOf(false) }','    var p131InitialReminder by remember(initialListenReminderId) { mutableStateOf<String?>(initialListenReminderId) }\n    var showSearch by remember { mutableStateOf(false) }'),
+('            QuranIndexScreen(\n                repo = repo,','            QuranIndexScreen(\n                initialListenReminderId = p131InitialReminder,\n                onInitialReminderConsumed = { p131InitialReminder = null },\n                repo = repo,'),
+('    onOpenPage: (Int) -> Unit = {},\n) {','    onOpenPage: (Int) -> Unit = {},\n    initialListenReminderId: String? = null,\n    onInitialReminderConsumed: () -> Unit = {},\n) {'),
+('    var p129ListenHub by remember(initialListenReminderId) { mutableStateOf(initialListenReminderId!=null) }\n    var p131ReminderId by remember(initialListenReminderId){mutableStateOf(initialListenReminderId)}','    var p129ListenHub by remember { mutableStateOf(initialListenReminderId!=null) }\n    var p131ReminderId by remember { mutableStateOf<String?>(initialListenReminderId) }\n    LaunchedEffect(initialListenReminderId) { if(initialListenReminderId!=null){p131ReminderId=initialListenReminderId;p129ListenHub=true} }'),
+('reminderId=p131ReminderId,onReminderConsumed={p131ReminderId=null},','reminderId=p131ReminderId,onReminderConsumed={p131ReminderId=null;onInitialReminderConsumed()},')
+])
+
 print("P131 adaptive layout, multiple reminders, searchable reciter directory; no Quran asset changed")
