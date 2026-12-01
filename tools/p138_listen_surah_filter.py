@@ -46,7 +46,7 @@ t=once(t,'    var selected by remember{mutableStateOf<String?>(null)}','''    va
     val readerList=remember(selected,catalog){catalog.filter{it.reader==selected}}
     val selectedSurah=surahs.firstOrNull{it.number==surahFilter}
     val list=remember(readerList,selectedSurah){if(selectedSurah==null)readerList else readerList.filter{p138TitleMatchesSurah(it.title,selectedSurah.name,selectedSurah.number)}}
-    val availableSurahs=remember(readerList,surahs){surahs.filter{s->readerList.any{p138TitleMatchesSurah(it.title,s.name,s.number)}}}
+    val availableSurahs=surahs
     if(filterDialog)P138SurahFilterDialog(availableSurahs,surahFilter,{filterDialog=false}){number->
         surahFilter=number;filterDialog=false
     }''')
