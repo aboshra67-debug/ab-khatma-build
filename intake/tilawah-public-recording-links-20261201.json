@@ -1,0 +1,760 @@
+{
+  "schema": 1,
+  "status": "public_source_links_only",
+  "source": "Tilawah.net",
+  "records": [
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-114-alnas-46363",
+      "key": "tilawah-46363"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-103-alaasr-46352",
+      "key": "tilawah-46352"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-104-alhmz-46353",
+      "key": "tilawah-46353"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-105-alfyl-46354",
+      "key": "tilawah-46354"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-106-krysh-46355",
+      "key": "tilawah-46355"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-107-almaaaon-46356",
+      "key": "tilawah-46356"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-108-alkothr-46357",
+      "key": "tilawah-46357"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-109-alkafron-46358",
+      "key": "tilawah-46358"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-110-alnsr-46359",
+      "key": "tilawah-46359"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-111-almsd-46360",
+      "key": "tilawah-46360"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-112-alakhlas-46361",
+      "key": "tilawah-46361"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-113-alflk-46362",
+      "key": "tilawah-46362"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-087-alaaal-46336",
+      "key": "tilawah-46336"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-001-alfath-46250",
+      "key": "tilawah-46250"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-002-albkr-46251",
+      "key": "tilawah-46251"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-003-al-aamran-46252",
+      "key": "tilawah-46252"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-102-altkathr-46351",
+      "key": "tilawah-46351"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-088-alghashy-46337",
+      "key": "tilawah-46337"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-089-alfgr-46338",
+      "key": "tilawah-46338"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-090-albld-46339",
+      "key": "tilawah-46339"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-091-alshms-46340",
+      "key": "tilawah-46340"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-092-allyl-46341",
+      "key": "tilawah-46341"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-093-aldh-46342",
+      "key": "tilawah-46342"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-094-alshrh-46343",
+      "key": "tilawah-46343"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-095-altyn-46344",
+      "key": "tilawah-46344"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-096-alaalk-46345",
+      "key": "tilawah-46345"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-097-alkdr-46346",
+      "key": "tilawah-46346"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-098-albyn-46347",
+      "key": "tilawah-46347"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-099-alzlzl-46348",
+      "key": "tilawah-46348"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "source": "https://tilawah.net/audios/aabdalbast-aabdalsmd-100-alaaadyat-46349",
+      "key": "tilawah-46349"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-alfth-oalhgrat-55514",
+      "key": "tilawah-55514"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-alzkhrf-68-llakhr-55512",
+      "key": "tilawah-55512"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-275-oal-aamran-28-alfkr-9-51894",
+      "key": "tilawah-51894"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-mn-alngm-31-al-alrhmn-78-alfkr-29-51914",
+      "key": "tilawah-51914"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-mn-k-16-al-alngm-30-alfkr-28-51913",
+      "key": "tilawah-51913"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-mn-mhmd-33-al-k-15-alfkr-27-51912",
+      "key": "tilawah-51912"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sorta-ghafr-66-ofslt-54-alfkr-26-51911",
+      "key": "tilawah-51911"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-s-71-oalzmr-64-alfkr-25-51910",
+      "key": "tilawah-51910"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sorta-mrym-1-oth-16-alfkr-24-51909",
+      "key": "tilawah-51909"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alkhf-32-110-alfkr-23-51908",
+      "key": "tilawah-51908"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-almayd-59-104-alfkr-15-51900",
+      "key": "tilawah-51900"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-almayd-20-58-alfkr-14-51899",
+      "key": "tilawah-51899"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alnsaaa-131-173-alfkr-13-51898",
+      "key": "tilawah-51898"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alnsaaa-88-130-alfkr-12-51897",
+      "key": "tilawah-51897"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alnsaaa-43-87-alfkr-11-51896",
+      "key": "tilawah-51896"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-al-aamran-29-74-alfkr-10-51895",
+      "key": "tilawah-51895"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-altob-1-42-alfkr-22-51907",
+      "key": "tilawah-51907"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-249-274-alfkr-8-51893",
+      "key": "tilawah-51893"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-222-248-alfkr-7-51892",
+      "key": "tilawah-51892"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-189-221-alfkr-6-51891",
+      "key": "tilawah-51891"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-153-188-alfkr-5-51890",
+      "key": "tilawah-51890"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-113-153-alfkr-4-51889",
+      "key": "tilawah-51889"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-83-112-alfkr-3-51888",
+      "key": "tilawah-51888"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-albkr-44-82-alfkr-2-51887",
+      "key": "tilawah-51887"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-alfath-oalbkr-1-43-alfkr-1-51886",
+      "key": "tilawah-51886"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sorta-almayd-105-oalanaaam-33-alfkr-16-51901",
+      "key": "tilawah-51901"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alanaaam-82-34-alfkr-17-51902",
+      "key": "tilawah-51902"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alaaaraf-26-72-alfkr-18-51903",
+      "key": "tilawah-51903"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alaaaraf-73-137-alfkr-19-51904",
+      "key": "tilawah-51904"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "source": "https://tilawah.net/audios/mhmd-sdyk-almnshaoy-sor-alaaaraf-138-177-alfkr-20-51905",
+      "key": "tilawah-51905"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-015-alhgr-47958",
+      "key": "tilawah-47958"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-030-alrom-47973",
+      "key": "tilawah-47973"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-029-alaankbot-47972",
+      "key": "tilawah-47972"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-028-alkss-47971",
+      "key": "tilawah-47971"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-027-alnml-47970",
+      "key": "tilawah-47970"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-026-alshaaraaa-47969",
+      "key": "tilawah-47969"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-025-alfrkan-47968",
+      "key": "tilawah-47968"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-024-alnor-47967",
+      "key": "tilawah-47967"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-023-almomnon-47966",
+      "key": "tilawah-47966"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-022-alhg-47965",
+      "key": "tilawah-47965"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-021-alanbyaaa-47964",
+      "key": "tilawah-47964"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-020-th-47963",
+      "key": "tilawah-47963"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-019-mrym-47962",
+      "key": "tilawah-47962"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-018-alkhf-47961",
+      "key": "tilawah-47961"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-017-alasraaa-47960",
+      "key": "tilawah-47960"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-016-alnhl-47959",
+      "key": "tilawah-47959"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-114-alnas-48057",
+      "key": "tilawah-48057"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-014-abrahym-47957",
+      "key": "tilawah-47957"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-013-alraad-47956",
+      "key": "tilawah-47956"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-012-yosf-47955",
+      "key": "tilawah-47955"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-011-hod-47954",
+      "key": "tilawah-47954"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-010-yons-47953",
+      "key": "tilawah-47953"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-009-altob-47952",
+      "key": "tilawah-47952"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-008-alanfal-47951",
+      "key": "tilawah-47951"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-007-alaaaraf-47950",
+      "key": "tilawah-47950"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-006-alanaaam-47949",
+      "key": "tilawah-47949"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-005-almayd-47948",
+      "key": "tilawah-47948"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-004-alnsaaa-47947",
+      "key": "tilawah-47947"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-003-al-aamran-47946",
+      "key": "tilawah-47946"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "source": "https://tilawah.net/audios/mstf-asmaaayl-002-albkr-47945",
+      "key": "tilawah-47945"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-oalksar-51926",
+      "key": "tilawah-51926"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-altkoyr-oalanftar-oalksar-51918",
+      "key": "tilawah-51918"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-olkd-naalm-ank-ydyk-sdrk-bma-ykolon-42144",
+      "key": "tilawah-42144"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19318",
+      "key": "tilawah-19318"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-19330",
+      "key": "tilawah-19330"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-19329",
+      "key": "tilawah-19329"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-19328",
+      "key": "tilawah-19328"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-19327",
+      "key": "tilawah-19327"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-19326",
+      "key": "tilawah-19326"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alahzab-19325",
+      "key": "tilawah-19325"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19324",
+      "key": "tilawah-19324"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19323",
+      "key": "tilawah-19323"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19322",
+      "key": "tilawah-19322"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19321",
+      "key": "tilawah-19321"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19320",
+      "key": "tilawah-19320"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19319",
+      "key": "tilawah-19319"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alanaaam-oalaaaraf-19303",
+      "key": "tilawah-19303"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19317",
+      "key": "tilawah-19317"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19316",
+      "key": "tilawah-19316"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19315",
+      "key": "tilawah-19315"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19314",
+      "key": "tilawah-19314"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19313",
+      "key": "tilawah-19313"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19312",
+      "key": "tilawah-19312"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19311",
+      "key": "tilawah-19311"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-abrahym-19310",
+      "key": "tilawah-19310"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19309",
+      "key": "tilawah-19309"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-yosf-20-23-19308",
+      "key": "tilawah-19308"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-yosf-20-23-19307",
+      "key": "tilawah-19307"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-al-aamran-19306",
+      "key": "tilawah-19306"
+    },
+    {
+      "reader": "محمد الليثي",
+      "source": "https://tilawah.net/audios/mhmd-allythy-alanshkak-oalksar-19305",
+      "key": "tilawah-19305"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-odkhl-lmdyn-aal-hyn-ghfl-mn-ahlha-42142",
+      "key": "tilawah-42142"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-albkr-oalshor-7539",
+      "key": "tilawah-7539"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alasraaa-fy-7524",
+      "key": "tilawah-7524"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alasraaa-oalhakh-7525",
+      "key": "tilawah-7525"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-akhr-alasraaa-oalghashy-7526",
+      "key": "tilawah-7526"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alasraaa-oalghashyh-7527",
+      "key": "tilawah-7527"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alasraaa-7528",
+      "key": "tilawah-7528"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alanbyaaa-1-7529",
+      "key": "tilawah-7529"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alanbyaaa-2-7530",
+      "key": "tilawah-7530"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alanbyaaa-7531",
+      "key": "tilawah-7531"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alanbyaaa-7532",
+      "key": "tilawah-7532"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alanbyaaa-7533",
+      "key": "tilawah-7533"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alanbyaaa-7534",
+      "key": "tilawah-7534"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-albkr-7535",
+      "key": "tilawah-7535"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-albkr-7536",
+      "key": "tilawah-7536"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-akhr-alasraaa-oalkaraa-athaaay-7537",
+      "key": "tilawah-7537"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-albkr-7538",
+      "key": "tilawah-7538"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-albkr-7540",
+      "key": "tilawah-7540"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-althrym-alksar-7541",
+      "key": "tilawah-7541"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-algmaah-oalkaraah-7542",
+      "key": "tilawah-7542"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alhakh-roaah-7543",
+      "key": "tilawah-7543"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alhgrat-k-1-7544",
+      "key": "tilawah-7544"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alhgrat-k-2-7545",
+      "key": "tilawah-7545"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alhshr-oalksar-7546",
+      "key": "tilawah-7546"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-alhshr-7547",
+      "key": "tilawah-7547"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-fatr-7429",
+      "key": "tilawah-7429"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-th-7424",
+      "key": "tilawah-7424"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-th-7425",
+      "key": "tilawah-7425"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-ghafr-7426",
+      "key": "tilawah-7426"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://tilawah.net/audios/alsaayd-aabdalsmd-alznaty-fatr-7427",
+      "key": "tilawah-7427"
+    }
+  ],
+  "notes": [
+    "Public detail links, no audio copied. Not confirmed playable by native Android player. No claim of cross-source deduplication."
+  ]
+}
