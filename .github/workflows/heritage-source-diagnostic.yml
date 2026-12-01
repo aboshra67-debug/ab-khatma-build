@@ -1,0 +1,73 @@
+name: Heritage source rights and audio diagnostic
+on:
+  push:
+    branches: [heritage-intake-p134-20261201]
+    paths: ['.github/workflows/heritage-source-diagnostic.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 80a2e0e040a74b2c00ae169f210991d417ea226e
+          path: published_catalog
+      - name: Audit current source rights and sample native media availability
+        run: |
+          set -eu
+          mkdir -p diagnostics
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, urllib.error, time, subprocess, shutil
+          from pathlib import Path
+          review=json.loads(Path("intake/p134-remaining-license-review-20261201.json").read_text())
+          catalog=json.loads(Path("published_catalog/catalog/archive-v1.json").read_text())["recordings"]
+          def get(url, limit=2*1024*1024):
+              r=urllib.request.Request(url,headers={"User-Agent":"AB-Khatma source verification/1.0","Accept":"application/json"})
+              with urllib.request.urlopen(r,timeout=12) as f:
+                  data=f.read(limit+1)
+                  if len(data)>limit: raise ValueError("response exceeds limit")
+                  return json.loads(data)
+          result={"status":"diagnostic_only","rights":[],"audioSamples":[],"limitations":["No permission inferred from absence of license.","Source labels are uploader claims; no automatic publication.","Audio sample is not Android playback or proof of acoustic uniqueness."]}
+          for group in review["groups"]:
+              item=group["item"]
+              row={"item":item,"candidateCount":group["count"],"source":group["metadataUrl"]}
+              try:
+                  obj=get("https://archive.org/metadata/"+urllib.parse.quote(item,safe="")+"/metadata")
+                  m=obj.get("result",obj)
+                  row["fields"]={k:m[k] for k in ("licenseurl","rights","license","date","creator") if k in m}
+                  row["status"]="fields_present_review_required" if any(row["fields"].get(k) for k in ("licenseurl","rights","license")) else "no_explicit_rights_field"
+              except Exception as e:
+                  row["status"]="unavailable";row["error"]=type(e).__name__
+              result["rights"].append(row)
+              time.sleep(0.75)
+          seen=set()
+          for row in catalog:
+              if row["reader"] in seen: continue
+              seen.add(row["reader"])
+              if len(seen)>12: break
+              url="https://archive.org/download/"+urllib.parse.quote(row["item"],safe="")+"/"+urllib.parse.quote(row["file"],safe="")
+              sample={"key":row["key"],"reader":row["reader"],"title":row["title"],"url":url}
+              if shutil.which("ffmpeg"):
+                  try:
+                      p=subprocess.run(["ffmpeg","-nostdin","-v","error","-rw_timeout","12000000","-i",url,"-t","12","-map","0:a:0","-f","null","-"],capture_output=True,timeout=35)
+                      sample["status"]="decoded_sample" if p.returncode==0 else "decode_failed"
+                      if p.returncode:sample["error"]=p.stderr.decode(errors="replace")[-500:]
+                  except Exception as e:
+                      sample["status"]="unavailable";sample["error"]=type(e).__name__
+              else:sample["status"]="ffmpeg_unavailable"
+              result["audioSamples"].append(sample)
+              time.sleep(0.75)
+          Path("diagnostics/source-audit.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print("Rights source groups:",len(result["rights"]))
+          print("Sample decode success:",sum(x["status"]=="decoded_sample" for x in result["audioSamples"]),"/",len(result["audioSamples"]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: heritage-source-diagnostics
+          path: diagnostics/source-audit.json
+          if-no-files-found: error
+          retention-days: 30
