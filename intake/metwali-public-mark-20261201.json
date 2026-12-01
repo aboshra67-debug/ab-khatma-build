@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "status": "quarantine_not_for_playback",
+  "source": {
+    "item": "20240303_20240303_1329",
+    "declaredLicense": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "publicPageMp3Count": 145,
+    "metadataFullyParsed": true,
+    "originalMp3Parsed": 145,
+    "duplicates": 145,
+    "newCandidates": 0
+  },
+  "candidates": [],
+  "limitations": [
+    "Public Domain Mark is uploader assertion, not verified recording rights.",
+    "No listening test performed."
+  ]
+}
