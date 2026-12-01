@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-01",
+  "baseline": "P134/VC161",
+  "reader": "السعيد عبد الصمد الزناتي",
+  "status": "source_discovery_only_not_for_playback",
+  "publishedArchiveCount": 72,
+  "sources": [
+    {
+      "url": "https://tilawah.net/authors/alsaayd-aabdalsmd-alznaty",
+      "reportedCount": 193,
+      "type": "recitation index",
+      "licenseStatus": "not verified",
+      "overlapStatus": "unknown"
+    },
+    {
+      "url": "https://alkabbah.com/scholar/190/alsaayd-aabd-alsmd-alznat/recitations",
+      "reportedCount": 196,
+      "type": "recitation collection (search index)",
+      "licenseStatus": "not verified",
+      "overlapStatus": "unknown"
+    },
+    {
+      "url": "https://alkabbah.com/recitations/playlist/152860/tsgylat-khargy-llkary-alshykh-alsaayd-aabd-alsmd-alznaty-19-tsgyl-bgod-aaaly-alsaayd-aabd-alsmd-alznat",
+      "reportedCount": 19,
+      "type": "external concerts",
+      "licenseStatus": "all rights reserved notice; no reuse permission verified",
+      "overlapStatus": "unknown"
+    },
+    {
+      "url": "https://hodaalquran.com/media/cat/129",
+      "reportedCount": 8,
+      "type": "external recitations",
+      "licenseStatus": "not verified",
+      "overlapStatus": "unknown"
+    },
+    {
+      "url": "https://a-quran.com/showthread.php?t=13574",
+      "reportedCount": 211,
+      "type": "forum compilation with archive links",
+      "accessStatus": "blocked/decoding failure; full archive identifiers not recovered",
+      "licenseStatus": "not verified",
+      "overlapStatus": "unknown"
+    }
+  ],
+  "context": [
+    {
+      "url": "https://lite.almasryalyoum.com/box/398307/",
+      "note": "Reports more than 200 recordings; not an exhaustive inventory."
+    }
+  ],
+  "constraints": [
+    "Do not add collection totals together; likely overlaps.",
+    "Do not confuse Mahmoud Al-Saeed Abd Al-Samad Al-Zanati with his father.",
+    "Do not publish source page links as playable MP3s.",
+    "No independent rights or playback verification performed."
+  ],
+  "newApprovedRecordings": 0
+}
