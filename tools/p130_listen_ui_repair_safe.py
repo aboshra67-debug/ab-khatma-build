@@ -62,9 +62,10 @@ edit(q+'P129ListenState.kt',[
             p(c).edit().putInt("v130_next_"+id,ordinal+1).apply()
     }
     fun verseEnd(days:Int,progress:Int,total:Int):Int {
-        val d=days.coerceAtLeast(1)
-        val size=(total+d-1)/d
-        return (((progress/size.coerceAtLeast(1))+1)*size).coerceAtMost(total)
+        if(total<=0 || progress>=total)return total.coerceAtLeast(0)
+        val d=days.coerceIn(1,total)
+        val p=progress.coerceAtLeast(0)
+        return (1..d).asSequence().map{((it.toLong()*total)/d).toInt()}.firstOrNull{it>p}?:total
     }
     fun schedule(c:Context,id:String,s:Int,h:Int,m:Int,weekly:Boolean){''')
 ])
@@ -393,6 +394,44 @@ edit(ui+'P129ListenHub.kt',[
 ('Text(subtitle,color=Color.DarkGray,fontSize=12.sp,maxLines=2,lineHeight=15.sp)','Text(subtitle,color=if(hero)Gold else Color.DarkGray,fontSize=12.sp,maxLines=2,lineHeight=15.sp)'),
 ('Icon(Icons.Rounded.PlayCircle,null,tint=Green,modifier=Modifier.size(if(height>=90)34.dp else 20.dp))','Icon(Icons.Rounded.PlayCircle,null,tint=if(hero)Gold else Green,modifier=Modifier.size(if(hero)34.dp else 20.dp))'),
 ('IconButton(onClick={searchFocus.requestFocus()})','IconButton(onClick={runCatching{searchFocus.requestFocus()};all=true})')
+])
+
+
+# A dedicated JVM policy test covers every supported plan length, including 365 days.
+test=root/'app/src/test/java/com/ab/khatma/quran/P130ListenPlanTest.kt'
+assert not test.exists()
+test.write_text('''package com.ab.khatma.quran
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class P130ListenPlanTest {
+    @Test fun everySupportedDurationHasExactCoverageAndBalancedWards() {
+        for(days in 1..365) {
+            var p=0
+            val lengths=mutableListOf<Int>()
+            while(p<6236){
+                val end=P129ListenState.verseEnd(days,p,6236)
+                assertTrue("strictly advancing",end>p && end<=6236)
+                lengths.add(end-p)
+                p=end
+            }
+            assertEquals(days,lengths.size)
+            assertEquals(6236,lengths.sum())
+            assertTrue(lengths.maxOrNull()!!-lengths.minOrNull()!!<=1)
+        }
+    }
+    @Test fun resumeWithinWardDoesNotStartAnotherWard() {
+        val end=P129ListenState.verseEnd(30,0,6236)
+        assertEquals(end,P129ListenState.verseEnd(30,end-1,6236))
+        assertTrue(P129ListenState.verseEnd(30,end,6236)>end)
+        assertEquals(6236,P129ListenState.verseEnd(30,6236,6236))
+    }
+}
+''')
+edit(ui+'P129ListenHub.kt',[
+('Button(onClick={external("https://play.google.com/store/apps/details?id=com.mcit.holyquranradio")},modifier=Modifier.fillMaxWidth(),colors=ButtonDefaults.buttonColors(containerColor=Green)){Text("فتح المصدر الرسمي")}','''Button(onClick={external("https://misrquran.gov.eg")},modifier=Modifier.fillMaxWidth(),colors=ButtonDefaults.buttonColors(containerColor=Green)){Text("فتح موقع البث الرسمي")}
+            OutlinedButton(onClick={external("https://play.google.com/store/apps/details?id=com.mcit.holyquranradio")},modifier=Modifier.fillMaxWidth()){Text("التطبيق الرسمي")}''')
 ])
 
 print("P130 focused patch applied; original Mushaf files not edited")
