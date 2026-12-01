@@ -50,21 +50,21 @@ jobs:
           test ! -f "$S/app/src/main/res/raw/p126_l01_name.wav"
           test -f "$S/app/src/main/java/com/ab/khatma/ui/screens/P62Hifz.kt"
           test -f "$S/app/src/main/java/com/ab/khatma/quran/P117MuallimProgress.kt"
-      - name: Download verified P106 compiled public client settings
+      - name: Download verified P126 signed APK for fingerprint-checked public client settings
         uses: actions/download-artifact@v4
         with:
-          name: AB-Khatma-P102-VC133-P104-UNSIGNED-REVIEW
-          run-id: 40139791406
+          name: AB-Khatma-P126-VC153-ORIGINAL-SIGNED-APK
+          run-id: 43904854667
           github-token: ${{ github.token }}
           path: compiled_baseline
-      - name: Recover only fingerprint-checked public client constants from P106 APK
+      - name: Recover only fingerprint-checked public client constants from P126 APK
         run: |
           set -euo pipefail
           python3 - <<'PY'
           from pathlib import Path
           import zipfile, re, hashlib, shlex
-          apk=Path('compiled_baseline/P104_VC133_UNSIGNED_REVIEW.apk')
-          assert apk.is_file(), 'Verified P106 APK missing'
+          apk=Path('compiled_baseline/AB_Khatma_P126_VC153_ORIGINAL_SIGNED.apk')
+          assert apk.is_file(), 'Verified P126 APK missing'
           with zipfile.ZipFile(apk) as z:
               dex=b''.join(z.read(n) for n in z.namelist() if n.startswith('classes') and n.endswith('.dex'))
           checks = {
