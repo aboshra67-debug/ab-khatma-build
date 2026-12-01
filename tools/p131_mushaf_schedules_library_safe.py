@@ -408,9 +408,9 @@ internal fun P131ScheduleScreen(surahs:List<P55SurahInfo>,defaultReciter:String,
                             Icon(Icons.Rounded.Timer,null);Spacer(Modifier.width(7.dp));Text(P131ListenSchedules.time(result),fontSize=19.sp)
                         }
                         FilterChip(selected=days.size==7,onClick={days=if(days.size==7)emptySet() else (1..7).toSet()},label={Text("يوميًا")})
-                        (1..7).chunked(4).forEach{group->
+                        (1..7).chunked(3).forEach{group->
                             Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(4.dp)){
-                                group.forEach{d->FilterChip(selected=d in days,onClick={days=if(d in days)days-d else days+d},label={Text(names[d-1],fontSize=11.sp,maxLines=1)},modifier=Modifier.weight(1f))}
+                                group.forEach{d->FilterChip(selected=d in days,onClick={days=if(d in days)days-d else days+d},label={Text(names[d-1],fontSize=13.sp,maxLines=1)},modifier=Modifier.weight(1f))}
                             }
                         }
                     }
@@ -435,30 +435,30 @@ internal fun P131ScheduleScreen(surahs:List<P55SurahInfo>,defaultReciter:String,
 
 private data class P131ArchiveReader(val name:String,val reciterIds:List<String> = emptyList(),val source:String?=null)
 private val EgyptianArchive=listOf(
-    P131ArchiveReader("محمد رفعت",listOf("refaat_archive")),
-    P131ArchiveReader("عبد الباسط عبد الصمد",listOf("abdulbasit_murattal","abdulbasit_mujawwad")),
-    P131ArchiveReader("محمد صديق المنشاوي",listOf("minshawi_murattal","minshawi_mujawwad")),
-    P131ArchiveReader("مصطفى إسماعيل",listOf("mostafa_ismaeel")),
+    P131ArchiveReader("محمد رفعت",listOf("refaat_archive"),source="https://alkabbah.com/scholar/109/mhmd-rfaat/recitations"),
+    P131ArchiveReader("عبد الباسط عبد الصمد",listOf("abdulbasit_murattal","abdulbasit_mujawwad"),source="https://alkabbah.com/scholar/122/aabd-albast-aabd-alsmd/recitations"),
+    P131ArchiveReader("محمد صديق المنشاوي",listOf("minshawi_murattal","minshawi_mujawwad"),source="https://alkabbah.com/scholar/1480/mhmd-sdyq-almnshawy/recitations"),
+    P131ArchiveReader("مصطفى إسماعيل",listOf("mostafa_ismaeel"),source="https://alkabbah.com/scholar/1599/mstfa-ismaayl/recitations"),
     P131ArchiveReader("محمد الليثي",source="https://zekr.online/author/424/mohammadmohaamdleythy/quran"),
-    P131ArchiveReader("محمود علي البنا",listOf("banna_murattal")),
-    P131ArchiveReader("محمود خليل الحصري",listOf("husary_murattal","husary_mujawwad")),
-    P131ArchiveReader("راغب مصطفى غلوش"),
+    P131ArchiveReader("محمود علي البنا",listOf("banna_murattal"),source="https://alkabbah.com/scholar/134/mhmod-aal-albna/recitations"),
+    P131ArchiveReader("محمود خليل الحصري",listOf("husary_murattal","husary_mujawwad"),source="https://alkabbah.com/recitations/playlist/155694/alshykh-mhmod-khlyl-alhsry-bak-nadr-mn-agml-ma-kra-mgmoaa-mn-altlaoat-taard-hsrya-laol-mr-mhmod-khlyl-alhsr"),
+    P131ArchiveReader("راغب مصطفى غلوش",source="https://way2quran.com/ar/reciters/raghib-mostafa-ghalwash"),
     P131ArchiveReader("كامل يوسف البهتيمي",source="https://www.zekr.online/author/6083/kaml-yosf-albhtymy/quran"),
     P131ArchiveReader("محمد عمران",source="https://www.zekr.online/mushaf/5760/mhmd-aamran"),
     P131ArchiveReader("الشحات محمد أنور",source="https://way2quran.com/en/reciters/al-shahat-muhammad-anwar/hafs-an-asim"),
-    P131ArchiveReader("السيد متولي عبد العال"),
-    P131ArchiveReader("محمد محمود الطبلاوي",listOf("tablawi")),
-    P131ArchiveReader("محمود الشحات أنور"),
-    P131ArchiveReader("عبد الفتاح الشعشاعي"),
+    P131ArchiveReader("السيد متولي عبد العال",source="https://alkabbah.com/scholar/146/alsyd-mtol-aabd-alaaal/recitations"),
+    P131ArchiveReader("محمد محمود الطبلاوي",listOf("tablawi"),source="https://alkabbah.com/scholar/2694/mhmd-mhmod-altblaoy/recitations"),
+    P131ArchiveReader("محمود الشحات أنور",source="https://alkabbah.com/scholar/158/mhmod-alshhat/recitations"),
+    P131ArchiveReader("عبد الفتاح الشعشاعي",source="https://way2quran.com/ar/reciters/abdul-fattah-al-shashaay"),
     P131ArchiveReader("أبو العينين شعيشع",source="https://zekr.online/author/242/shoaeshae/quran"),
-    P131ArchiveReader("عبد العزيز حصان"),
-    P131ArchiveReader("حمدي الزامل"),
-    P131ArchiveReader("أحمد نعينع"),
-    P131ArchiveReader("أحمد عامر"),
-    P131ArchiveReader("شعبان الصياد"),
-    P131ArchiveReader("محمد أحمد شبيب"),
-    P131ArchiveReader("محمد عبد الوهاب الطنطاوي"),
-    P131ArchiveReader("محمود محمد الخشت")
+    P131ArchiveReader("عبد العزيز حصان",source="https://alkabbah.com/recitations?scholar=160"),
+    P131ArchiveReader("حمدي الزامل",source="https://alkabbah.com/scholar/161/hmdy-alzaml/recitations"),
+    P131ArchiveReader("أحمد نعينع",source="https://alkabbah.com/scholar/131/ahmd-naaynaa/recitations"),
+    P131ArchiveReader("أحمد عامر",source="https://alkabbah.com/scholar/221/ahmd-mhmd-aaamr/recitations"),
+    P131ArchiveReader("شعبان الصياد",source="https://alkabbah.com/scholar/162/shaaban-alsyad"),
+    P131ArchiveReader("محمد أحمد شبيب",source="https://alkabbah.com/scholar/178/mohmd-ahmd-shbyb/recitations"),
+    P131ArchiveReader("محمد عبد الوهاب الطنطاوي",source="https://alkabbah.com/scholar/2480/mhmd-aabd-alohab-altntaoy/recitations"),
+    P131ArchiveReader("محمود محمد الخشت",source="https://alkabbah.com/recitations/playlist/39342/mhmod-alkhsht-altlaoat-alkhashaa-o-alnadr-mhmod-alkhsht")
 )
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -500,7 +500,7 @@ internal fun P131HeritageScreen(onBack:()->Unit,onSelect:(String)->Unit){
                             Spacer(Modifier.width(9.dp))
                             Column(Modifier.weight(1f)){
                                 Text(r.name,color=G,fontSize=16.sp,fontWeight=FontWeight.Bold)
-                                Text(if(r.reciterIds.isNotEmpty())"تسجيلات متاحة داخل التطبيق" else if(r.source!=null)"تسجيلات في مصدر خارجي" else "لم تُعتمد تسجيلات داخلية بعد",fontSize=11.sp,color=Color.DarkGray)
+                                Text(if(r.reciterIds.isNotEmpty() && r.source!=null)"داخل التطبيق • ومصدر للنوادر" else if(r.reciterIds.isNotEmpty())"تسجيلات متاحة داخل التطبيق" else if(r.source!=null)"تسجيلات في مصدر خارجي" else "لم تُعتمد تسجيلات داخلية بعد",fontSize=11.sp,color=Color.DarkGray)
                             }
                             IconButton(onClick={toggle(r.name)}){Icon(if(r.name in favorites)Icons.Rounded.Star else Icons.Rounded.StarBorder,"المفضلة",tint=A)}
                             Icon(Icons.Rounded.ChevronLeft,null,tint=G)
@@ -524,7 +524,7 @@ internal fun P131HeritageScreen(onBack:()->Unit,onSelect:(String)->Unit){
                     }}
                 }
                 if(s.source!=null)P131Card{
-                    Text("المصدر الخارجي",fontWeight=FontWeight.Bold,color=G)
+                    Text("مصدر التلاوات الخارجية",fontWeight=FontWeight.Bold,color=G)
                     Text("الاستماع إلى تسجيلات المصدر من موقعه؛ لا يتم نسخها إلى التطبيق.")
                     OutlinedButton(onClick={open(s.source)},modifier=Modifier.fillMaxWidth()){Text("فتح تسجيلات الشيخ")}
                 }
