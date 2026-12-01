@@ -1,0 +1,2607 @@
+{
+  "schema": 1,
+  "status": "public_source_links_only",
+  "source": "Tilawah.net",
+  "baseCommit": "cc54c2010e31f86f6d30e7bfa5560b5cc127158a",
+  "notes": [
+    "Union all intake shards by key before counting; first large file unavailable for direct reread via contents API; no audio or rights verification."
+  ],
+  "records": [
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-070-almaaarg-47671",
+      "key": "tilawah-47671",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-069-alhak-47670",
+      "key": "tilawah-47670",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-068-alklm-47669",
+      "key": "tilawah-47669",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-067-almlk-47668",
+      "key": "tilawah-47668",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-066-althrym-47667",
+      "key": "tilawah-47667",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-065-altlak-47666",
+      "key": "tilawah-47666",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-064-altghabn-47665",
+      "key": "tilawah-47665",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-063-almnafkon-47664",
+      "key": "tilawah-47664",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-062-algmaa-47663",
+      "key": "tilawah-47663",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-061-alsf-47662",
+      "key": "tilawah-47662",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-060-almmthn-47661",
+      "key": "tilawah-47661",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-086-altark-47687",
+      "key": "tilawah-47687",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-030-alrom-47517",
+      "key": "tilawah-47517",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-031-lkman-47518",
+      "key": "tilawah-47518",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-032-alsgd-47519",
+      "key": "tilawah-47519",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-033-alahzab-47520",
+      "key": "tilawah-47520",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-034-sba-47521",
+      "key": "tilawah-47521",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-035-fatr-47522",
+      "key": "tilawah-47522",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-036-ys-47523",
+      "key": "tilawah-47523",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-037-alsafat-47524",
+      "key": "tilawah-47524",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-038-s-47525",
+      "key": "tilawah-47525",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-039-alzmr-47526",
+      "key": "tilawah-47526",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-040-ghafr-47527",
+      "key": "tilawah-47527",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-041-fslt-47528",
+      "key": "tilawah-47528",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-042-alshor-47529",
+      "key": "tilawah-47529",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-043-alzkhrf-47530",
+      "key": "tilawah-47530",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-081-altkoyr-47568",
+      "key": "tilawah-47568",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-082-alanftar-47569",
+      "key": "tilawah-47569",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-083-almtffyn-47570",
+      "key": "tilawah-47570",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-084-alanshkak-47571",
+      "key": "tilawah-47571",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-085-albrog-47572",
+      "key": "tilawah-47572",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-073-almzml-47560",
+      "key": "tilawah-47560",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-088-alghashy-47461",
+      "key": "tilawah-47461",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-087-alaaal-47460",
+      "key": "tilawah-47460",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-086-altark-47459",
+      "key": "tilawah-47459",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "source": "https://tilawah.net/audios/mhmod-khlyl-alhsry-085-albrog-47458",
+      "key": "tilawah-47458",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnba-oalbld-3-34819",
+      "key": "tilawah-34819",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnba-oalbld-2-34818",
+      "key": "tilawah-34818",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnba-oalbld-1-34817",
+      "key": "tilawah-34817",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnba-oaltark-34816",
+      "key": "tilawah-34816",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-sor-ghafr-2-34871",
+      "key": "tilawah-34871",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-sor-hod-2-34872",
+      "key": "tilawah-34872",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-sor-hod-2-34873",
+      "key": "tilawah-34873",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-sor-ys-2-34874",
+      "key": "tilawah-34874",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-sor-yosf-2-34875",
+      "key": "tilawah-34875",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-76-81-34844",
+      "key": "tilawah-34844",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-aloakaa-1-26-34854",
+      "key": "tilawah-34854",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhmz-34853",
+      "key": "tilawah-34853",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnor-34852",
+      "key": "tilawah-34852",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnor-o-altark-1983-34851",
+      "key": "tilawah-34851",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnor-35-57-34850",
+      "key": "tilawah-34850",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnor-35-57-34849",
+      "key": "tilawah-34849",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-34848",
+      "key": "tilawah-34848",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-97-100-34847",
+      "key": "tilawah-34847",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-9-34846",
+      "key": "tilawah-34846",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-8-34845",
+      "key": "tilawah-34845",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-sor-yosf-2-34876",
+      "key": "tilawah-34876",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-76-81-34843",
+      "key": "tilawah-34843",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-7-34842",
+      "key": "tilawah-34842",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-6-34841",
+      "key": "tilawah-34841",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-5-34840",
+      "key": "tilawah-34840",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-40-43-34839",
+      "key": "tilawah-34839",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-4-34838",
+      "key": "tilawah-34838",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-36-47-34837",
+      "key": "tilawah-34837",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-3-34836",
+      "key": "tilawah-34836",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alnsaaa-2-34835",
+      "key": "tilawah-34835",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34930",
+      "key": "tilawah-34930",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-g2-34937",
+      "key": "tilawah-34937",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-dkrns-aazaaa-alhag-aabd-alaathym-shbk-alaamd-34938",
+      "key": "tilawah-34938",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34939",
+      "key": "tilawah-34939",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34940",
+      "key": "tilawah-34940",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34941",
+      "key": "tilawah-34941",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-almtffyn-alaalk-34942",
+      "key": "tilawah-34942",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-al-aamran-fy-ahtfal-athaaa-alkran-balaaam-alhgry-1430-34943",
+      "key": "tilawah-34943",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-1-49-34944",
+      "key": "tilawah-34944",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-1-34945",
+      "key": "tilawah-34945",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-108-123-yosf-1-6-34946",
+      "key": "tilawah-34946",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-118-123-yosf-1-5-34947",
+      "key": "tilawah-34947",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-2-34948",
+      "key": "tilawah-34948",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-3-34949",
+      "key": "tilawah-34949",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-50-61-34950",
+      "key": "tilawah-34950",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-84-112-34951",
+      "key": "tilawah-34951",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-84-112-34952",
+      "key": "tilawah-34952",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-87-112-34953",
+      "key": "tilawah-34953",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-34985",
+      "key": "tilawah-34985",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-oksar-2-34965",
+      "key": "tilawah-34965",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-kaml-2-34964",
+      "key": "tilawah-34964",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-69-76-34963",
+      "key": "tilawah-34963",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-60-83-alsafat-1-21-34962",
+      "key": "tilawah-34962",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-60-83-34961",
+      "key": "tilawah-34961",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-4-34960",
+      "key": "tilawah-34960",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-3-34959",
+      "key": "tilawah-34959",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-2-34958",
+      "key": "tilawah-34958",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ys-1-34957",
+      "key": "tilawah-34957",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-oyosf-2006-34956",
+      "key": "tilawah-34956",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-khargy-2-34955",
+      "key": "tilawah-34955",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-oalaaal-2-34984",
+      "key": "tilawah-34984",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-oalaaal-34983",
+      "key": "tilawah-34983",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-ayran-2-34982",
+      "key": "tilawah-34982",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-66-72-34981",
+      "key": "tilawah-34981",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-66-72-34980",
+      "key": "tilawah-34980",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-57-65-albld-1-13-34979",
+      "key": "tilawah-34979",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-55-77-34978",
+      "key": "tilawah-34978",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-55-72-34977",
+      "key": "tilawah-34977",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-53-72-34976",
+      "key": "tilawah-34976",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yons-31-10-2008-34975",
+      "key": "tilawah-34975",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-84-111-34974",
+      "key": "tilawah-34974",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-7-29-34973",
+      "key": "tilawah-34973",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-56-111-34972",
+      "key": "tilawah-34972",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-2-34971",
+      "key": "tilawah-34971",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-108-111-34970",
+      "key": "tilawah-34970",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-107-111-34969",
+      "key": "tilawah-34969",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-101-111-alraad-1-4-34968",
+      "key": "tilawah-34968",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-yosf-100-107-34967",
+      "key": "tilawah-34967",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-hod-khargy-34954",
+      "key": "tilawah-34954",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-34907",
+      "key": "tilawah-34907",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ksar-alsor-2-34909",
+      "key": "tilawah-34909",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ksar-alsor-1-34908",
+      "key": "tilawah-34908",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-6-34932",
+      "key": "tilawah-34932",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-5-34931",
+      "key": "tilawah-34931",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-4-34929",
+      "key": "tilawah-34929",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34-56-34928",
+      "key": "tilawah-34928",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-3-34927",
+      "key": "tilawah-34927",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-22-58-34926",
+      "key": "tilawah-34926",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-22-31-alkdr-34925",
+      "key": "tilawah-34925",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34924",
+      "key": "tilawah-34924",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-2-34923",
+      "key": "tilawah-34923",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34922",
+      "key": "tilawah-34922",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34920",
+      "key": "tilawah-34920",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-34921",
+      "key": "tilawah-34921",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ksar-alsor-3-34910",
+      "key": "tilawah-34910",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-ksar-alsor-4-34911",
+      "key": "tilawah-34911",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanbyaaa-oalshms-oalaalk-2010-34912",
+      "key": "tilawah-34912",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mhmd-34913",
+      "key": "tilawah-34913",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-1-35-34914",
+      "key": "tilawah-34914",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-1-34916",
+      "key": "tilawah-34916",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-1-50-34915",
+      "key": "tilawah-34915",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-12-36-34919",
+      "key": "tilawah-34919",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-10-34917",
+      "key": "tilawah-34917",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-mrym-12-35-34918",
+      "key": "tilawah-34918",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alaankbot-10-35-34719",
+      "key": "tilawah-34719",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfath-1-34720",
+      "key": "tilawah-34720",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfath-2-34721",
+      "key": "tilawah-34721",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfath-albkr-1-28-34722",
+      "key": "tilawah-34722",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-2-34730",
+      "key": "tilawah-34730",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-1-34729",
+      "key": "tilawah-34729",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfgr-oalbld-2-34728",
+      "key": "tilawah-34728",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfth-34727",
+      "key": "tilawah-34727",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfth-oksar-34726",
+      "key": "tilawah-34726",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfth-o-alkyam-o-albld-34725",
+      "key": "tilawah-34725",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfth-27-29-34724",
+      "key": "tilawah-34724",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfath-o-34723",
+      "key": "tilawah-34723",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alaankbot-1-35-34718",
+      "key": "tilawah-34718",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alaankbot-1-30-34717",
+      "key": "tilawah-34717",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alaalk-1-5-34716",
+      "key": "tilawah-34716",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alaasr-34715",
+      "key": "tilawah-34715",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alaaadyat-34714",
+      "key": "tilawah-34714",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altark-34713",
+      "key": "tilawah-34713",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-3-34695",
+      "key": "tilawah-34695",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-oalaalk-34700",
+      "key": "tilawah-34700",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-oalhak-2-34699",
+      "key": "tilawah-34699",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-oalhak-34698",
+      "key": "tilawah-34698",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-34697",
+      "key": "tilawah-34697",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-9-33-alhak-1-24-34696",
+      "key": "tilawah-34696",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhshr-34692",
+      "key": "tilawah-34692",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhshr-oalhak-34690",
+      "key": "tilawah-34690",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhshr-oalksar-34691",
+      "key": "tilawah-34691",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alraad-19-29-albld-1-13-34701",
+      "key": "tilawah-34701",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-1-34693",
+      "key": "tilawah-34693",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrhmn-2-34694",
+      "key": "tilawah-34694",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-21-52-34731",
+      "key": "tilawah-34731",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-3-34732",
+      "key": "tilawah-34732",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-4-34733",
+      "key": "tilawah-34733",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-5-34734",
+      "key": "tilawah-34734",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-5-34770",
+      "key": "tilawah-34770",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alklm-34759",
+      "key": "tilawah-34759",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-49-55-alrhmn-1-5-34760",
+      "key": "tilawah-34760",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-54-55-alrhmn-1-13-34761",
+      "key": "tilawah-34761",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-alrhmn-3-34762",
+      "key": "tilawah-34762",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-alrhmn-alkothr-34763",
+      "key": "tilawah-34763",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-34764",
+      "key": "tilawah-34764",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-34765",
+      "key": "tilawah-34765",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-1-34766",
+      "key": "tilawah-34766",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-2-34767",
+      "key": "tilawah-34767",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-3-34768",
+      "key": "tilawah-34768",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-4-34769",
+      "key": "tilawah-34769",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkafron-34775",
+      "key": "tilawah-34775",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhshr-18-24-albld-1-13-34689",
+      "key": "tilawah-34689",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkhf-23-24-34779",
+      "key": "tilawah-34779",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkhf-2-34778",
+      "key": "tilawah-34778",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkhf-1-34777",
+      "key": "tilawah-34777",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkhf-34776",
+      "key": "tilawah-34776",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alkmr-oalrhmn-8-34773",
+      "key": "tilawah-34773",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanbyaaa-5-34594",
+      "key": "tilawah-34594",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanbyaaa-6-34595",
+      "key": "tilawah-34595",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanbyaaa-alshms-alnsr-34596",
+      "key": "tilawah-34596",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alansan-o-almrslat-maa-alkhtam-34597",
+      "key": "tilawah-34597",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alansan-34598",
+      "key": "tilawah-34598",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-1-34599",
+      "key": "tilawah-34599",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-134-136-34600",
+      "key": "tilawah-34600",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-17-21-34601",
+      "key": "tilawah-34601",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-2-34602",
+      "key": "tilawah-34602",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-3-34603",
+      "key": "tilawah-34603",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-48-51-34604",
+      "key": "tilawah-34604",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-74-79-34605",
+      "key": "tilawah-34605",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanaaam-oalksar-34606",
+      "key": "tilawah-34606",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanfal-22-44-34607",
+      "key": "tilawah-34607",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanfal-34608",
+      "key": "tilawah-34608",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-1-34609",
+      "key": "tilawah-34609",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-2-34610",
+      "key": "tilawah-34610",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-3-34611",
+      "key": "tilawah-34611",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-albld-1-34612",
+      "key": "tilawah-34612",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-albld-2-34613",
+      "key": "tilawah-34613",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-albld-3-34614",
+      "key": "tilawah-34614",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alanftar-albld-4-34615",
+      "key": "tilawah-34615",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albrog-11-22-34616",
+      "key": "tilawah-34616",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albrog-altark-34617",
+      "key": "tilawah-34617",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albrog-oaltark-oalbld-34618",
+      "key": "tilawah-34618",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albrog-oalaalk-34619",
+      "key": "tilawah-34619",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albrog-34620",
+      "key": "tilawah-34620",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-oal-aamran-34621",
+      "key": "tilawah-34621",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-1-34622",
+      "key": "tilawah-34622",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-2-34623",
+      "key": "tilawah-34623",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-165-202-34624",
+      "key": "tilawah-34624",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-189-202-34625",
+      "key": "tilawah-34625",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-197-203-34626",
+      "key": "tilawah-34626",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-3-34627",
+      "key": "tilawah-34627",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-4-34628",
+      "key": "tilawah-34628",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-219-220-34629",
+      "key": "tilawah-34629",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-233-249-34630",
+      "key": "tilawah-34630",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-258-259-34631",
+      "key": "tilawah-34631",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-5-34632",
+      "key": "tilawah-34632",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-6-34633",
+      "key": "tilawah-34633",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-7-34634",
+      "key": "tilawah-34634",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-84-86-34635",
+      "key": "tilawah-34635",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-oal-aamran-34636",
+      "key": "tilawah-34636",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-34637",
+      "key": "tilawah-34637",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-34638",
+      "key": "tilawah-34638",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-34639",
+      "key": "tilawah-34639",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-34640",
+      "key": "tilawah-34640",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-oal-aamran-34641",
+      "key": "tilawah-34641",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-oalnsr-34642",
+      "key": "tilawah-34642",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkr-oalnsr-2-34643",
+      "key": "tilawah-34643",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkrh-189-195-34644",
+      "key": "tilawah-34644",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkrh-236-239-34645",
+      "key": "tilawah-34645",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albkrh-282-283-34646",
+      "key": "tilawah-34646",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albld-1-34647",
+      "key": "tilawah-34647",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albld-2-34648",
+      "key": "tilawah-34648",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-albld-3-34649",
+      "key": "tilawah-34649",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altkathr-34650",
+      "key": "tilawah-34650",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alahzab-34651",
+      "key": "tilawah-34651",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alahzab-34652",
+      "key": "tilawah-34652",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-1-34653",
+      "key": "tilawah-34653",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-107-129-34654",
+      "key": "tilawah-34654",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-128-129yons-1-10-34655",
+      "key": "tilawah-34655",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-2-34656",
+      "key": "tilawah-34656",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-3-34657",
+      "key": "tilawah-34657",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-4-34658",
+      "key": "tilawah-34658",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-46-62-34659",
+      "key": "tilawah-34659",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-81-106-34660",
+      "key": "tilawah-34660",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-altob-oalhgrat-34661",
+      "key": "tilawah-34661",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-algmaa-oalmnafkon-34662",
+      "key": "tilawah-34662",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-algn-4-28-almzml-1-19-34663",
+      "key": "tilawah-34663",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhak-1-34664",
+      "key": "tilawah-34664",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhak-2-34665",
+      "key": "tilawah-34665",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhg-1-18-34666",
+      "key": "tilawah-34666",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhg-oalasraaa-34667",
+      "key": "tilawah-34667",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgr-1-64-34668",
+      "key": "tilawah-34668",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgr-34669",
+      "key": "tilawah-34669",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-1-34670",
+      "key": "tilawah-34670",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-10-34671",
+      "key": "tilawah-34671",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-34672",
+      "key": "tilawah-34672",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-2-34673",
+      "key": "tilawah-34673",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-3-34674",
+      "key": "tilawah-34674",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-4-34675",
+      "key": "tilawah-34675",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-5-34676",
+      "key": "tilawah-34676",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-6-34677",
+      "key": "tilawah-34677",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-7-11-34678",
+      "key": "tilawah-34678",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-7-34679",
+      "key": "tilawah-34679",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-8-34680",
+      "key": "tilawah-34680",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-9-34681",
+      "key": "tilawah-34681",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-34682",
+      "key": "tilawah-34682",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-tnta-2010-34683",
+      "key": "tilawah-34683",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-k-alkdr-sorya-1969-34684",
+      "key": "tilawah-34684",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-o-k-34685",
+      "key": "tilawah-34685",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-oalbld-34686",
+      "key": "tilawah-34686",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhgrat-ok-34687",
+      "key": "tilawah-34687",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alhdyd-almgadl-34688",
+      "key": "tilawah-34688",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alraad-8-12-34702",
+      "key": "tilawah-34702",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alraad-34703",
+      "key": "tilawah-34703",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alrom-lkman-alsgd-34704",
+      "key": "tilawah-34704",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alzkhrf-1-46-34705",
+      "key": "tilawah-34705",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alzlzl-34706",
+      "key": "tilawah-34706",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alshms-oalaalk-2-34707",
+      "key": "tilawah-34707",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alshor-51-53-alzkhrf-1-37-34708",
+      "key": "tilawah-34708",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alshor-oalzkhrf-2-34709",
+      "key": "tilawah-34709",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alsafat-1-21-34710",
+      "key": "tilawah-34710",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-aldh-oalshrh-2-34711",
+      "key": "tilawah-34711",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-aldh-34712",
+      "key": "tilawah-34712",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-53-77-34735",
+      "key": "tilawah-34735",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-56-71-34736",
+      "key": "tilawah-34736",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-56-76-34737",
+      "key": "tilawah-34737",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-58-77-34738",
+      "key": "tilawah-34738",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-6-34739",
+      "key": "tilawah-34739",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-7-34740",
+      "key": "tilawah-34740",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-8-34741",
+      "key": "tilawah-34741",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-9-34742",
+      "key": "tilawah-34742",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "source": "https://tilawah.net/audios/raghb-mstf-ghlosh-alfrkan-khargy-34743",
+      "key": "tilawah-34743",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "source": "https://tilawah.net/audios/shaaban-alsyad-algn-oalmzml-5640",
+      "key": "tilawah-5640",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "source": "https://tilawah.net/audios/shaaban-alsyad-algn-oalmzml-5641",
+      "key": "tilawah-5641",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "source": "https://tilawah.net/audios/shaaban-alsyad-alhg-5642",
+      "key": "tilawah-5642",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "source": "https://tilawah.net/audios/shaaban-alsyad-alhg-oalmomnon-5643",
+      "key": "tilawah-5643",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "source": "https://tilawah.net/audios/shaaban-alsyad-alhg-5644",
+      "key": "tilawah-5644",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "source": "https://tilawah.net/audios/shaaban-alsyad-alhdyd-kran-fgr-5645",
+      "key": "tilawah-5645",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkss-2-13777",
+      "key": "tilawah-13777",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alklm-oalhak-oalkothr-13778",
+      "key": "tilawah-13778",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkmr-oalrhmn-13779",
+      "key": "tilawah-13779",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkmr-oalrhmn-oalanshkak-oalfath-13780",
+      "key": "tilawah-13780",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkmr-oalrhmn-oalfath-13781",
+      "key": "tilawah-13781",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkyam-khtam-13782",
+      "key": "tilawah-13782",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkhf-107-110-omrym-1-24-13784",
+      "key": "tilawah-13784",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alkhf-omrym-13785",
+      "key": "tilawah-13785",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-al-aamran-169-179-oalkdr-13786",
+      "key": "tilawah-13786",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almayd-27-35-oaltyn-13787",
+      "key": "tilawah-13787",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almayd-13788",
+      "key": "tilawah-13788",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almzml-13789",
+      "key": "tilawah-13789",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almzml-kaml-13790",
+      "key": "tilawah-13790",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almzml-kaml-oalkothr-13791",
+      "key": "tilawah-13791",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almzml-13792",
+      "key": "tilawah-13792",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almlk-oalklm-13793",
+      "key": "tilawah-13793",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almlk-oalklm-13794",
+      "key": "tilawah-13794",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almomnon-13795",
+      "key": "tilawah-13795",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almomnon-oalnazaaat-oalanshkak-13796",
+      "key": "tilawah-13796",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-al-aamran-13797",
+      "key": "tilawah-13797",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-almomnon-13798",
+      "key": "tilawah-13798",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnba-31-40-oaltark-oalaaal-13799",
+      "key": "tilawah-13799",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnba-oalnazaaat-oalanftar-13800",
+      "key": "tilawah-13800",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alngm-oalkmr-13801",
+      "key": "tilawah-13801",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnhl-125-128-oalasraaa-1-9-oalkdr-13802",
+      "key": "tilawah-13802",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnhl-13803",
+      "key": "tilawah-13803",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnsaaa-kran-algmaa-13804",
+      "key": "tilawah-13804",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnsaaa-13805",
+      "key": "tilawah-13805",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-alnsaaa-1-6-13806",
+      "key": "tilawah-13806",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "source": "https://tilawah.net/audios/mhmd-aabdalohab-altntaoy-al-aamran-13807",
+      "key": "tilawah-13807",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-yosf-99-101-37305",
+      "key": "tilawah-37305",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-yosf-101-111-37306",
+      "key": "tilawah-37306",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alraad-28-36-37307",
+      "key": "tilawah-37307",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-yons-51-98-37308",
+      "key": "tilawah-37308",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-yons-71-98-37309",
+      "key": "tilawah-37309",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-yons-104-ohod-3-37310",
+      "key": "tilawah-37310",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alsf-37311",
+      "key": "tilawah-37311",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-27-29-oalansan-5-27-alkdr-oalbyn-1-7-aazaaa-almlk-aaaly-37312",
+      "key": "tilawah-37312",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-27-29-alhgrat-1-8-okrysh-mbtor-alhgrat-oalbyn-37313",
+      "key": "tilawah-37313",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-27-29-oalansan-5-27-oalkdr-oalbyn-aazaaa-almlk-aalya-37314",
+      "key": "tilawah-37314",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-27-29-oalbyn-okrysh-37315",
+      "key": "tilawah-37315",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-27-29-oalhgrat-1-18-oalbyn-okrysh-37316",
+      "key": "tilawah-37316",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-27-29-oalkmr-49-55-oalrhmn-1-13-37317",
+      "key": "tilawah-37317",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-28-oalhgrat-10-37318",
+      "key": "tilawah-37318",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alahzab-kran-algmaa-b-37319",
+      "key": "tilawah-37319",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-28-oalhgrat-15-37320",
+      "key": "tilawah-37320",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-oalkmr-oalrhmn-nskh-asly-37321",
+      "key": "tilawah-37321",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alfth-okrysh-37322",
+      "key": "tilawah-37322",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alkdr-al-alnas-thm-alfath-oaoayl-albkr-37323",
+      "key": "tilawah-37323",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alkhf-58-82-thm-mn-alay-107-110-oalrhmn-1-11-kran-algmaa-maa-alathan-37324",
+      "key": "tilawah-37324",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alkhf-79-oalrhmn-11-37325",
+      "key": "tilawah-37325",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-1-61-37326",
+      "key": "tilawah-37326",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-1-62-oalmdthr-1-16-37327",
+      "key": "tilawah-37327",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-31-62-oalkmr-1-54-oalrhmn-1-12-37328",
+      "key": "tilawah-37328",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-32-62-oalkmr-1-30-37329",
+      "key": "tilawah-37329",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alahzab-oalbyn-okrysh-40-37330",
+      "key": "tilawah-37330",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-oalfgr-oalbld-okrysh-37331",
+      "key": "tilawah-37331",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-oalfgr-oalbld-okrysh-37332",
+      "key": "tilawah-37332",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-oalmdthr-oalbyn-okrysh-37333",
+      "key": "tilawah-37333",
+      "classification": "unclassified"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "source": "https://tilawah.net/audios/aabdalftah-alshaashaaay-alngm-oalmdthr-oalbyn-okrysh-37334",
+      "key": "tilawah-37334",
+      "classification": "unclassified"
+    }
+  ],
+  "lastPages": [
+    {
+      "reader": "محمود خليل الحصري",
+      "page": 12,
+      "new": 26,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "slug": "mhmod-khlyl-alhsry",
+      "page": 13,
+      "url": "https://tilawah.net/authors/mhmod-khlyl-alhsry?page=13",
+      "error": "no result"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "slug": "mhmod-khlyl-alhsry",
+      "page": 15,
+      "url": "https://tilawah.net/authors/mhmod-khlyl-alhsry?page=15",
+      "error": "no result"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "page": 16,
+      "new": 10,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "slug": "mhmod-khlyl-alhsry",
+      "page": 17,
+      "url": "https://tilawah.net/authors/mhmod-khlyl-alhsry?page=17",
+      "error": "no result"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "slug": "mhmod-khlyl-alhsry",
+      "page": 19,
+      "url": "https://tilawah.net/authors/mhmod-khlyl-alhsry?page=19",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 1,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=1",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 2,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=2",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 3,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 4,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=4",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 5,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 6,
+      "new": 19,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 7,
+      "new": 29,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 8,
+      "new": 26,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 9,
+      "new": 23,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 10,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 11,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 12,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 13,
+      "new": 16,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "page": 14,
+      "new": 9,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 15,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=15",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 16,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=16",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 17,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=17",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 18,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=18",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 19,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=19",
+      "error": "no result"
+    },
+    {
+      "reader": "راغب مصطفى غلوش",
+      "slug": "raghb-mstf-ghlosh",
+      "page": 20,
+      "url": "https://tilawah.net/authors/raghb-mstf-ghlosh?page=20",
+      "error": "no result"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "slug": "shaaban-alsyad",
+      "page": 1,
+      "url": "https://tilawah.net/authors/shaaban-alsyad?page=1",
+      "error": "no result"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "slug": "shaaban-alsyad",
+      "page": 2,
+      "url": "https://tilawah.net/authors/shaaban-alsyad?page=2",
+      "error": "no result"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "slug": "shaaban-alsyad",
+      "page": 3,
+      "url": "https://tilawah.net/authors/shaaban-alsyad?page=3",
+      "error": "no result"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "slug": "shaaban-alsyad",
+      "page": 4,
+      "url": "https://tilawah.net/authors/shaaban-alsyad?page=4",
+      "error": "no result"
+    },
+    {
+      "reader": "شعبان الصياد",
+      "page": 5,
+      "new": 6,
+      "links": 6,
+      "next": false
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 1,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=1",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 2,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=2",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 3,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=3",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 4,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=4",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 5,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=5",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "page": 6,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 7,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=7",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 8,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=8",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "slug": "mhmd-aabdalohab-altntaoy",
+      "page": 9,
+      "url": "https://tilawah.net/authors/mhmd-aabdalohab-altntaoy?page=9",
+      "error": "no result"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "slug": "aabdalftah-alshaashaaay",
+      "page": 1,
+      "url": "https://tilawah.net/authors/aabdalftah-alshaashaaay?page=1",
+      "error": "no result"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "slug": "aabdalftah-alshaashaaay",
+      "page": 2,
+      "url": "https://tilawah.net/authors/aabdalftah-alshaashaaay?page=2",
+      "error": "no result"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "slug": "aabdalftah-alshaashaaay",
+      "page": 3,
+      "url": "https://tilawah.net/authors/aabdalftah-alshaashaaay?page=3",
+      "error": "no result"
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "page": 4,
+      "new": 30,
+      "links": 30,
+      "next": true
+    },
+    {
+      "reader": "عبد الفتاح الشعشاعي",
+      "slug": "aabdalftah-alshaashaaay",
+      "page": 5,
+      "url": "https://tilawah.net/authors/aabdalftah-alshaashaaay?page=5",
+      "error": "no result"
+    },
+    {
+      "reader": "السيد سعيد",
+      "slug": "alsyd-saaed",
+      "page": 1,
+      "url": "https://tilawah.net/authors/alsyd-saaed?page=1",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد محمود الطبلاوي",
+      "slug": "mhmd-mhmod-altblaoy",
+      "page": 1,
+      "url": "https://tilawah.net/authors/mhmd-mhmod-altblaoy?page=1",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد محمود الطبلاوي",
+      "slug": "mhmd-mhmod-altblaoy",
+      "page": 2,
+      "url": "https://tilawah.net/authors/mhmd-mhmod-altblaoy?page=2",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد محمود الطبلاوي",
+      "slug": "mhmd-mhmod-altblaoy",
+      "page": 3,
+      "url": "https://tilawah.net/authors/mhmd-mhmod-altblaoy?page=3",
+      "error": "no result"
+    },
+    {
+      "reader": "محمد محمود الطبلاوي",
+      "slug": "mhmd-mhmod-altblaoy",
+      "page": 4,
+      "url": "https://tilawah.net/authors/mhmd-mhmod-altblaoy?page=4",
+      "error": "no result"
+    }
+  ]
+}
