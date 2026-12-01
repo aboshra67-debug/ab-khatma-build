@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "status": "intake_audit_only_not_for_release",
+  "sourceCommit": "f910ab2a4e94edc5ddde9ee1b258d3a80d3689cc",
+  "archiveBlob": "b208b10eca28abe80fa5d31ecddc2a0f650789a8",
+  "shardRows": [
+    {
+      "file": "intake/tilawah-public-recording-links-20261201.json",
+      "rows": 4943
+    },
+    {
+      "file": "intake/tilawah-public-recording-links-20261202-part02.json",
+      "rows": 651
+    },
+    {
+      "file": "intake/tilawah-public-recording-links-20261202-part03.json",
+      "rows": 374
+    },
+    {
+      "file": "intake/tilawah-public-recording-links-20261202-part04.json",
+      "rows": 718
+    },
+    {
+      "file": "intake/tilawah-public-recording-links-20261202-part05.json",
+      "rows": 732
+    },
+    {
+      "file": "intake/tilawah-public-recording-links-20261202-part06-audit.json",
+      "rows": 90
+    }
+  ],
+  "rawRows": 7508,
+  "uniqueSourceKeys": 7497,
+  "duplicateRows": 11,
+  "duplicateSourceKeys": [
+    "tilawah-47671",
+    "tilawah-47670",
+    "tilawah-47669",
+    "tilawah-47668",
+    "tilawah-47667",
+    "tilawah-47666",
+    "tilawah-47665",
+    "tilawah-47664",
+    "tilawah-47663",
+    "tilawah-47662",
+    "tilawah-47661"
+  ],
+  "conflictingSourceKeys": [],
+  "possibleMushafKeys": 1776,
+  "flagsPresent": 1776,
+  "remainingUnverified": 5721,
+  "perReader": {
+    "عبد الباسط عبد الصمد": {
+      "links": 1182,
+      "flagged": 244
+    },
+    "محمد صديق المنشاوي": {
+      "links": 881,
+      "flagged": 281
+    },
+    "مصطفى إسماعيل": {
+      "links": 673,
+      "flagged": 161
+    },
+    "محمد الليثي": {
+      "links": 440,
+      "flagged": 1
+    },
+    "السعيد عبد الصمد الزناتي": {
+      "links": 163,
+      "flagged": 0
+    },
+    "السيد متولي عبد العال": {
+      "links": 784,
+      "flagged": 32
+    },
+    "محمود علي البنا": {
+      "links": 631,
+      "flagged": 218
+    },
+    "محمود خليل الحصري": {
+      "links": 825,
+      "flagged": 609
+    },
+    "محمد رفعت": {
+      "links": 131,
+      "flagged": 7
+    },
+    "راغب مصطفى غلوش": {
+      "links": 447,
+      "flagged": 9
+    },
+    "شعبان الصياد": {
+      "links": 121,
+      "flagged": 0
+    },
+    "محمد عبد الوهاب الطنطاوي": {
+      "links": 242,
+      "flagged": 7
+    },
+    "عبد الفتاح الشعشاعي": {
+      "links": 143,
+      "flagged": 7
+    },
+    "السيد سعيد": {
+      "links": 74,
+      "flagged": 3
+    },
+    "محمد محمود الطبلاوي": {
+      "links": 760,
+      "flagged": 197
+    }
+  },
+  "sourceDetailChecks": [
+    {
+      "key": "tilawah-10932",
+      "classification": "source_confirmed_rare",
+      "title": "النساء 77-87 عزاء نادر",
+      "year": 1977,
+      "duration": "29:28"
+    },
+    {
+      "key": "tilawah-47770",
+      "classification": "ordinary_mushaf_exclude",
+      "edition": "نسخة الإذاعة - جودة أصلية",
+      "duration": "21:16"
+    }
+  ],
+  "classificationPolicy": "Quarantine numbered-title flags for review. They are not automatically classified as mushaf. Existing two detail checks inherited, not new playback tests.",
+  "publishedArchive": {
+    "rows": 1850,
+    "uniqueSHA1": 1850,
+    "uniqueSourceItemFile": 1850,
+    "licenses": [
+      "http://creativecommons.org/licenses/publicdomain/",
+      "https://creativecommons.org/publicdomain/mark/1.0/",
+      "http://creativecommons.org/publicdomain/zero/1.0/",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  "releaseGate": {
+    "newVerifiedPlayableUnique": 0,
+    "publish": false,
+    "apkBuilt": false,
+    "reason": "Source IDs and file SHA1 are not acoustic fingerprints; no new source permission or native playback verified.",
+    "requirements": [
+      "source-confirmed rare classification",
+      "per-source documented permission for native streaming",
+      "stable authorized audio endpoint",
+      "successful audio decoding/playback",
+      "acoustic fingerprint and near-duplicate review against all sources",
+      "at least 7000 verified unique rare recordings"
+    ]
+  },
+  "notes": [
+    "Original intake files and production index remain unchanged.",
+    "Do not count original and restored variants as separate performances.",
+    "No direct streaming endpoint is inferred from source pages or temporary links."
+  ]
+}
