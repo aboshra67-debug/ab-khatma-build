@@ -16,6 +16,11 @@ jobs:
         with:
           ref: 80a2e0e040a74b2c00ae169f210991d417ea226e
           path: published_catalog
+      - name: Install audio decoder and verify availability
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version | head -n 1
       - name: Audit current source rights and sample native media availability
         run: |
           set -eu
@@ -44,6 +49,7 @@ jobs:
                   row["status"]="unavailable";row["error"]=type(e).__name__
               result["rights"].append(row)
               time.sleep(0.75)
+          assert shutil.which("ffmpeg"), "Audio decoder missing: no playback tests executed"
           seen=set()
           for row in catalog:
               if row["reader"] in seen: continue
@@ -62,6 +68,9 @@ jobs:
               result["audioSamples"].append(sample)
               time.sleep(0.75)
           Path("diagnostics/source-audit.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          from collections import Counter
+          print("Rights status:",dict(Counter(x["status"] for x in result["rights"])))
+          print("Audio status:",dict(Counter(x["status"] for x in result["audioSamples"])))
           print("Rights source groups:",len(result["rights"]))
           print("Sample decode success:",sum(x["status"]=="decoded_sample" for x in result["audioSamples"]),"/",len(result["audioSamples"]))
           PY
