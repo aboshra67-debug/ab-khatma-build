@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-01",
+  "baseline": "P134/VC161",
+  "status": "quarantine_not_for_playback",
+  "publishedCounts": [
+    {
+      "recordings": 1442
+    },
+    {
+      "recordings": 27
+    }
+  ],
+  "candidateTotal": 2144,
+  "uniqueCandidates": 2144,
+  "duplicates": 0,
+  "invalid": 0,
+  "byReader": {
+    "السيد متولي عبد العال": {
+      "total": 1152,
+      "licenseLabel": 0,
+      "noLicenseLabel": 1152
+    },
+    "محمد محمود الطبلاوي": {
+      "total": 6,
+      "licenseLabel": 0,
+      "noLicenseLabel": 6
+    },
+    "كامل يوسف البهتيمي": {
+      "total": 272,
+      "licenseLabel": 272,
+      "noLicenseLabel": 0
+    },
+    "سيد سعيد": {
+      "total": 129,
+      "licenseLabel": 129,
+      "noLicenseLabel": 0
+    },
+    "شعبان الصياد": {
+      "total": 314,
+      "licenseLabel": 0,
+      "noLicenseLabel": 314
+    },
+    "محمود أبو الوفا الصعيدي": {
+      "total": 215,
+      "licenseLabel": 0,
+      "noLicenseLabel": 215
+    },
+    "محمد عبد الوهاب الطنطاوي": {
+      "total": 41,
+      "licenseLabel": 0,
+      "noLicenseLabel": 41
+    },
+    "محمد الليثي": {
+      "total": 7,
+      "licenseLabel": 7,
+      "noLicenseLabel": 0
+    },
+    "محمود علي البنا": {
+      "total": 8,
+      "licenseLabel": 8,
+      "noLicenseLabel": 0
+    }
+  },
+  "limitations": [
+    "SHA1 identifies identical bytes only; no acoustic duplicate, playback, identity or rights verification performed.",
+    "A declared license is not proof of uploader authority.",
+    "No changes to public catalog or APK."
+  ],
+  "inputs": [
+    "intake/metwali-tablawi-tantawi-candidates-20261201.json",
+    "intake/bahtimi-mustafa-candidates-20261201.json",
+    "intake/sayed-saeed-candidates-20261201.json",
+    "intake/sayyad-saidi-tantawi-candidates-20261201.json",
+    "intake/heritage-candidates-20261201.json"
+  ]
+}
