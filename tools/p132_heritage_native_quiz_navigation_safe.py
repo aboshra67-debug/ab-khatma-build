@@ -75,7 +75,16 @@ internal val p132Recordings=listOf(
     P132Recording(4380,"شعبان الصياد","من سورة يوسف","selections/180/5fb60f6b2a168.mp3"),
     P132Recording(4155,"كامل يوسف البهتيمي","الفرقان • الآيات 64–77","selections/180/5f6aed19ac81c.mp3"),
     P132Recording(1870,"محمود أبو الوفا الصعيدي","من سورة البقرة","selections/180/5abf22a679fbf.mp3"),
-    P132Recording(3612,"محمود أبو الوفا الصعيدي","من هود ويوسف","selections/180/5e454502c2b9d.MP3")
+    P132Recording(3612,"محمود أبو الوفا الصعيدي","من هود ويوسف","selections/180/5e454502c2b9d.MP3"),
+    P132Recording(4381,"شعبان الصياد","من الجزأين 29 و30","selections/180/5fb610791c4a7.mp3"),
+    P132Recording(4081,"محمود أبو الوفا الصعيدي","يس • الآيات 78–83","selections/180/5ef86f1c10733.mp3"),
+    P132Recording(3842,"محمد رفعت","من سورة إبراهيم","selections/180/5e9a2e1aaa804.mp3"),
+    P132Recording(3830,"محمد عبد الوهاب الطنطاوي","من سورة الإسراء","selections/180/5e908af24a10b.mp3"),
+    P132Recording(3610,"محمود أبو الوفا الصعيدي","من سورة يوسف","selections/180/5e4542de425f8.MP3"),
+    P132Recording(707,"سيد سعيد","من سورة يوسف","selections/180/58a1aed58ebb5.mp3"),
+    P132Recording(242,"حجازي محمد يوسف","الروم • الآيات 40–45","tilawa_02/TvQuran.com__055.mp3"),
+    P132Recording(2654,"السيد متولي عبد العال","القيامة • تسجيل رفعه أحد الزوار","selections/180/5bf6c76650715.mp3"),
+    P132Recording(4591,"محمد محمود الطبلاوي","من آل عمران • تسجيل رفعه أحد الزوار","selections/180/6091881280cc0.mp3")
 )
 private val P132Green=Color(0xFF064D3B)
 private val P132Paper=Color(0xFFFCF8EF)
@@ -319,10 +328,10 @@ https://www.tvquran.com/ar/selections/category/22
 Provider describes its audio as a source for other apps and exposes embed and download controls:
 https://www.tvquran.com/ar/page/2/
 Native player requests source directly, credits provider, private opt-in downloads only, no redistribution of files.
-14 source-indexed selections / six readers. Live event, venue and date not asserted without metadata.
+23 source-indexed selections / twelve readers. Two visitor-contributed items are attributed according to provider titles; audio identity not independently verified. Live event, venue and date not asserted without metadata.
 Zekr.online API not integrated: legal terms item 11 restricts republication; item 24 does not grant underlying rights; endpoint response not verified.
 https://zekr.online/dev
 https://zekr.online/pages/legal
 No claim of complete archive or licensing for commercial redistribution. More recordings require verified source access and permission.
 """)
-print("P132 safe patch: fixed quiz navigation, independent 14-recording native archive, immediate surah streaming")
+print("P132 safe patch: fixed quiz navigation, independent 23-recording native archive, immediate surah streaming")
