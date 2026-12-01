@@ -2,7 +2,7 @@ name: P127 VC154 Remove Quran Learning Original Signed
 on:
   push:
     branches: [release/p127-vc154-remove-learning-safe]
-    paths: ['.github/workflows/p127-vc154-remove-learning-safe.yml']
+    paths: ['.github/workflows/p127-vc154-remove-learning-safe.yml', 'tools/p127_remove_learning_safe.py']
   workflow_dispatch:
 permissions:
   contents: read
