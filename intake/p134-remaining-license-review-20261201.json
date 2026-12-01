@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "status": "no_additional_clearance",
+  "baseline": "P134/VC161",
+  "groups": [
+    {
+      "item": "Mohamed-Abdel-Wahab-Tantaoui",
+      "count": 800,
+      "metadataUrl": "https://archive.org/metadata/Mohamed-Abdel-Wahab-Tantaoui/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "mo7ammad-seddeeq-alminshawy----reeding-quran-____telawat--khashe3ah---7aflat-m",
+      "count": 561,
+      "metadataUrl": "https://archive.org/metadata/mo7ammad-seddeeq-alminshawy----reeding-quran-____telawat--khashe3ah---7aflat-m/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "1-1000-abd-albaset-abd-alsamad----reeding-quran-____telawat--khashe3ah---7afla",
+      "count": 552,
+      "metadataUrl": "https://archive.org/metadata/1-1000-abd-albaset-abd-alsamad----reeding-quran-____telawat--khashe3ah---7afla/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "a-2005_202aaaaaaa",
+      "count": 550,
+      "metadataUrl": "https://archive.org/metadata/a-2005_202aaaaaaa/metadata",
+      "licenseStatus": "license_field_endpoint_returned_error"
+    },
+    {
+      "item": "a0980-1997aaaaaa",
+      "count": 543,
+      "metadataUrl": "https://archive.org/metadata/a0980-1997aaaaaa/metadata",
+      "licenseStatus": "license_field_endpoint_returned_error"
+    },
+    {
+      "item": "a523-292sssssssssssssss",
+      "count": 531,
+      "metadataUrl": "https://archive.org/metadata/a523-292sssssssssssssss/metadata",
+      "licenseStatus": "license_field_endpoint_returned_error"
+    },
+    {
+      "item": "Saied_Metwali",
+      "count": 348,
+      "metadataUrl": "https://archive.org/metadata/Saied_Metwali/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "Chaaben_Sayad",
+      "count": 274,
+      "metadataUrl": "https://archive.org/metadata/Chaaben_Sayad/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "Mahmoud-Abou-Al-Wafa",
+      "count": 214,
+      "metadataUrl": "https://archive.org/metadata/Mahmoud-Abou-Al-Wafa/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "221311373757875781959",
+      "count": 184,
+      "metadataUrl": "https://archive.org/metadata/221311373757875781959/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "0318196148961482646112461966",
+      "count": 131,
+      "metadataUrl": "https://archive.org/metadata/0318196148961482646112461966/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "a487-128-19aaaaaa66",
+      "count": 105,
+      "metadataUrl": "https://archive.org/metadata/a487-128-19aaaaaa66/metadata",
+      "licenseStatus": "license_field_endpoint_returned_error"
+    },
+    {
+      "item": "a-757aaaaaaaaaaa",
+      "count": 99,
+      "metadataUrl": "https://archive.org/metadata/a-757aaaaaaaaaaa/metadata",
+      "licenseStatus": "license_field_endpoint_returned_error"
+    },
+    {
+      "item": "a29-131aaaaaaaaa",
+      "count": 99,
+      "metadataUrl": "https://archive.org/metadata/a29-131aaaaaaaaa/metadata",
+      "licenseStatus": "license_field_endpoint_returned_error"
+    },
+    {
+      "item": "way2sona_20160405_2232",
+      "count": 59,
+      "metadataUrl": "https://archive.org/metadata/way2sona_20160405_2232/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "17132AlIsra136AlIskndreet681962T3deelAsSutNskhtM7mudrsheed",
+      "count": 44,
+      "metadataUrl": "https://archive.org/metadata/17132AlIsra136AlIskndreet681962T3deelAsSutNskhtM7mudrsheed/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "124Yusuf431AlAskndreet1969",
+      "count": 44,
+      "metadataUrl": "https://archive.org/metadata/124Yusuf431AlAskndreet1969/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "way2sona_20160405_1600",
+      "count": 41,
+      "metadataUrl": "https://archive.org/metadata/way2sona_20160405_1600/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "way2sona_20160405_1502",
+      "count": 24,
+      "metadataUrl": "https://archive.org/metadata/way2sona_20160405_1502/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "nordarby_20151209_2317",
+      "count": 16,
+      "metadataUrl": "https://archive.org/metadata/nordarby_20151209_2317/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "azizd3_hotmail_201610",
+      "count": 5,
+      "metadataUrl": "https://archive.org/metadata/azizd3_hotmail_201610/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "61-70-19-06-1993",
+      "count": 1,
+      "metadataUrl": "https://archive.org/metadata/61-70-19-06-1993/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    },
+    {
+      "item": "Mahmoud-Abou-Al-Wafa_uP_bY_mUSLEm",
+      "count": 1,
+      "metadataUrl": "https://archive.org/metadata/Mahmoud-Abou-Al-Wafa_uP_bY_mUSLEm/metadata",
+      "licenseStatus": "no_license_or_rights_field_in_readable_metadata"
+    }
+  ],
+  "total": 5226,
+  "additionalExcluded": 8,
+  "notes": [
+    "Eight Al-Banna files carry a noncommercial no-derivatives label outside current provider allowlist.",
+    "Missing license is not proof of infringement or permission.",
+    "No acoustic identity or playback checks conducted.",
+    "No change to published catalog."
+  ]
+}
