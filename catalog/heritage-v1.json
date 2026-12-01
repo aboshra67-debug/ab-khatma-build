@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "source": "TVQuran",
+  "recordings": [
+    {
+      "id": 1771,
+      "reader": "عبد الباسط عبد الصمد",
+      "title": "الرعد • الآيات 28–32",
+      "sourcePath": "selections/42/5a89f0d48866b.mp3",
+      "source": "https://www.tvquran.com/ar/selection/1771/embeddable"
+    },
+    {
+      "id": 998,
+      "reader": "عبد الباسط عبد الصمد",
+      "title": "غافر • الآيات 10–17",
+      "sourcePath": "selections/42/5913709c9cb66.mp3",
+      "source": "https://www.tvquran.com/ar/selection/998/embeddable"
+    },
+    {
+      "id": 332,
+      "reader": "عبد الباسط عبد الصمد",
+      "title": "ق • الآيات 16–35",
+      "sourcePath": "tilawa_04/TvQuran.com__144.mp3",
+      "source": "https://www.tvquran.com/ar/selection/332/embeddable"
+    },
+    {
+      "id": 3833,
+      "reader": "عبد الباسط عبد الصمد",
+      "title": "قصار السور",
+      "sourcePath": "selections/180/5e91afdcd42f0.mp3",
+      "source": "https://www.tvquran.com/ar/selection/3833/embeddable"
+    },
+    {
+      "id": 1785,
+      "reader": "محمد صديق المنشاوي",
+      "title": "يوسف • الآيات 108–111",
+      "sourcePath": "selections/78/5a8a04632cee2.mp3",
+      "source": "https://www.tvquran.com/ar/selection/1785/embeddable"
+    },
+    {
+      "id": 327,
+      "reader": "محمد صديق المنشاوي",
+      "title": "البروج",
+      "sourcePath": "tilawa_04/TvQuran.com__140.mp3",
+      "source": "https://www.tvquran.com/ar/selection/327/embeddable"
+    },
+    {
+      "id": 4482,
+      "reader": "محمد صديق المنشاوي",
+      "title": "من سورتي الواقعة والحديد • التسجيل الأول",
+      "sourcePath": "selections/180/6001a53349f25.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4482/embeddable"
+    },
+    {
+      "id": 3575,
+      "reader": "محمد صديق المنشاوي",
+      "title": "الواقعة والحديد • تسجيل آخر",
+      "sourcePath": "selections/180/5e3a9afa4e7eb.mp3",
+      "source": "https://www.tvquran.com/ar/selection/3575/embeddable"
+    },
+    {
+      "id": 3574,
+      "reader": "مصطفى إسماعيل",
+      "title": "التحريم",
+      "sourcePath": "selections/180/5e3a98a167359.mp3",
+      "source": "https://www.tvquran.com/ar/selection/3574/embeddable"
+    },
+    {
+      "id": 704,
+      "reader": "مصطفى إسماعيل",
+      "title": "تلاوة مختارة للشيخ مصطفى إسماعيل",
+      "sourcePath": "selections/180/58a0c79c2eeff.mp3",
+      "source": "https://www.tvquran.com/ar/selection/704/embeddable"
+    },
+    {
+      "id": 4380,
+      "reader": "شعبان الصياد",
+      "title": "من سورة يوسف",
+      "sourcePath": "selections/180/5fb60f6b2a168.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4380/embeddable"
+    },
+    {
+      "id": 4155,
+      "reader": "كامل يوسف البهتيمي",
+      "title": "الفرقان • الآيات 64–77",
+      "sourcePath": "selections/180/5f6aed19ac81c.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4155/embeddable"
+    },
+    {
+      "id": 1870,
+      "reader": "محمود أبو الوفا الصعيدي",
+      "title": "من سورة البقرة",
+      "sourcePath": "selections/180/5abf22a679fbf.mp3",
+      "source": "https://www.tvquran.com/ar/selection/1870/embeddable"
+    },
+    {
+      "id": 3612,
+      "reader": "محمود أبو الوفا الصعيدي",
+      "title": "من هود ويوسف",
+      "sourcePath": "selections/180/5e454502c2b9d.MP3",
+      "source": "https://www.tvquran.com/ar/selection/3612/embeddable"
+    },
+    {
+      "id": 4381,
+      "reader": "شعبان الصياد",
+      "title": "من الجزأين 29 و30",
+      "sourcePath": "selections/180/5fb610791c4a7.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4381/embeddable"
+    },
+    {
+      "id": 4081,
+      "reader": "محمود أبو الوفا الصعيدي",
+      "title": "يس • الآيات 78–83",
+      "sourcePath": "selections/180/5ef86f1c10733.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4081/embeddable"
+    },
+    {
+      "id": 3842,
+      "reader": "محمد رفعت",
+      "title": "من سورة إبراهيم",
+      "sourcePath": "selections/180/5e9a2e1aaa804.mp3",
+      "source": "https://www.tvquran.com/ar/selection/3842/embeddable"
+    },
+    {
+      "id": 3830,
+      "reader": "محمد عبد الوهاب الطنطاوي",
+      "title": "من سورة الإسراء",
+      "sourcePath": "selections/180/5e908af24a10b.mp3",
+      "source": "https://www.tvquran.com/ar/selection/3830/embeddable"
+    },
+    {
+      "id": 3610,
+      "reader": "محمود أبو الوفا الصعيدي",
+      "title": "من سورة يوسف",
+      "sourcePath": "selections/180/5e4542de425f8.MP3",
+      "source": "https://www.tvquran.com/ar/selection/3610/embeddable"
+    },
+    {
+      "id": 707,
+      "reader": "سيد سعيد",
+      "title": "من سورة يوسف",
+      "sourcePath": "selections/180/58a1aed58ebb5.mp3",
+      "source": "https://www.tvquran.com/ar/selection/707/embeddable"
+    },
+    {
+      "id": 242,
+      "reader": "حجازي محمد يوسف",
+      "title": "الروم • الآيات 40–45",
+      "sourcePath": "tilawa_02/TvQuran.com__055.mp3",
+      "source": "https://www.tvquran.com/ar/selection/242/embeddable"
+    },
+    {
+      "id": 2654,
+      "reader": "السيد متولي عبد العال",
+      "title": "القيامة • تسجيل رفعه أحد الزوار",
+      "sourcePath": "selections/180/5bf6c76650715.mp3",
+      "source": "https://www.tvquran.com/ar/selection/2654/embeddable"
+    },
+    {
+      "id": 4591,
+      "reader": "محمد محمود الطبلاوي",
+      "title": "من آل عمران • تسجيل رفعه أحد الزوار",
+      "sourcePath": "selections/180/6091881280cc0.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4591/embeddable"
+    },
+    {
+      "id": 4575,
+      "reader": "محمد عطية حسب",
+      "title": "ص • الآيات 21–51",
+      "sourcePath": "selections/378/608704cb1652c.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4575/embeddable"
+    },
+    {
+      "id": 4573,
+      "reader": "محمد عطية حسب",
+      "title": "النبأ • الآيات 31–40",
+      "sourcePath": "selections/378/6087018888d27.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4573/embeddable"
+    },
+    {
+      "id": 4574,
+      "reader": "محمد عطية حسب",
+      "title": "الشورى • الآيات 7–33",
+      "sourcePath": "selections/378/608703606d913.mp3",
+      "source": "https://www.tvquran.com/ar/selection/4574/embeddable"
+    }
+  ]
+}
