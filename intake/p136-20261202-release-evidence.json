@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "status": "release_gate_not_met",
+  "baseline": "P136/VC163",
+  "buildRun": 46763598825,
+  "buildCommit": "423fa6343fab7ea97e79da8781db4bc2b85443c8",
+  "diagnosticRun": 46764445927,
+  "archive": {
+    "publishedCatalogRows": 1850,
+    "remainingCandidateFiles": 5234,
+    "groupsWithoutExplicitRightsFields": 23,
+    "filesInThoseGroups": 5226,
+    "otherRestrictedLicenseRows": 8,
+    "samplesDecoded": 10,
+    "samplesFailedHttp404": 2,
+    "failedItemIds": [
+      "20230814_20230814_1559",
+      "20231106_20231106_1741"
+    ]
+  },
+  "tvQuran": {
+    "publishedCatalogRows": 27
+  },
+  "tilawah": {
+    "unverifiedRemaining": 5721,
+    "ordinaryMushafSuspects": 1776,
+    "documentedNativeStreamingIntegration": "not established",
+    "guide": "https://tilawah.net/guide"
+  },
+  "newActivatedCount": 0,
+  "limitations": [
+    "No full acoustic uniqueness or Android playback verification.",
+    "Successful metadata build is not a new recording release.",
+    "No additional candidates or rights inferred from public links."
+  ],
+  "artifacts": {
+    "apk": 15550205156,
+    "source": 15550610259
+  },
+  "productionCatalogChanged": false
+}
