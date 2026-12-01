@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "checked": "2026-12-01",
+  "reader": "السيد متولي عبد العال",
+  "sources": [
+    {
+      "id": "a-2005_202aaaaaaa",
+      "status": "partial_metadata",
+      "parsedOriginalAudio": 550,
+      "candidateCount": 550,
+      "matchedChecksums": 550,
+      "dateInTitle": 232,
+      "declaredLicense": null,
+      "licenseFieldKnown": false,
+      "sourceTitle": null,
+      "sourceCreator": null,
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested"
+    },
+    {
+      "id": "a0980-1997aaaaaa",
+      "status": "partial_metadata",
+      "parsedOriginalAudio": 545,
+      "candidateCount": 543,
+      "matchedChecksums": 543,
+      "dateInTitle": 228,
+      "declaredLicense": null,
+      "licenseFieldKnown": false,
+      "sourceTitle": null,
+      "sourceCreator": null,
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested"
+    },
+    {
+      "id": "way2sona_20160405_2232",
+      "status": "partial_metadata",
+      "parsedOriginalAudio": 59,
+      "candidateCount": 59,
+      "matchedChecksums": 59,
+      "dateInTitle": 0,
+      "declaredLicense": null,
+      "licenseFieldKnown": false,
+      "sourceTitle": null,
+      "sourceCreator": null,
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested"
+    }
+  ],
+  "limitations": [
+    "Checksums compared to provider metadata, not downloaded audio.",
+    "No audio playback or ownership verified."
+  ]
+}
