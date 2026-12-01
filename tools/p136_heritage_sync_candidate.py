@@ -22,7 +22,7 @@ for x in j["recordings"]:
     assert isinstance(i,int) and i>0 and i not in ids
     ids.add(i)
     assert 1<=len(x["reader"].strip())<=120 and 1<=len(x["title"].strip())<=400
-    assert re.fullmatch(r"[A-Za-z0-9_/-]+[.][mM][pP]3",pth) and not pth.startswith("/") and ".." not in pth
+    assert re.fullmatch(r"[A-Za-z0-9_./-]+[.][mM][pP]3",pth) and not pth.startswith("/") and ".." not in pth and all(seg not in ("",".") for seg in pth.split("/"))
     assert x["source"]==f"https://www.tvquran.com/ar/selection/{i}/embeddable"
 assert len(ids)>0
 dest=root/"app/src/main/assets/p136_tv_catalog.json"
@@ -82,6 +82,8 @@ for klass,name,asset in [("P133HeritageCatalog","heritage-v1.json","p136_tv_cata
     p=src/(klass+".kt")
     t=p.read_text()
     if klass=="P133HeritageCatalog":
+        t=once(t,'Regex("[A-Za-z0-9_/-]+[.][mM][pP]3")','Regex("[A-Za-z0-9_./-]+[.][mM][pP]3")')
+        t=once(t,'!path.contains("..")','!path.contains("..") && path.split("/").none{it.isEmpty() || it=="."}')
         t=once(t,"    }.getOrDefault(emptyList())\n    fun refresh",'''    }.getOrElse{
         runCatching{parse(c.assets.open("p136_tv_catalog.json").use{it.readBytes()})}.getOrDefault(emptyList())
     }
