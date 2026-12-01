@@ -27,9 +27,10 @@ def edit(name, edits):
         src=src.replace(before,after)
     path.write_text(src,encoding="utf-8")
 def bounded(s,start,end):
-    assert s.count(start)==1 and s.count(end)==1,(start,end)
-    a=s.index(start); b=s.index(end)
-    assert a<b,(start,end)
+    assert s.count(start)==1,(start,end)
+    a=s.index(start)
+    b=s.find(end,a+len(start))
+    assert b>a,(start,end)
     return s[:a]+s[b:]
 q=root/pfx/"QuranScreen.kt"
 s=q.read_text("utf-8")
