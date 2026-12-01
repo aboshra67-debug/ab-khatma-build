@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "status": "quarantine_not_for_playback",
+  "sources": [
+    {
+      "id": "221311373757875781959",
+      "reader": "مصطفى إسماعيل",
+      "error": "fetch failed"
+    },
+    {
+      "id": "17132AlIsra136AlIskndreet681962T3deelAsSutNskhtM7mudrsheed",
+      "reader": "مصطفى إسماعيل",
+      "error": "fetch failed"
+    },
+    {
+      "id": "124Yusuf431AlAskndreet1969",
+      "reader": "مصطفى إسماعيل",
+      "error": "fetch failed"
+    },
+    {
+      "id": "0318196148961482646112461966",
+      "reader": "مصطفى إسماعيل",
+      "error": "fetch failed"
+    }
+  ],
+  "candidates": [],
+  "limitations": [
+    "No playback, rights or acoustic duplicates verified."
+  ]
+}
