@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "status": "quarantine_not_for_playback",
+  "sources": [
+    {
+      "id": "2720___telawah-khashe3ah-by-mohammad-alleithy",
+      "reader": "محمد الليثي",
+      "error": "fetch failed"
+    },
+    {
+      "id": "a523-292sssssssssssssss",
+      "reader": "محمد الليثي",
+      "error": "fetch failed"
+    }
+  ],
+  "candidates": [],
+  "limitations": [
+    "No playback, rights or acoustic duplicates verified."
+  ]
+}
