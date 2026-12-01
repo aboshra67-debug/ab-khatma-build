@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "checked": "2026-12-01",
+  "status": "research-only-not-playable",
+  "provider": "Tilawah",
+  "note": "Published totals include ordinary mushafs and possible duplicates. No license for bulk application streaming confirmed. Do not expose these totals as playable counts.",
+  "authors": [
+    {
+      "reader": "محمد الليثي",
+      "publishedCount": 584,
+      "url": "https://tilawah.net/authors/mhmd-allythy"
+    },
+    {
+      "reader": "عبد الباسط عبد الصمد",
+      "publishedCount": 1445,
+      "url": "https://tilawah.net/authors/aabdalbast-aabdalsmd"
+    },
+    {
+      "reader": "محمد صديق المنشاوي",
+      "publishedCount": 1065,
+      "url": "https://tilawah.net/authors/mhmd-sdyk-almnshaoy"
+    },
+    {
+      "reader": "مصطفى إسماعيل",
+      "publishedCount": 802,
+      "url": "https://tilawah.net/authors/mstf-asmaaayl"
+    },
+    {
+      "reader": "محمود خليل الحصري",
+      "publishedCount": 1019,
+      "url": "https://tilawah.net/authors/mhmod-khlyl-alhsry"
+    },
+    {
+      "reader": "محمود علي البنا",
+      "publishedCount": 725,
+      "url": "https://tilawah.net/authors/mhmod-aaly-albna"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "publishedCount": 193,
+      "url": "https://tilawah.net/authors/alsaayd-aabdalsmd-alznaty"
+    }
+  ],
+  "remainingPriorityReaders": [
+    "السيد متولي عبد العال",
+    "راغب مصطفى غلوش",
+    "عبد الفتاح الشعشاعي",
+    "محمد رفعت"
+  ],
+  "zekr": {
+    "developerDocumentation": "https://zekr.online/dev",
+    "terms": "https://zekr.online/pages/legal",
+    "authorsEndpoint": "https://zekr.online/api/v1/authors?lang=ar&type=reader",
+    "collectionsEndpoint": "https://zekr.online/api/v1/authors/:id/quran/masahif",
+    "verifiedAuthorIds": [
+      {
+        "id": 13,
+        "reader": "عبد الباسط عبد الصمد"
+      },
+      {
+        "id": 61,
+        "reader": "محمود خليل الحصري"
+      },
+      {
+        "id": 93,
+        "reader": "محمود علي البنا"
+      },
+      {
+        "id": 112,
+        "reader": "محمد صديق المنشاوي"
+      }
+    ],
+    "status": "API responses verified; collection endpoint for these readers contains standard mushafs, not verified concerts; deployment permission unresolved."
+  }
+}
