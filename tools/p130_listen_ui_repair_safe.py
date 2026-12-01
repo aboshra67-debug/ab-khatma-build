@@ -341,4 +341,58 @@ private fun P130Panel(title:String,subtitle:String,photo:Int,onBack:()->Unit,con
 }
 '''
 p.write_text(t)
+
+# P130 second audit: cache exactly one audio file on the explicit listening path,
+# including isolated ayah recordings, while retaining legacy Hifz behavior.
+edit(q+'P52SurahAudio.kt',[
+('    private fun p129CancelDownload() {','''    private fun p130Acquire(ctx:Context,item:Int,url:String):Boolean {
+        if(P91OfflineAudio.saved(ctx,url)!=null || p129AttemptedUrl==url) return false
+        p129AttemptedUrl=url
+        releasePlayer()
+        isPlaying=false
+        isLoading=true
+        p129DownloadProgress=0
+        ensureSession(ctx)
+        publishState()
+        refreshNotification()
+        val token=prepToken
+        p129Download=offlineScope.launch {
+            val file=runCatching { P91OfflineAudio.acquire(ctx,url) { p129DownloadProgress=it } }.getOrNull()
+            main.post {
+                if(token==prepToken && currentSurah==item) {
+                    p129Download=null
+                    p129DownloadProgress=-1
+                    if(file==null)message="تعذّر الحفظ المحلي؛ سيتم محاولة التشغيل عبر الإنترنت."
+                    prepareCurrent()
+                }
+            }
+        }
+        return true
+    }
+    private fun p129CancelDownload() {'''),
+('        if (P91OfflineAudio.saved(ctx, segUrl) == null && segWaitUrls.add(segUrl)) {','''        if(p129CacheFirst && p130Acquire(ctx,item,segUrl)) return true
+        if (!p129CacheFirst && P91OfflineAudio.saved(ctx, segUrl) == null && segWaitUrls.add(segUrl)) {'''),
+('        if(!p129CacheFirst) P64AyahCache.prefetch(url)\n        val localVerse','''        if(p129CacheFirst) app?.let { P91OfflineAudio.saved(it,url) }?.let { return it.absolutePath }
+        if(!p129CacheFirst) P64AyahCache.prefetch(url)
+        val localVerse'''),
+('        if (trySegment(ctx, surah)) return\n        prefetchAhead()\n        releasePlayer()','''        if (trySegment(ctx, surah)) return
+        if(p129CacheFirst && surah>=AYAH_BASE) {
+            val url=urlFor(reciter,surah)
+            if(P64AyahCache.cached(url)==null && p130Acquire(ctx,surah,url))return
+        }
+        if(!p129CacheFirst) prefetchAhead()
+        releasePlayer()'''),
+('        if(!p129CacheFirst) prefetchAhead()\n        releaseNext()\n        val item','        if(p129CacheFirst){releaseNext();return}\n        prefetchAhead()\n        releaseNext()\n        val item'),
+('override fun onSeekTo(pos: Long) { runCatching { player?.seekTo(pos.toInt()) }; publishState() }','override fun onSeekTo(pos: Long) { if(p130PlanStart<0 && !isLoading){ runCatching { player?.seekTo(pos.toInt()) }; publishState() } }')
+])
+# Give the full-Mushaf hero a distinct dark, gold-trimmed look instead of all cards looking alike.
+edit(ui+'P129ListenHub.kt',[
+('Surface(onClick=action,modifier=modifier.height(height.dp),color=Color(0xFFFFFCF5),shape=RoundedCornerShape(15.dp),border=BorderStroke(1.dp,Edge),shadowElevation=1.dp){','''val hero=height in 90..109
+    Surface(onClick=action,modifier=modifier.height(height.dp),color=if(hero)Deep else Color(0xFFFFFCF5),shape=RoundedCornerShape(15.dp),border=BorderStroke(1.dp,if(hero)Gold else Edge),shadowElevation=1.dp){'''),
+('Text(title,color=Green,fontWeight=FontWeight.ExtraBold,fontSize=if(height>=90)20.sp else 14.sp,lineHeight=23.sp,maxLines=2)','Text(title,color=if(hero)Color.White else Green,fontWeight=FontWeight.ExtraBold,fontSize=if(hero)19.sp else 14.sp,lineHeight=22.sp,maxLines=2)'),
+('Text(subtitle,color=Color.DarkGray,fontSize=12.sp,maxLines=2,lineHeight=15.sp)','Text(subtitle,color=if(hero)Gold else Color.DarkGray,fontSize=12.sp,maxLines=2,lineHeight=15.sp)'),
+('Icon(Icons.Rounded.PlayCircle,null,tint=Green,modifier=Modifier.size(if(height>=90)34.dp else 20.dp))','Icon(Icons.Rounded.PlayCircle,null,tint=if(hero)Gold else Green,modifier=Modifier.size(if(hero)34.dp else 20.dp))'),
+('IconButton(onClick={searchFocus.requestFocus()})','IconButton(onClick={runCatching{searchFocus.requestFocus()};all=true})')
+])
+
 print("P130 focused patch applied; original Mushaf files not edited")
