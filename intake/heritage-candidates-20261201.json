@@ -1,0 +1,313 @@
+{
+  "schema": 1,
+  "status": "quarantine_not_for_playback",
+  "baseCommit": "294c6322c9c0c5a9784c65d93a67e459b242af7e",
+  "baseArchiveCount": 1442,
+  "reviewRequired": [
+    "recording rights and uploader authority",
+    "reciter attribution and surah/occasion",
+    "same performance across encodings and edited compilations",
+    "audio playback and seek"
+  ],
+  "sources": [
+    {
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "reader": "محمد الليثي",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "originalMp3": 7,
+      "duplicateSha1": 0,
+      "pending": 7
+    },
+    {
+      "item": "20231107_20231107_1951",
+      "reader": "محمد الليثي",
+      "source": "https://archive.org/details/20231107_20231107_1951",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "originalMp3": 35,
+      "duplicateSha1": 35,
+      "pending": 0
+    },
+    {
+      "item": "20230824_20230824_1937",
+      "reader": "محمد الليثي",
+      "source": "https://archive.org/details/20230824_20230824_1937",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "originalMp3": 35,
+      "duplicateSha1": 35,
+      "pending": 0
+    },
+    {
+      "item": "20231009_20231009_2100",
+      "reader": "السعيد عبد الصمد الزناتي",
+      "source": "https://archive.org/details/20231009_20231009_2100",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "originalMp3": 65,
+      "duplicateSha1": 65,
+      "pending": 0
+    },
+    {
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "reader": "محمود علي البنا",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "originalMp3": 8,
+      "duplicateSha1": 0,
+      "pending": 8
+    },
+    {
+      "item": "Tilawat-Sheikh-Mahmoud-Ali-Al-Banna-From-Egypt-Radio-Studio-Part3",
+      "reader": "محمود علي البنا",
+      "error": "metadata extraction failed; not imported"
+    }
+  ],
+  "candidates": [
+    {
+      "key": "ia-14fb6b64a03067652b4ed3f666af790fd2aef93a",
+      "readerClaim": "محمد الليثي",
+      "title": "001 - سورة إبراهيم الآيات 23-52 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "001 - سورة إبراهيم الآيات 23-52 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "14fb6b64a03067652b4ed3f666af790fd2aef93a",
+      "durationSeconds": 1575.62,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-be73421d2594253d3391ad4098d54f77cd5ee0ea",
+      "readerClaim": "محمد الليثي",
+      "title": "002 - سورة آل عمران الآيات 1-27 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "002 - سورة آل عمران الآيات 1-27 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "be73421d2594253d3391ad4098d54f77cd5ee0ea",
+      "durationSeconds": 4770.22,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-b1ff86b116531555246bd83a4d16b3a0a126cd0e",
+      "readerClaim": "محمد الليثي",
+      "title": "003 - سورة الأحزاب الآيات 21-84 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "003 - سورة الأحزاب الآيات 21-84 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "b1ff86b116531555246bd83a4d16b3a0a126cd0e",
+      "durationSeconds": 3157.66,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-1d3baca42d58a673e315e08881c88baa1c89b891",
+      "readerClaim": "محمد الليثي",
+      "title": "004 - سورة الإسراء الآيات 1 - 44 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "004 - سورة الإسراء الآيات 1 - 44 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "1d3baca42d58a673e315e08881c88baa1c89b891",
+      "durationSeconds": 2685.24,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-002b7e52a5a094ec0abca52fd2c68bd5004853fc",
+      "readerClaim": "محمد الليثي",
+      "title": "005 - سورة الأنبياء الآيات 47-112 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "005 - سورة الأنبياء الآيات 47-112 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "002b7e52a5a094ec0abca52fd2c68bd5004853fc",
+      "durationSeconds": 2642.86,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-60a68dc473bb1b87c5cdbb384f1f69540b92a483",
+      "readerClaim": "محمد الليثي",
+      "title": "006 - سورة البقرة الآيات 272-286 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "006 - سورة البقرة الآيات 272-286 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "60a68dc473bb1b87c5cdbb384f1f69540b92a483",
+      "durationSeconds": 1659.86,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-fffb584c3e62fb8a23b57ab34a8289b0486ce750",
+      "readerClaim": "محمد الليثي",
+      "title": "007 - سورة الحج الآيات 1-6 - تلاوات مجودة للشيخ محمد الليثى",
+      "item": "httpsalquranaleazim.blogspot.com_20250314_1856",
+      "file": "007 - سورة الحج الآيات 1-6 - تلاوات مجودة للشيخ محمد الليثى.mp3",
+      "sha1": "fffb584c3e62fb8a23b57ab34a8289b0486ce750",
+      "durationSeconds": 457.37,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/httpsalquranaleazim.blogspot.com_20250314_1856",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-d64c3ecba50ad6a75fd170d5575dcc904bf16cf9",
+      "readerClaim": "محمود علي البنا",
+      "title": "إبراهيم 31-52",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "إبراهيم 31-52.mp3",
+      "sha1": "d64c3ecba50ad6a75fd170d5575dcc904bf16cf9",
+      "durationSeconds": 1754.52,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-e30673f839a73b27addf47b6606e67f669e5c006",
+      "readerClaim": "محمود علي البنا",
+      "title": "الإسراء 9-24",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "الإسراء 9-24.mp3",
+      "sha1": "e30673f839a73b27addf47b6606e67f669e5c006",
+      "durationSeconds": 1776.25,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-17c8a2daf2872bb5353a4c98c5a5c7eb301e9bb3",
+      "readerClaim": "محمود علي البنا",
+      "title": "البقرة 177-187",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "البقرة 177-187.mp3",
+      "sha1": "17c8a2daf2872bb5353a4c98c5a5c7eb301e9bb3",
+      "durationSeconds": 2469.05,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-db2b43423599760688009b68b9b5575e95fcc7fd",
+      "readerClaim": "محمود علي البنا",
+      "title": "الدخان والجاثية",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "الدخان والجاثية.mp3",
+      "sha1": "db2b43423599760688009b68b9b5575e95fcc7fd",
+      "durationSeconds": 1719.07,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-5d7d9e2fae4bd96c65cb0b194d6fd4330ef33f2c",
+      "readerClaim": "محمود علي البنا",
+      "title": "النساء 74-84",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "النساء 74-84.mp3",
+      "sha1": "5d7d9e2fae4bd96c65cb0b194d6fd4330ef33f2c",
+      "durationSeconds": 1432.18,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-6a96152a346bcb30c9539ddaddc23c08ad8e031d",
+      "readerClaim": "محمود علي البنا",
+      "title": "النمل 56-81",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "النمل 56-81.mp3",
+      "sha1": "6a96152a346bcb30c9539ddaddc23c08ad8e031d",
+      "durationSeconds": 1509.65,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-869b82eed469d1ac6837ad2976aae741911702b9",
+      "readerClaim": "محمود علي البنا",
+      "title": "الواقعة و النازعات ",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "الواقعة و النازعات .mp3",
+      "sha1": "869b82eed469d1ac6837ad2976aae741911702b9",
+      "durationSeconds": 2251.46,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    },
+    {
+      "key": "ia-e280ecaa016bddb13b2bb3e226de509670c422e3",
+      "readerClaim": "محمود علي البنا",
+      "title": "مريم 1-35 من مسجد سمير وهبة مقر جمعية السيدات المؤمنات بضاحية مصر الجديدة",
+      "item": "Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "file": "مريم 1-35 من مسجد سمير وهبة مقر جمعية السيدات المؤمنات بضاحية مصر الجديدة.mp3",
+      "sha1": "e280ecaa016bddb13b2bb3e226de509670c422e3",
+      "durationSeconds": 1556.03,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://archive.org/details/Al-Tilawat-Al-Kharijia-Sheikh-Mahmoud-Ali-Al-Banna-Part2",
+      "rightsStatus": "unverified",
+      "playbackStatus": "untested",
+      "identityStatus": "unverified"
+    }
+  ],
+  "otherSources": [
+    {
+      "reader": "محمود علي البنا",
+      "url": "https://tilawah.net/authors/mhmod-aaly-albna",
+      "rights": "pending"
+    },
+    {
+      "reader": "محمد الليثي",
+      "url": "https://tilawah.net/authors/mhmd-allythy",
+      "rights": "pending"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "url": "https://tilawah.net/authors/alsaayd-aabdalsmd-alznaty",
+      "rights": "pending"
+    },
+    {
+      "reader": "محمد الليثي",
+      "url": "https://www.sheikhleithy.com/",
+      "rights": "pending"
+    },
+    {
+      "reader": "محمود علي البنا",
+      "url": "https://alkabbah.com/scholar/134/mhmod-aal-albna/recitations",
+      "rights": "pending"
+    },
+    {
+      "reader": "محمد الليثي",
+      "url": "https://alkabbah.com/scholar/2462/mohmd-allythy/recitations",
+      "rights": "pending"
+    },
+    {
+      "reader": "السعيد عبد الصمد الزناتي",
+      "url": "https://alkabbah.com/scholar/190/alsaayd-aabd-alsmd-alznat/recitations",
+      "rights": "pending"
+    }
+  ]
+}
