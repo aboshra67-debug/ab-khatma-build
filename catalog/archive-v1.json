@@ -14371,6 +14371,56 @@
       "sha1": "cdc9b8b42eed20a25cb3775a703639570971e568",
       "license": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://archive.org/details/20230817_20230817_2147"
+    },
+    {
+      "key": "ia-55ee34c50320409e10ed9b42f8862c1430d08277",
+      "reader": "محمد الليثي",
+      "title": "تلاوة للشيخ محمد الليثي",
+      "item": "AlleythiMohammed",
+      "file": "01.mp3",
+      "sha1": "55ee34c50320409e10ed9b42f8862c1430d08277",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/AlleythiMohammed"
+    },
+    {
+      "key": "ia-8bf6487db9a18bc2e104590afda949e4346958a4",
+      "reader": "السيد متولي عبد العال",
+      "title": "قصار السور",
+      "item": "Bazina7_gmail",
+      "file": "قصار السور للشيخ سيد متولى راااااائعة.mp3",
+      "sha1": "8bf6487db9a18bc2e104590afda949e4346958a4",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/Bazina7_gmail"
+    },
+    {
+      "key": "ia-cfc144ab829fff54e7f307497f8dafcb4da62dea",
+      "reader": "محمد صديق المنشاوي",
+      "title": "ق والرحمن — الجامع الكبير بالكويت 1966",
+      "item": "MINSHAWY.QafRahmanAbuhemmo",
+      "file": "MINSHAWY . Qaf & Rahman . Al.Jame.Al.Kabeer.Kuwait. 1966.HQ..mp3",
+      "sha1": "cfc144ab829fff54e7f307497f8dafcb4da62dea",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/MINSHAWY.QafRahmanAbuhemmo"
+    },
+    {
+      "key": "ia-a4974be7751a9fc33c84efff9f598189fbb8daa4",
+      "reader": "محمد صديق المنشاوي",
+      "title": "هود ويوسف — الكويت 1966، نسخة كاملة",
+      "item": "Minshawy.HoudYousof1966.Kuwait.FullCopy.abuhemmo",
+      "file": "Minshawy. Houd & Yousof 1966.Kuwait.Full copy..mp3",
+      "sha1": "a4974be7751a9fc33c84efff9f598189fbb8daa4",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://archive.org/details/Minshawy.HoudYousof1966.Kuwait.FullCopy.abuhemmo"
+    },
+    {
+      "key": "ia-d82e67c21f3b02ac6b275507423fd6501c22192a",
+      "reader": "محمد رفعت",
+      "title": "الإسراء، الآيات 1–21 — مسجد الحسين 1937",
+      "item": "Isra_v1-21_Masjid_Husain_1937.mp3",
+      "file": "Isra_v1-21_Masjid_Husain_1937.mp3",
+      "sha1": "d82e67c21f3b02ac6b275507423fd6501c22192a",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/Isra_v1-21_Masjid_Husain_1937.mp3"
     }
   ]
 }
