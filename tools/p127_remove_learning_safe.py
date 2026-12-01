@@ -43,6 +43,8 @@ back='''                    onBack = if (currentTarget.assigned) onBack else ({
 assert s.count(back)==2
 s=s.replace(back,"                    onBack = if (currentTarget.assigned) onBack else ({ target = null }),")
 s=bounded(s,"                    onOpenIndex = {\n                        if (currentTarget.key.startsWith(\"learning_page_\")", "                    onOpenSavedPage = { page ->")
+s=s.replace("                    onOpenSavedPage = { page ->",
+            "                    onOpenIndex = { target = null },\n                    onOpenSavedPage = { page ->",1)
 s=s.replace('''    onOpenPage: (Int) -> Unit = {},
     onOpenLearningPage: (Int) -> Unit = {},
     reopenLearning: Boolean = false,
