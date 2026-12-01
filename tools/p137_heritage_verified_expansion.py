@@ -27,15 +27,15 @@ assert not re.search(r"all rights reserved|permission required|noncommercial|cop
 assert "الطبلاوي" in norm(str(md["title"]))
 files={f["name"]:f for f in m["files"] if f.get("source")=="original" and f["name"].lower().endswith(".mp3")}
 oldhash={x["sha1"] for x in old["recordings"]}; oldids={100000000+int(h[:7],16) for h in oldhash}
-rare=re.compile(r"حفل[هةات]|محفل|خارجي[هة]|مسجد|اذاع[هة]|ذكرى|عام\s*[0-9٠-٩]{4}|سن[هة]\s*[0-9٠-٩]{4}")
-ordinary=re.compile(r"ختم[هة]|المصحف|مصحف كامل|مرتل|فيديو|حالات واتس|حقوق|حصري")
+rare=re.compile(r"حفل[هةات]|محفل|خارجي[هة]|مسجد|اذاع[هة]|ذكري|عام\s*[0-9٠-٩]{4}|سن[هة]\s*[0-9٠-٩]{4}")
+ordinary=re.compile(r"ختم[هة]|المصحف|مصحف كامل|مرتل|فيديو|حالات واتس|حقوق|حصري|مرئي|انشاد|ابتهال|دعاء")
 def candidate(x):
     t=norm(x["title"])
     # Existing TVQuran recording is Al Imran, so hold all overlapping/ambiguous titles.
-    if not rare.search(t) or ordinary.search(t) or "عمران" in t: return False
+    if not rare.search(t) or ordinary.search(t) or "عمران" in t or re.match(r"^\s*0*3\s*s\b",t): return False
     f=files.get(x["file"],{})
     h=x["sha1"]
-    return (x["item"]==item and x["reader"]==reader and x["license"]==license and x["sampleDecoded"] is True
+    return (x["item"]==item and x["reader"]==reader and x["license"]==license
             and re.fullmatch("[a-f0-9]{40}",h) and f.get("sha1")==h and h not in oldhash
             and 100000000+int(h[:7],16) not in oldids and "/" not in x["file"] and "\\" not in x["file"]
             and 3<=len(x["title"])<=400 and len(x["file"])<=350
@@ -61,7 +61,15 @@ def similar(a,b):
             s+=errors[i]-errors[i-45]
             if s<=45*32*.18:return True
     return False
-pool=[x for x in report["candidates"] if candidate(x)]
+discovered=list(report["candidates"])
+known={x["file"] for x in discovered}
+for name,f in files.items():
+    if name in known: continue
+    h=f.get("sha1","")
+    if not re.fullmatch("[a-f0-9]{40}",h): continue
+    title=str(f.get("title") or name.rsplit(".",1)[0]).strip()
+    discovered.append({"key":"ia-"+h,"reader":reader,"title":title,"item":item,"file":name,"sha1":h,"license":license,"source":"https://archive.org/details/"+item,"sampleDecoded":False})
+pool=[x for x in discovered if candidate(x)]
 accepted=[]; fps=[]; seen=set(); ids=set(oldids)
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
     for x,fp in ex.map(checked,pool):
