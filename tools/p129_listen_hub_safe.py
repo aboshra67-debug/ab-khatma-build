@@ -496,4 +496,73 @@ private fun P129PhotoCard(title:String,subtitle:String,photo:Int,modifier:Modifi
     }
 }
 ''')
+# Additional consent and correct reciter guards on the preserved advanced selection.
+p=src/'ui/screens/P56SurahPicker.kt'
+t=p.read_text()
+old='    val picked = P56PickerState.picked'
+assert t.count(old)==1
+t=t.replace(old,'''    var p129Pending by remember { mutableStateOf<(() -> Unit)?>(null) }
+    var p129Error by remember { mutableStateOf(false) }
+    if(p129Error) AlertDialog(onDismissRequest={p129Error=false},title={Text("التظليل")},text={Text("هذا القارئ لا يملك تسجيلات آية بآية مناسبة. اختر الاستماع العادي أو قارئًا آخر.")},confirmButton={TextButton(onClick={p129Error=false}){Text("حسنًا")}})
+    p129Pending?.let { action ->
+        val voice = P52SurahAudio.savedReciter
+        AlertDialog(onDismissRequest={p129Pending=null},title={Text("الاستماع لأول مرة")},text={Text("سيتم حفظ التلاوة بصوت "+voice.name+" على هاتفك إن أمكن. يحتاج التحميل الأول إلى إنترنت ومساحة.")},confirmButton={TextButton(onClick={com.ab.khatma.quran.P129ListenState.confirm(context,voice.id);p129Pending=null;action()}){Text("متابعة")}},dismissButton={TextButton(onClick={p129Pending=null}){Text("إلغاء")}})
+    }
+    fun p129Start(action:()->Unit){
+        if(com.ab.khatma.quran.P129ListenState.confirmed(context,P52SurahAudio.savedReciter.id)) action() else p129Pending=action
+    }
+''' +old,1)
+old='if (withMushaf && onPlayFollow != null) onPlayFollow(all) else onPlay(all)'
+assert t.count(old)==1
+t=t.replace(old,'''if (withMushaf && onPlayFollow != null && P52SurahAudio.savedReciter.ayahFolder == null) p129Error=true
+                                        else p129Start { if (withMushaf && onPlayFollow != null) onPlayFollow(all) else onPlay(all) }''',1)
+p.write_text(t)
+p=src/'ui/screens/QuranScreen.kt'
+t=p.read_text()
+old='                P52SurahAudio.play(listenContext, codes)'
+assert t.count(old)==1
+t=t.replace(old,'                P52SurahAudio.play(listenContext, codes,cacheFirst=true)',1)
+p.write_text(t)
+# Allow explicit per-surah removal, without deleting legacy saved audio or the active item.
+p=src/'media/P91OfflineAudio.kt'
+t=p.read_text()
+old='    fun count(context: Context): Int ='
+assert t.count(old)==1
+t=t.replace(old,'''    fun removeSaved(context: Context, url: String): Boolean {
+        if (!validUrl(url)) return false
+        val file = saved(context,url) ?: return false
+        return runCatching { file.delete() }.getOrDefault(false)
+    }
+'''+old,1)
+p.write_text(t)
+p=src/'ui/screens/P129ListenHub.kt'
+t=p.read_text()
+old='    if(sheet=="saved")P91SavedAudioDialog(c){sheet="";revision++}'
+assert t.count(old)==1
+t=t.replace(old,'''    var removeItem by remember { mutableIntStateOf(0) }
+    if(removeItem>0) AlertDialog(onDismissRequest={removeItem=0},title={Text("حذف التسجيل المحفوظ؟")},text={Text("سيحتاج تشغيل هذه السورة مجددًا إلى الإنترنت.")},confirmButton={TextButton(onClick={
+        if (!(P52SurahAudio.isActive && P52SurahAudio.reciter.id==r.id)) P91OfflineAudio.removeSaved(c,r.surahUrl(removeItem))
+        removeItem=0;revision++
+    }){Text("حذف")}},dismissButton={TextButton(onClick={removeItem=0}){Text("إلغاء")}})
+    if(sheet=="saved")AlertDialog(onDismissRequest={sheet=""},title={Text("المحفوظات • "+r.name)},text={
+        Column{
+            Text("إجمالي التسجيلات المحفوظة: "+P91OfflineAudio.count(c)+" • "+(P91OfflineAudio.usedBytes(c)/1048576)+" MB")
+            if(saved.isEmpty())Text("لا توجد سور محفوظة لهذا القارئ.")
+            LazyColumn(Modifier.heightIn(max=270.dp)){
+                items(available.filter{it.number in saved}){s->
+                    Row(verticalAlignment=Alignment.CenterVertically){
+                        Text(s.name,Modifier.weight(1f))
+                        TextButton(onClick={sheet="";start(listOf(s.number),true)}){Text("تشغيل")}
+                        TextButton(enabled=!(P52SurahAudio.isActive && P52SurahAudio.reciter.id==r.id),onClick={removeItem=s.number}){Text("حذف")}
+                    }
+                }
+            }
+        }
+    },confirmButton={TextButton(onClick={sheet="";revision++}){Text("إغلاق")}})''',1)
+# Selecting a reciter is the supported comparison route without a second player.
+old='                                IconButton(onClick={sheet="sleep"},modifier=Modifier.size(36.dp))'
+assert t.count(old)==1
+t=t.replace(old,'''                                IconButton(onClick={picker=true},modifier=Modifier.size(34.dp)){Icon(Icons.Rounded.SwapHoriz,"مقارنة القراء / تغيير القارئ",tint=Gold)}
+'''+old,1)
+p.write_text(t)
 print('P129 source changes applied')
