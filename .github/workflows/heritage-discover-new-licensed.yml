@@ -1,0 +1,141 @@
+name: Discover new licensed heritage recordings
+on:
+  push:
+    branches: [heritage-intake-p134-20261201]
+    paths: ['.github/workflows/heritage-discover-new-licensed.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: heritage-catalog-v1
+          path: published_catalog
+      - name: Install decoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Discover archive collections with explicit license and rare recital classification
+        run: |
+          mkdir -p expansion
+          python3 - <<'PY'
+          import json, re, urllib.request, urllib.parse, time, subprocess, collections, unicodedata
+          from pathlib import Path
+          ALLOWED={
+              "http://creativecommons.org/licenses/publicdomain/",
+              "https://creativecommons.org/publicdomain/mark/1.0/",
+              "http://creativecommons.org/publicdomain/zero/1.0/",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://creativecommons.org/licenses/by/4.0/",
+              "http://creativecommons.org/licenses/by/4.0/",
+          }
+          BASE=json.loads(Path("published_catalog/catalog/archive-v1.json").read_text())
+          published=BASE["recordings"]
+          hashes={r["sha1"] for r in published}
+          ids={100000000+int(h[:7],16) for h in hashes}
+          olditems={r["item"] for r in published}
+          def norm(t):
+              t=unicodedata.normalize("NFKC",t).lower()
+              t=re.sub(r"[\u064b-\u065f\u0670\u0640]","",t)
+              t=t.translate(str.maketrans("أإآىة","ااايه"))
+              return re.sub(r"[\W_]+","",t)
+          titles={(norm(r["reader"]),norm(r["title"])) for r in published}
+          reader_aliases={
+            "محمد صديق المنشاوي":["المنشاوي","المنشاوى","minshawi","menshawy","minshawy"],
+            "عبد الباسط عبد الصمد":["عبد الباسط","عبدالباسط","abdul basit","abdelbasit","abd albaset","abdulbasit"],
+            "مصطفى إسماعيل":["مصطفى اسماعيل","مصطفى إسماعيل","mustafa ismail","mostafa ismail"],
+            "محمد الليثي":["محمد الليثي","محمد الليثى","leithi","laythi"],
+            "السيد متولي عبد العال":["السيد متولي","السيد متولى","metwali","metwally"],
+            "السعيد عبد الصمد الزناتي":["الزناتي","الزناتى","zanati"],
+            "محمد رفعت":["محمد رفعت","muhammad rifat","mohamed refaat"],
+            "كامل يوسف البهتيمي":["البهتيمي","البهتيمى","bahtimi"],
+            "محمود علي البنا":["محمود علي البنا","محمود على البنا","mahmoud al banna"],
+            "محمود خليل الحصري":["الحصري","الحصرى","husary","hussary"],
+            "محمد محمود الطبلاوي":["الطبلاوي","الطبلاوى","tablawi","tablaway"],
+            "شعبان الصياد":["شعبان الصياد","chaaban sayad"],
+            "محمد عبد الوهاب الطنطاوي":["الطنطاوي","الطنطاوى","tantaoui","tantawi"],
+            "عبد الفتاح الشعشاعي":["الشعشاعي","الشعشاعى","shashai"],
+            "محمود أبو الوفا الصعيدي":["أبو الوفا الصعيدي","ابو الوفا الصعيدى","abou al wafa"],
+            "سيد سعيد":["سيد سعيد","السيد سعيد","sayed saeed"],
+            "راغب مصطفى غلوش":["راغب مصطفى غلوش","ragheb ghalwash","ghalwash"]
+          }
+          rare=re.compile(r"نادر|محافل|حفلات|حفل|محفل|تلاوات خارجية|تسجيلات خارجية|تسجيلات إذاعية|تلاوات إذاعية|rare recitation|live recitation|concert|radio recording",re.I)
+          ordinary=re.compile(r"المصحف المرتل|المصحف المجود|المصحف المجوّد|ختمة كاملة|complete quran|full quran|complete mushaf|murattal",re.I)
+          def request(url,limit=32*1024*1024):
+              req=urllib.request.Request(url,headers={"User-Agent":"AB-Khatma public archive index verification/1.0","Accept":"application/json"})
+              with urllib.request.urlopen(req,timeout=25) as f:
+                  data=f.read(limit+1)
+              if len(data)>limit: raise ValueError("response limit")
+              return json.loads(data)
+          queries=[
+            'mediatype:audio AND licenseurl:* AND (title:"تلاوات نادرة" OR title:"تلاوات خارجية" OR title:"حفلات" OR title:"محافل")',
+            'mediatype:audio AND licenseurl:* AND (title:"المنشاوي" OR title:"عبد الباسط" OR title:"مصطفى اسماعيل" OR title:"محمد الليثي")',
+            'mediatype:audio AND licenseurl:* AND (title:"rare recitations" OR title:"quran concerts" OR title:"live quran recitations")'
+          ]
+          report={"schema":1,"status":"candidate_expansion_only","queries":[],"collections":[],"rejected":collections.Counter(),"candidates":[],"limitations":["Source license labels are uploader declarations, not independently verified ownership.","File SHA1, title and sampled fingerprint screening do not prove acoustic uniqueness across the complete published archive.","No production catalog mutation or automatic count inflation."]}
+          docs={}
+          for q in queries:
+              try:
+                  u="https://archive.org/advancedsearch.php?"+urllib.parse.urlencode([("q",q),("fl[]","identifier"),("fl[]","title"),("fl[]","licenseurl"),("rows","100"),("output","json")])
+                  response=request(u)["response"]
+                  report["queries"].append({"query":q,"found":response["numFound"],"returned":len(response["docs"])})
+                  for d in response["docs"]: docs[d["identifier"]]=d
+              except Exception as e:report["queries"].append({"query":q,"error":str(e)[:180]})
+              time.sleep(1)
+          sample_fps=set()
+          tested=0
+          for item,d in docs.items():
+              if tested>=60 or len(report["collections"])>=65: break
+              if item in olditems or not re.fullmatch(r"[A-Za-z0-9_.-]{1,180}",item) or item in (".",".."): continue
+              if not rare.search(str(d.get("title",""))) or ordinary.search(str(d.get("title",""))):continue
+              try:
+                  obj=request("https://archive.org/metadata/"+item)
+                  m=obj["metadata"]
+                  license=m.get("licenseurl")
+                  title=str(m.get("title",""))
+                  if not isinstance(license,str) or license not in ALLOWED:report["rejected"]["license_missing_or_not_allowed"]+=1;continue
+                  if not rare.search(title) or ordinary.search(title):report["rejected"]["collection_type_unclear"]+=1;continue
+                  who=norm(title+" "+str(m.get("creator","")))
+                  readers=[r for r,a in reader_aliases.items() if any(norm(x) in who for x in a)]
+                  if len(readers)!=1:report["rejected"]["reader_ambiguous"]+=1;continue
+                  reader=readers[0]
+                  report["collections"].append({"item":item,"title":title,"reader":reader,"license":license})
+                  for f in obj.get("files",[]):
+                      if tested>=60:break
+                      name=f.get("name",""); h=f.get("sha1",""); ft=str(f.get("title") or name.rsplit(".",1)[0])
+                      if f.get("source")!="original" or not name.lower().endswith(".mp3") or not re.fullmatch("[a-f0-9]{40}",h) or "/" in name or "\\" in name or len(name)>350 or any(ord(c)<32 or 127<=ord(c)<=159 for c in name):continue
+                      if h in hashes or 100000000+int(h[:7],16) in ids or (norm(reader),norm(ft)) in titles or ordinary.search(ft):report["rejected"]["file_duplicate_or_ordinary"]+=1;continue
+                      if len(ft.strip())<3 or len(ft.strip())>400:continue
+                      url="https://archive.org/download/"+item+"/"+urllib.parse.quote(name,safe="")
+                      tested+=1
+                      try:
+                          p=subprocess.run(["ffmpeg","-nostdin","-v","error","-rw_timeout","12000000","-i",url,"-t","35","-map","0:a:0","-f","chromaprint","-fp_format","base64","-"],capture_output=True,timeout=65)
+                          fp=p.stdout.decode("ascii",errors="ignore").strip()
+                          if p.returncode or len(fp)<20:report["rejected"]["decode_or_fingerprint_failed"]+=1;continue
+                          if fp in sample_fps:report["rejected"]["sample_fingerprint_duplicate"]+=1;continue
+                          sample_fps.add(fp);hashes.add(h);ids.add(100000000+int(h[:7],16));titles.add((norm(reader),norm(ft)))
+                          report["candidates"].append({"key":"ia-"+h,"reader":reader,"title":ft.strip(),"item":item,"file":name,"sha1":h,"license":license,"source":"https://archive.org/details/"+item,"audioUrl":url,"sampleFingerprint":fp,"sampleDecoded":True,"acousticCrossCatalogVerified":False})
+                      except Exception as e:report["rejected"][type(e).__name__]+=1
+                      time.sleep(0.65)
+              except Exception as e:
+                  report["rejected"][type(e).__name__]+=1
+              time.sleep(1)
+          report["tested"]=tested
+          Path("expansion/new-licensed-candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print("QUERY_RESULTS",json.dumps(report["queries"],ensure_ascii=False))
+          print("NEW_COLLECTIONS",len(report["collections"]))
+          print("AUDIO_TESTED",tested)
+          print("NEW_CANDIDATE_SAMPLES_DECODED",len(report["candidates"]))
+          print("REJECTIONS",dict(report["rejected"]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: heritage-new-licensed-candidates
+          path: expansion/new-licensed-candidates.json
+          if-no-files-found: error
+          retention-days: 30
