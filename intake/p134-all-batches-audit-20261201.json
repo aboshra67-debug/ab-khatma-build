@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "reviewDate": "2026-12-01",
+  "baseline": "P134/VC161",
+  "status": "quarantine_not_for_playback",
+  "publishedArchive": 1442,
+  "inputs": [
+    {
+      "path": "intake/bahtimi-mustafa-candidates-20261201.json",
+      "rows": 272
+    },
+    {
+      "path": "intake/basit-priority-batch-20261201.json",
+      "rows": 0
+    },
+    {
+      "path": "intake/basit-priority-retry-20261201.json",
+      "rows": 552
+    },
+    {
+      "path": "intake/heritage-candidates-20261201.json",
+      "rows": 15
+    },
+    {
+      "path": "intake/leithi-priority-batch-20261201.json",
+      "rows": 0
+    },
+    {
+      "path": "intake/leithi-priority-retry-20261201.json",
+      "rows": 531
+    },
+    {
+      "path": "intake/metwali-public-mark-20261201.json",
+      "rows": 0
+    },
+    {
+      "path": "intake/metwali-source-verification-20261201.json",
+      "rows": 0
+    },
+    {
+      "path": "intake/metwali-tablawi-tantawi-candidates-20261201.json",
+      "rows": 1158
+    },
+    {
+      "path": "intake/metwali-tantawi-large-batches-20261201.json",
+      "rows": 1148
+    },
+    {
+      "path": "intake/minshawi-priority-batch-20261201.json",
+      "rows": 561
+    },
+    {
+      "path": "intake/mustafa-concerts-continuation-20261201.json",
+      "rows": 219
+    },
+    {
+      "path": "intake/mustafa-concerts-series-20261201.json",
+      "rows": 303
+    },
+    {
+      "path": "intake/mustafa-priority-batch-20261201.json",
+      "rows": 0
+    },
+    {
+      "path": "intake/mustafa-priority-retry-20261201.json",
+      "rows": 184
+    },
+    {
+      "path": "intake/sayed-saeed-candidates-20261201.json",
+      "rows": 129
+    },
+    {
+      "path": "intake/sayyad-saidi-tantawi-candidates-20261201.json",
+      "rows": 570
+    }
+  ],
+  "rowsScreened": 5642,
+  "duplicatesAgainstBaselineOrEarlierBatches": 0,
+  "uniqueCandidates": 5642,
+  "androidIdCollisions": 0,
+  "invalid": [],
+  "byReader": {
+    "كامل يوسف البهتيمي": {
+      "unique": 272,
+      "allowedLicenseLabel": 272,
+      "unverifiedLicense": 0
+    },
+    "عبد الباسط عبد الصمد": {
+      "unique": 552,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 552
+    },
+    "محمد الليثي": {
+      "unique": 538,
+      "allowedLicenseLabel": 7,
+      "unverifiedLicense": 531
+    },
+    "محمود علي البنا": {
+      "unique": 8,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 8
+    },
+    "السيد متولي عبد العال": {
+      "unique": 1500,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 1500
+    },
+    "محمد محمود الطبلاوي": {
+      "unique": 6,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 6
+    },
+    "محمد عبد الوهاب الطنطاوي": {
+      "unique": 841,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 841
+    },
+    "محمد صديق المنشاوي": {
+      "unique": 561,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 561
+    },
+    "مصطفى إسماعيل": {
+      "unique": 706,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 706
+    },
+    "سيد سعيد": {
+      "unique": 129,
+      "allowedLicenseLabel": 129,
+      "unverifiedLicense": 0
+    },
+    "شعبان الصياد": {
+      "unique": 314,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 314
+    },
+    "محمود أبو الوفا الصعيدي": {
+      "unique": 215,
+      "allowedLicenseLabel": 0,
+      "unverifiedLicense": 215
+    }
+  },
+  "limitations": [
+    "Exact SHA1 screening only, not acoustic deduplication.",
+    "License labels are uploader claims; no independent rights clearance, playback or identity confirmation.",
+    "No public catalog or APK changed."
+  ]
+}
