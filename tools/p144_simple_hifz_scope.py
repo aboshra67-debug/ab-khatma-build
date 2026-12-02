@@ -28,7 +28,7 @@ t=once(t,'    val verses = remember(surah, from, to) { repo.loadSurah(surah).fil
         scopeVerses().distinctBy{it.surah to it.ayah}.sortedWith(compareBy({it.surah},{it.ayah}))
     }
     val scopeLabel=when(scopeKind){1->"الحزب "+p61Digits(hizbNumber);2->"صفحة "+p61Digits(pageNumber);else->repo.surahName(surah)}''')
-t=once(t,'            P140HifzProgress.saveSession(context,surah,from,to,currentAyah,guided,confirmed,review,verseRepeat,rangeRepeat,hide)','''            val items=scopeVerses()
+t=once(t,'            P140HifzProgress.saveSession(context,surah,from,to,currentAyah,guided,confirmed,review,verseRepeat,rangeRepeat,hide)','''            val items=verses
             if(currentAyah !in 1..items.size)return
             val offset=if(scopeKind==0)from-1 else 0
             P140HifzProgress.saveSession(context,surah,
@@ -150,6 +150,21 @@ t=once(t,'                        Surface(onClick={selected=if(chosen&&!hide)nul
                         Surface(onClick={selected=if(chosen&&!hide)null else key;''')
 t=once(t,'onClick = { playHifz(from,to,true) },','onClick = { playHifz(1,verses.size,true) },')
 t=once(t,'onClick = { openTasmee(from,to) },','onClick = { openTasmee(1,verses.size) },')
+# Invalid numeric drafts must not silently start a different range.
+t=once(t,'    var pageNumber by remember { mutableIntStateOf(1) }','''    var pageNumber by remember { mutableIntStateOf(1) }
+    var invalidFields by remember(scopeKind,surah){mutableStateOf(setOf<String>())}
+    fun validateField(key:String,valid:Boolean){invalidFields=if(valid)invalidFields-key else invalidFields+key}''')
+t=once(t,'P142RangeField("من الآية",from,count,Modifier.weight(1f)){','P142RangeField("من الآية",from,count,Modifier.weight(1f),{validateField("from",it)}){')
+t=once(t,'P142RangeField("إلى الآية",to,count,Modifier.weight(1f)){','P142RangeField("إلى الآية",to,count,Modifier.weight(1f),{validateField("to",it)}){')
+t=once(t,'P142RangeField("رقم الحزب (١–٦٠)",hizbNumber,60,Modifier.fillMaxWidth()){','P142RangeField("رقم الحزب (١–٦٠)",hizbNumber,60,Modifier.fillMaxWidth(),{validateField("hizb",it)}){')
+t=once(t,'P142RangeField("رقم الصفحة (١–٦٠٤)",pageNumber,604,Modifier.fillMaxWidth()){','P142RangeField("رقم الصفحة (١–٦٠٤)",pageNumber,604,Modifier.fillMaxWidth(),{validateField("page",it)}){')
+t=once(t,'enabled=verses.isNotEmpty()&&(scopeKind!=0||p140ValidRange(from,to,count))','enabled=invalidFields.isEmpty()&&verses.isNotEmpty()&&(scopeKind!=0||p140ValidRange(from,to,count))')
+t=once(t,'private fun P142RangeField(label:String,value:Int,max:Int,modifier:Modifier=Modifier,onChange:(Int)->Unit)','private fun P142RangeField(label:String,value:Int,max:Int,modifier:Modifier=Modifier,onValidity:(Boolean)->Unit={},onChange:(Int)->Unit)')
+t=once(t,'    val valid=draft.toIntOrNull()?.let{it in 1..max}==true','    val valid=draft.toIntOrNull()?.let{it in 1..max}==true\n    LaunchedEffect(valid){onValidity(valid)}')
+t=once(t,'                draft=p140Number(raw)\n                draft.toIntOrNull()?.takeIf{it in 1..max}?.let(onChange)','                draft=p140Number(raw)\n                val number=draft.toIntOrNull()?.takeIf{it in 1..max}\n                onValidity(number!=null)\n                number?.let(onChange)')
+t=once(t,'modifier=Modifier.weight(1f).onFocusChanged{if(!it.isFocused&&!valid)draft=value.toString()},','modifier=Modifier.weight(1f),')
+t=once(t,'                            if(verses.isNotEmpty())Text("النطاق: "+p61Digits(verses.size)+" آية",color=P61Green,fontSize=13.sp)','''                            if(invalidFields.isNotEmpty())Text("أدخل رقمًا صحيحًا ضمن النطاق.",color=P61Wrong,fontSize=13.sp)
+                            else if(verses.isNotEmpty())Text("النطاق: "+p61Digits(verses.size)+" آية",color=P61Green,fontSize=13.sp)''')
 p.write_text(t)
 p=src/"P140HifzRange.kt";t=p.read_text()
 t=once(t,'val confirmed:Set<Int>,val review:Set<Int>,val repeats:Int,val rangeRepeats:Int,val hide:Boolean)','val confirmed:Set<Int>,val review:Set<Int>,val repeats:Int,val rangeRepeats:Int,val hide:Boolean,val kind:Int=0,val number:Int=0)')
@@ -191,6 +206,31 @@ t=t.replace('recMessage = "التعرف على الصوت يحتاج إنترن�
 t=t.replace('recMessage = "خدمة التعرف على الصوت لا تعمل الآن على هذا الموبايل. اكتب ما حفظته بالكتابة وسنقارنه."','recMessage = if(exactVerses!=null)"خدمة التعرف على الصوت لا تعمل الآن. حاول مرة أخرى." else "خدمة التعرف على الصوت لا تعمل الآن على هذا الموبايل. اكتب ما حفظته بالكتابة وسنقارنه."')
 t=t.replace('recMessage = "خدمة التعرف على الصوت غير موجودة على هذا الموبايل. اكتب ما حفظته بالكتابة وسنقارنه."','recMessage = if(exactVerses!=null)"خدمة التعرف على الصوت غير متاحة على هذا الموبايل." else "خدمة التعرف على الصوت غير موجودة على هذا الموبايل. اكتب ما حفظته بالكتابة وسنقارنه."')
 t=t.replace('else recMessage = "بدون إذن الميكروفون اكتب ما حفظته بالكتابة وسنقارنه."','else recMessage = if(exactVerses!=null)"اسمح باستخدام الميكروفون للتسميع الصوتي." else "بدون إذن الميكروفون اكتب ما حفظته بالكتابة وسنقارنه."')
+t=once(t,'import kotlinx.coroutines.delay','import kotlinx.coroutines.delay\nimport kotlinx.coroutines.Dispatchers\nimport kotlinx.coroutines.withContext\nimport androidx.compose.runtime.produceState\nimport androidx.compose.material3.LinearProgressIndicator')
+t=once(t,'''    val result: P61Compare? = remember(stage, transcript, expected) {
+        if (stage == P61Stage.CHECK) p61Compare(expected, transcript) else null
+    }''','''    val result: P61Compare? by produceState<P61Compare?>(null,stage,transcript,expected){
+        value=null
+        if(stage==P61Stage.CHECK){
+            value=withContext(Dispatchers.Default){p61Compare(expected,transcript)}
+        }
+    }''')
+t=once(t,'                        val r = result\n                        if (r != null) {','''                        val r = result
+                        if(r==null){
+                            LinearProgressIndicator(Modifier.fillMaxWidth())
+                            Text("جارٍ مراجعة التسميع...",color=P61Green)
+                        }
+                        if (r != null) {''')
+a=t.index('                            Text("ما سمعه التطبيق (عدّله لو أخطأ في السمع):"')
+b=t.index('                            Button(',a)
+t=t[:a]+'                            if(exactVerses==null){\n'+t[a:b]+'                            }\n'+t[b:]
+# Prevent empty automatic transcripts from being misinterpreted as a failed recitation in this route.
+t=once(t,'                                transcript = (committed + if(exactVerses==null)" "+typed else "").trim()\n                                stage = P61Stage.CHECK','''                                transcript = (committed + if(exactVerses==null)" "+typed else "").trim()
+                                if(exactVerses!=null && transcript.isBlank()){
+                                    recMessage="لم يتم التعرف على تلاوة. أعد التسميع."
+                                }else if(exactVerses!=null && expected.size.toLong()*P61Words.words(transcript).size>12000000L){
+                                    recMessage="التسميع طويل جدًا للمراجعة الآلية؛ اختر مقطعًا أقصر."
+                                }else stage = P61Stage.CHECK''')
 p.write_text(t)
 test=root/"app/src/test/java/com/ab/khatma/ui/screens/P144HifzScopeTest.kt";test.parent.mkdir(parents=True,exist_ok=True)
 test.write_text('''package com.ab.khatma.ui.screens
