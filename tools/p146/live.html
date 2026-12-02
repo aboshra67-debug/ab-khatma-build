@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; media-src blob:; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>التسميع المباشر</title>
+<style>
+:root{color-scheme:light;--green:#245e48;--pale:#e5efe6;--paper:#fbfaf4;--ink:#18392e}
+*{box-sizing:border-box}body{margin:0;padding:14px;background:var(--paper);color:var(--ink);font:17px system-ui,sans-serif;line-height:1.55}
+h1{font-size:23px;margin:0 0 7px}h2{font-size:19px;margin:0 0 8px}
+.card{background:white;border:1px solid #d8e4da;border-radius:16px;padding:14px;margin-bottom:12px}
+button,select{font:inherit;padding:11px 13px;border-radius:10px;width:100%;margin:4px 0;min-height:44px}
+button{background:var(--green);color:white;border:0;font-weight:600}button.alt{background:var(--pale);color:var(--ink)}button.stop{background:#a23838}
+button:disabled{opacity:.45}select{border:1px solid #b6cfc0;background:white;color:var(--ink)}
+small{display:block;color:#506359;font-size:13px}.student{padding:12px 0;border-top:1px solid #e2e8e2}.student strong{display:block}
+#status{font-weight:600;white-space:pre-line}#error{color:#992d2d;white-space:pre-line}
+#scopeText{font-size:19px;color:#163f2f}.verse{font-size:24px;line-height:2.1;white-space:pre-wrap}
+[hidden]{display:none!important}#remoteAudio{display:none}
+</style>
+<script src="live.js" defer></script>
+</head>
+<body>
+<div class="card">
+<h1 id="title">التسميع المباشر</h1>
+<small>صوت فقط • بدون تسجيل • اتصال مباشر بين الأجهزة</small>
+<p id="status" role="status">اضغط للبدء</p><p id="error" role="alert" hidden></p>
+<div id="setup" hidden>
+  <div id="teacherSetup" hidden>
+    <button id="group">بدء حلقة جماعية</button>
+    <label for="target">التسميع الفردي مع طالب</label><select id="target"></select>
+    <label for="work">اختيار واجب (اختياري)</label><select id="work"></select>
+    <button id="individual" class="alt">بدء التسميع الفردي</button>
+  </div>
+  <div id="studentSetup" hidden><button id="join">دخول جلسة المعلمة</button></div>
+  <small>الاتصال المباشر قد لا يعمل على بعض شبكات الإنترنت؛ لا يوجد خادم وسيط للصوت.</small>
+</div>
+<div id="controls" hidden>
+  <button id="mic" class="alt" disabled>تشغيل الميكروفون</button>
+  <small id="micNote"></small>
+  <button id="raise" class="alt" hidden>رفع اليد</button>
+  <button id="muteStudent" class="alt" hidden>إيقاف ميكروفون الطالب</button>
+  <button id="stop" class="stop">إنهاء / مغادرة الجلسة</button>
+</div>
+</div>
+<div id="scope" class="card" hidden><h2>مقرر التسميع</h2><div id="scopeText"></div>
+<button id="versesButton" class="alt">عرض الآيات</button><div id="verses" class="verse" hidden></div></div>
+<div id="studentCard" class="card" hidden><h2>الطلاب والأدوار</h2><div id="students"></div></div>
+<audio id="remoteAudio" autoplay></audio>
+</body></html>
