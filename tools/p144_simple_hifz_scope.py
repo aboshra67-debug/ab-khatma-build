@@ -28,7 +28,7 @@ t=once(t,'    val verses = remember(surah, from, to) { repo.loadSurah(surah).fil
         scopeVerses().distinctBy{it.surah to it.ayah}.sortedWith(compareBy({it.surah},{it.ayah}))
     }
     val scopeLabel=when(scopeKind){1->"الحزب "+p61Digits(hizbNumber);2->"صفحة "+p61Digits(pageNumber);else->repo.surahName(surah)}''')
-t=once(t,'            P140HifzProgress.saveSession(context,surah,from,to,currentAyah,guided,confirmed,review,verseRepeat,rangeRepeat,hide)','''            val items=verses
+t=once(t,'            P140HifzProgress.saveSession(context,surah,from,to,currentAyah,guided,confirmed,review,verseRepeat,rangeRepeat,hide)','''            val items=scopeVerses()
             if(currentAyah !in 1..items.size)return
             val offset=if(scopeKind==0)from-1 else 0
             P140HifzProgress.saveSession(context,surah,
