@@ -19,7 +19,7 @@ change(gradle,[
 ('versionCode = 171','versionCode = 172'),
 ('versionName = "0.19.144-p144-simple-hifz-scope-safe"','versionName = "0.19.145-p145-hifz-circles-candidate"'),
 ('buildConfigField("String", "KHATMA_GOOGLE_WEB_CLIENT_ID", firebaseBuildValue(googleWebClientId))',
- 'buildConfigField("String", "KHATMA_GOOGLE_WEB_CLIENT_ID", firebaseBuildValue(googleWebClientId))\n        buildConfigField("String", "HIFZ_INVITE_DOWNLOAD_URL", firebaseBuildValue((project.findProperty("KHATMA_PUBLIC_DOWNLOAD_URL") ?: "").toString()))')
+ 'buildConfigField("String", "KHATMA_GOOGLE_WEB_CLIENT_ID", firebaseBuildValue(googleWebClientId))\n        buildConfigField("String", "HIFZ_INVITE_DOWNLOAD_URL", firebaseBuildValue((project.findProperty("KHATMA_PUBLIC_DOWNLOAD_URL") ?: "https://play.google.com/store/apps/details?id=com.ab.khatma.preview").toString()))')
 ])
 assert not (screens/"P145CircleScreen.kt").exists()
 shutil.copy2(overlay/"P145CircleScreen.kt",screens/"P145CircleScreen.kt")
