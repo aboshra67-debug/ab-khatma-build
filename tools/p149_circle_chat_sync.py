@@ -11,7 +11,7 @@ def patch(path,edits):
         assert s.count(old)==1,(str(path),old,s.count(old))
         s=s.replace(old,new,1)
     path.write_text(s)
-protected=[screens/"P146LiveScreen.kt",screens/"P61Tasmee.kt",screens/"P62Hifz.kt",screens/"P147TasmeeScreen.kt",screens/"P148DashboardScreen.kt",secure/"SecureV2Api.kt"]
+protected=[screens/"P146LiveScreen.kt",screens/"P61Tasmee.kt",screens/"P62Hifz.kt",screens/"P147TasmeeScreen.kt",secure/"SecureV2Api.kt"]
 original={p:hashlib.sha256(p.read_bytes()).hexdigest() for p in protected}
 patch(root/"app/build.gradle.kts",[
     ("versionCode = 175","versionCode = 176"),
@@ -94,6 +94,10 @@ patch(screens/"P145CircleScreen.kt",[
                     Text("محادثات الحلقة • المعلم والطلاب")
                 }
                 Button(onClick={liveWork=null;liveOpened=true},enabled=!busy,modifier=Modifier.fillMaxWidth()){'''),
+])
+patch(screens/"P148DashboardScreen.kt",[
+    ('تظهر الإعلانات داخل الحلقة عند فتحها أو تحديثها؛ لا توجد إشعارات خارج التطبيق في هذه النسخة.',
+     'تصل التنبيهات عند المزامنة التلقائية إذا سمحت بإشعارات التطبيق. قد يتأخر وصولها حسب نظام الهاتف.'),
 ])
 patch(base/"KhatmaApplication.kt",[
     ("        runCatching { com.ab.khatma.secure.P79Push.initialize(this) }",
