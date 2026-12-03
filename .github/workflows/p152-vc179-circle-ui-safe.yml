@@ -56,7 +56,7 @@ jobs:
           data=data.replace(b'+}--- /dev/null\n', b'+}\n\\ No newline at end of file\n--- /dev/null\n')
           Path('p152.patch').write_bytes(data)
           PY
-          (cd "$S" && git apply --unidiff-zero --check "$GITHUB_WORKSPACE/p152.patch" && git apply --unidiff-zero "$GITHUB_WORKSPACE/p152.patch")
+          (cd "$S" && export GIT_CEILING_DIRECTORIES="$GITHUB_WORKSPACE/src" && git apply --unidiff-zero --check "$GITHUB_WORKSPACE/p152.patch" && git apply --unidiff-zero "$GITHUB_WORKSPACE/p152.patch")
           (cd "$S" && sha256sum -c <<'HASHES'
           adbd02f00a3420b045ab685b97e7edabe571dd8e65ccb36fdf859d8afe8692cc  BUILD_REPRODUCIBILITY/P152_SOURCE_AUDIT.json
           d869025356b125f337eeb0301de6e0ee487edfc7b29ce07723b525712a14987d  P152_CANDIDATE_NOTES.txt
