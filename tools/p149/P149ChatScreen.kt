@@ -15,6 +15,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -31,6 +33,7 @@ internal fun P149ChatScreen(circle:JSONObject,request:suspend(String,String,JSON
     val cid=circle.getString("id")
     val teacher=circle.optBoolean("teacher")
     val scope=rememberCoroutineScope()
+    val owner=LocalLifecycleOwner.current
     var threads by remember{mutableStateOf(emptyList<JSONObject>())}
     var thread by remember{mutableStateOf<JSONObject?>(null)}
     var rows by remember{mutableStateOf(emptyList<JSONObject>())}
@@ -72,7 +75,7 @@ internal fun P149ChatScreen(circle:JSONObject,request:suspend(String,String,JSON
     LaunchedEffect(thread?.optString("id")){
         val t=thread?:return@LaunchedEffect
         while(true){
-            if(!busy){
+            if(!busy && owner.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)){
                 try{load(t);error=""}catch(e:CancellationException){throw e}
                 catch(e:Exception){ready=false;rows=emptyList();error="تعذر تحديث المحادثة. تحقق من الاتصال أو صلاحية العضوية."}
             }
@@ -143,7 +146,7 @@ internal fun P149ChatScreen(circle:JSONObject,request:suspend(String,String,JSON
             }
         }
         hide?.let{m->AlertDialog(onDismissRequest={hide=null},title={Text("إخفاء الرسالة؟")},text={Text("ستختفي الرسالة من المحادثة لدى الجميع.")},
-            confirmButton={TextButton(onClick={hide=null;if(t!=null)act{request(prefix(t)+"/hide/"+m.getInt("id"),"POST",JSONObject());load(t)}}){Text("إخفاء")}},
+            confirmButton={TextButton(onClick={hide=null;if(t!=null)act{request(prefix(t)+"/hide/"+m.getInt("id"),"POST",JSONObject());rows=rows.map{if(it.optInt("id")==m.optInt("id"))JSONObject(it.toString()).put("hidden",true).put("text","")else it};load(t)}}){Text("إخفاء")}},
             dismissButton={TextButton(onClick={hide=null}){Text("إلغاء")}})}
     }
 }
