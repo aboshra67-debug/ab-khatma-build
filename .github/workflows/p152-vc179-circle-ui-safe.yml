@@ -1,0 +1,234 @@
+name: P152 VC179 circle UI and teacher dashboard QA
+on:
+  push:
+    branches: [feature/p152-vc179-circle-ui-safe]
+    paths: ['.github/workflows/p152-vc179-circle-ui-safe.yml', 'tools/p152/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.5.0'
+      - name: Install Android SDK
+        run: |
+          set -euo pipefail
+          TOOL=$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)
+          yes | "$TOOL" --licenses >/dev/null || true
+          "$TOOL" "platforms;android-36" "build-tools;36.0.0"
+      - name: Download verified P151 VC178 baseline Safe Source
+        uses: actions/download-artifact@v4
+        with:
+          name: AB-Khatma-P151-VC178-CANDIDATE-SAFE-SOURCE
+          run-id: 47068548099
+          github-token: ${{ github.token }}
+          path: baseline
+      - name: Checkout published archive catalog (read only)
+        uses: actions/checkout@v4
+        with:
+          ref: heritage-catalog-v1
+          path: published_catalog
+      - name: Apply exact P152 patch to verified P151 source
+        run: |
+          set -euo pipefail
+          test -f baseline/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE.zip
+          unzip -tq baseline/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE.zip
+          mkdir -p src
+          unzip -q baseline/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE.zip -d src
+          S=src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE
+          grep -q 'versionCode = 178' "$S/app/build.gradle.kts"
+          test "$(git hash-object published_catalog/catalog/heritage-v1.json)" = 4181adac669c90472907ddcfc8c96e801cb6eb00
+          python3 - <<'PY'
+          from pathlib import Path
+          import gzip, base64, hashlib
+          data=gzip.decompress(base64.b64decode(Path('tools/p152/ui.patch.gz.b64').read_text()))
+          assert hashlib.sha256(data).hexdigest() == '7917b578e96a95f95cddd3517814284c9b9688b0adfebc45b15174600c6eb3e4'
+          data=data.replace(b'+}--- /dev/null\n', b'+}\n\\ No newline at end of file\n--- /dev/null\n')
+          Path('p152.patch').write_bytes(data)
+          PY
+          (cd "$S" && git apply --unidiff-zero --check "$GITHUB_WORKSPACE/p152.patch" && git apply --unidiff-zero "$GITHUB_WORKSPACE/p152.patch")
+          (cd "$S" && sha256sum -c <<'HASHES'
+          adbd02f00a3420b045ab685b97e7edabe571dd8e65ccb36fdf859d8afe8692cc  BUILD_REPRODUCIBILITY/P152_SOURCE_AUDIT.json
+          d869025356b125f337eeb0301de6e0ee487edfc7b29ce07723b525712a14987d  P152_CANDIDATE_NOTES.txt
+          c50a2471ad1ca2ae31e695458a2bc696c221cb66fef8af3c99a3c0cd7f0aacef  VERSION.txt
+          75909ba5558a882d666e7c84b67b741e70897baf74b84adc336642a67a4565b9  app/build.gradle.kts
+          4061d5a3cd8f76d5b3b9d9244fffd1176454f64a8313c723bd2f34edbba3f6aa  app/src/main/java/com/ab/khatma/ui/screens/P145CircleScreen.kt
+          964e7f014c77341bff216cc35d94b9d30ca4ec61a95d9b1935b5eb0417bd224b  app/src/main/java/com/ab/khatma/ui/screens/P147TasmeeScreen.kt
+          875dfcd31c4d0cbee1bae9128b0e4f88387986864f0463a9e6100c3489e6f651  app/src/main/java/com/ab/khatma/ui/screens/P148DashboardScreen.kt
+          9b84a6fa12bd5d093a057c99aebd2e40f1eda8d6c76fe8fdf4b4d9bff4fc8cae  app/src/main/java/com/ab/khatma/ui/screens/P152CircleUi.kt
+          dc7ae8e9881394eb5927e6f50dc2ace29c6296f3f2d23b536762642ffa5f364d  app/src/main/java/com/ab/khatma/ui/screens/P61Tasmee.kt
+          HASHES
+          )
+          mkdir -p "$S/BUILD_REPRODUCIBILITY/p152"
+          cp tools/p152/ui.patch.gz.b64 "$S/BUILD_REPRODUCIBILITY/p152/"
+          cp .github/workflows/p152-vc179-circle-ui-safe.yml "$S/BUILD_REPRODUCIBILITY/p152/"
+          node --check "$S/app/src/main/assets/p146/live.js"
+          grep -q 'versionCode = 179' "$S/app/build.gradle.kts"
+          test "$(find "$S/app/src/main/res/drawable-nodpi" -name 'p128_*.webp' | wc -l)" -eq 8
+          test "$(find "$S/app/src/main/assets/quran_pages_colored" -maxdepth 1 -name '*.webp' | wc -l)" -eq 604
+          test "$(find "$S/app/src/main/assets/quran_pages" -maxdepth 1 -name '*.webp' | wc -l)" -eq 604
+          test -f "$S/app/src/main/java/com/ab/khatma/ui/screens/P62Hifz.kt"
+          test -f "$S/app/src/main/java/com/ab/khatma/quran/P117MuallimProgress.kt"
+      - name: Probe metadata endpoints (diagnostic, not device playback)
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          for NAME in archive-v1.json heritage-v1.json; do
+            for ENDPOINT in raw api; do
+              if [ "$ENDPOINT" = raw ]; then
+                URL="https://raw.githubusercontent.com/aboshra67-debug/ab-khatma-build/heritage-catalog-v1/catalog/$NAME"
+                ACCEPT="application/json"
+              else
+                URL="https://api.github.com/repos/aboshra67-debug/ab-khatma-build/contents/catalog/$NAME?ref=heritage-catalog-v1"
+                ACCEPT="application/vnd.github.raw+json"
+              fi
+              if curl --fail --silent --show-error --max-time 20 -H "Accept: $ACCEPT" -H "User-Agent: AB-Khatma-Catalog/163" "$URL" -o "$RUNNER_TEMP/probe.json"; then
+                python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); print(sys.argv[2],sys.argv[3],d["source"],len(d["recordings"]))' "$RUNNER_TEMP/probe.json" "$ENDPOINT" "$NAME" || true
+              else
+                echo "Unavailable: $ENDPOINT $NAME"
+              fi
+            done
+          done
+      - name: Download verified P151 signed APK for fingerprint-checked public client settings
+        uses: actions/download-artifact@v4
+        with:
+          name: AB-Khatma-P151-VC178-CANDIDATE-APK
+          run-id: 47068548099
+          github-token: ${{ github.token }}
+          path: compiled_baseline
+      - name: Recover only fingerprint-checked public client constants from P151 APK
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile, re, hashlib, shlex
+          apk=Path('compiled_baseline/AB_Khatma_P151_VC178_CANDIDATE_ORIGINAL_SIGNED.apk')
+          assert apk.is_file(), 'Verified P151 APK missing'
+          with zipfile.ZipFile(apk) as z:
+              dex=b''.join(z.read(n) for n in z.namelist() if n.startswith('classes') and n.endswith('.dex'))
+          checks = {
+              'KHATMA_FIREBASE_API_KEY': (rb'AIza[0-9A-Za-z_-]{30,60}', 'd4ea8a31c69e4c7111f479ed6b40e7e350c82b7276502b601d04aa1bb96d451a'),
+              'KHATMA_FIREBASE_APP_ID': (rb'1:[0-9]{6,20}:android:[a-f0-9]{10,50}', '7ce83522c17b4c00b700a06f9825fb24cb4bfb02f108b6a8f2786f218f54bdfd'),
+              'KHATMA_GOOGLE_WEB_CLIENT_ID': (rb'[0-9]{10,20}-[a-z0-9]{20,50}[.]apps[.]googleusercontent[.]com', '3d3f44f50125801e9c6740b7e1fb4414156f6b9035934801a422ed20a90ed1ba'),
+          }
+          values={}
+          for key,(pat,want) in checks.items():
+              matches=set(re.findall(pat,dex))
+              assert len(matches)==1, f'{key}: no unique client constant'
+              val=next(iter(matches))
+              assert hashlib.sha256(val).hexdigest()==want, f'{key}: baseline client constant mismatch'
+              values[key]=val.decode('ascii')
+          Path('configs').mkdir(exist_ok=True)
+          Path('configs/android_client_config.txt').write_text(
+              chr(10).join(f'{key}={shlex.quote(val)}' for key,val in values.items())+chr(10)
+          )
+          print('Recovered and verified three public P106 client settings without printing values.')
+          PY
+      - name: Save extra plain Quran pages outside APK exactly as P106
+        run: |
+          set -euo pipefail
+          S=src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE
+          mv "$S/app/src/main/assets/quran_pages" "$GITHUB_WORKSPACE/plain_hold"
+      - name: Compile and run unit tests
+        working-directory: src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE
+        run: |
+          set -euo pipefail
+          set -a
+          . ../../configs/android_client_config.txt
+          set +a
+          # Retry the unchanged dependency resolution if Maven/Gradle is temporarily unavailable.
+          for attempt in 1 2 3; do
+            gradle --no-daemon :app:testDebugUnitTest :app:assembleRelease \
+              -PKHATMA_FIREBASE_API_KEY="$KHATMA_FIREBASE_API_KEY" \
+              -PKHATMA_FIREBASE_APP_ID="$KHATMA_FIREBASE_APP_ID" \
+              -PKHATMA_GOOGLE_WEB_CLIENT_ID="$KHATMA_GOOGLE_WEB_CLIENT_ID" \
+              -PKHATMA_API_BASE_URL="https://khatma-v2-api-staging.up.railway.app" \
+              -PKHATMA_V2_API_BASE_URL="https://khatma-v2-api-staging.up.railway.app" && break
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 10
+          done
+      - name: Sign using original owner key and verify package
+        env:
+          KS_B64: ${{ secrets.KHATMA_PREVIEW_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.KHATMA_PREVIEW_STORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          test -n "${KS_B64:-}" && test -n "${KS_PASS:-}" || { echo "::error::Original signing secrets unavailable"; exit 1; }
+          mkdir -p signed
+          umask 077
+          printf '%s' "$KS_B64" | tr -d ' \r\n\t' | base64 -d > "$RUNNER_TEMP/owner.p12"
+          KS_PASS=$(printf '%s' "$KS_PASS" | tr -d '\r\n')
+          export KS_PASS
+          BT="$ANDROID_HOME/build-tools/36.0.0"
+          APK=src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE/app/build/outputs/apk/release/app-release-unsigned.apk
+          "$BT/zipalign" -f -P 16 4 "$APK" "$RUNNER_TEMP/aligned.apk"
+          java -jar "$BT/lib/apksigner.jar" sign --ks "$RUNNER_TEMP/owner.p12" --ks-key-alias khatma_preview \
+            --ks-pass env:KS_PASS --v2-signing-enabled true --v3-signing-enabled true \
+            --out signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk "$RUNNER_TEMP/aligned.apk"
+          OUT=$(java -jar "$BT/lib/apksigner.jar" verify --verbose --print-certs signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk)
+          echo "$OUT" | grep -q 'certificate SHA-256 digest: 3248c1ebdd2973a992a453919a4207317cdecfc4cf0c7e8dc28dd7d9a5468b41'
+          echo "$OUT" | grep -q 'Number of signers: 1'
+          BADGING=$("$BT/aapt2" dump badging signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk | head -n 1)
+          echo "$BADGING" | grep -q "name='com.ab.khatma.preview'"
+          echo "$BADGING" | grep -q "versionCode='179'"
+          rm -f "$RUNNER_TEMP/owner.p12"
+          (cd signed && sha256sum *.apk > SHA256SUMS.txt)
+      - name: Verify bundled catalog inside signed APK
+        run: |
+          set -euo pipefail
+          unzip -p signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk assets/p135_archive_catalog.json > "$RUNNER_TEMP/catalog.json"
+          cmp "$RUNNER_TEMP/catalog.json" published_catalog/catalog/archive-v1.json
+          unzip -p signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk assets/p136_tv_catalog.json > "$RUNNER_TEMP/tv_catalog.json"
+          cmp "$RUNNER_TEMP/tv_catalog.json" published_catalog/catalog/heritage-v1.json
+      - name: Verify local audio-only assets in APK
+        run: |
+          set -euo pipefail
+          unzip -p signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk assets/p146/live.js | cmp - tools/p146/live.js
+          unzip -p signed/AB_Khatma_P152_VC179_CANDIDATE_ORIGINAL_SIGNED.apk assets/p146/live.html | cmp - tools/p146/live.html
+      - name: Prepare complete safe source
+        run: |
+          set -euo pipefail
+          S=src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE
+          mv "$GITHUB_WORKSPACE/plain_hold" "$S/app/src/main/assets/quran_pages"
+          mkdir -p safe_source
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile,ZIP_DEFLATED
+          root=Path('src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE')
+          with ZipFile('safe_source/AB_Khatma_P152_VC179_CANDIDATE_SAFE_SOURCE.zip','w',ZIP_DEFLATED,compresslevel=5) as z:
+              for p in sorted(root.rglob('*')):
+                  if not p.is_file(): continue
+                  rel=p.relative_to(root)
+                  if any(part in ('build','.gradle','.git') for part in rel.parts) or p.name=='local.properties':continue
+                  assert p.suffix.lower() not in ('.jks','.p12','.keystore','.apk','.aab','.pem'),rel
+                  z.write(p,'AB_Khatma_P152_VC179_CANDIDATE_SAFE_SOURCE/'+rel.as_posix())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AB-Khatma-P152-VC179-CANDIDATE-APK
+          path: signed/*
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AB-Khatma-P152-VC179-CANDIDATE-SAFE-SOURCE
+          path: safe_source/*
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: AB-Khatma-P152-VC179-UNIT-TEST-RESULTS
+          path: src/AB_Khatma_P151_VC178_CANDIDATE_SAFE_SOURCE/app/build/test-results/testDebugUnitTest/*
+          retention-days: 30
+          if-no-files-found: warn
