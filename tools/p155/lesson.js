@@ -48,9 +48,9 @@ $("correctionLoad").onclick=async()=>{
  const target=state?.active;
  if(!target){error("اختر الطالب الذي يسمّع أولًا");return}
  try{
-  const r=await rpc("scope",{scope:"ayahs",value:surah,first:ayah,last:ayah});
+  const r=await rpc("classroom",{op:"correction_preview",seat:target,surah,ayah});
   if(state?.phase!=="recite"||state.active!==target)return;
-  const words=r.text.replace(/\s*﴿[^﴾]*﴾\s*$/u,"").trim().split(/\s+/u);
+  const words=r.words;
   const box=$("correctionWords");box.replaceChildren();
   words.forEach((w,i)=>box.append(btn(w,async()=>{if(state?.phase!=="recite"||state.active!==target){error("تغيّر دور الطالب؛ أعد اختيار الآية");return}
    if(await window.P155Call("correction",{surah,ayah,word:i+1,note:$("correctionNote").value,seat:target})){error("");$("correctionNote").value=""}
@@ -114,7 +114,7 @@ function renderCorrections(s){
  const list=$("correctionHistory");list.replaceChildren();
  for(const x of data){const row=el("div",undefined,"report-row");row.append(el("strong",x.text),el("small",(config.surahs[String(x.surah)]||"")+" • الآية "+x.ayah+(x.note?" • "+x.note:"")));list.append(row)}
 }
-const oldState=window.P154State,oldReset=window.P154Reset,oldReport=window.P155OldReport;
+const oldState=window.P154State,oldReset=window.P154Reset;
 window.P154State=s=>{
  const c=s.classroom;
  if(!c?.phase)return;
