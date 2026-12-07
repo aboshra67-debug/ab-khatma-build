@@ -1,0 +1,28 @@
+<section id="lessonCorrection" class="card" hidden>
+<h2>تصحيح التسميع</h2><strong id="correctionTarget"></strong>
+<div id="correctionSetup" hidden><small>حدد الآية ثم اضغط الكلمة التي تريد تصحيحها؛ تظهر للطالب الذي يسمّع فقط.</small>
+<select id="correctionSurah" aria-label="السورة"></select><div class="tools"><input id="correctionAyah" type="number" min="1" max="286" value="1" aria-label="رقم الآية"><button id="correctionLoad">عرض الكلمات للمعلمة</button></div>
+<input id="correctionNote" maxlength="300" placeholder="ملاحظة التصحيح (اختيارية)"><div class="tools" id="correctionWords"></div></div>
+<div id="correctionHistory"></div>
+</section>
+<section id="lessonQuiz" class="card" hidden><h2>اختبر حفظك</h2>
+<div id="quizSetup" hidden>
+<label>نوع الأسئلة<select id="quizMode"><option value="quick">سؤال تفاعلي</option><option value="exam">اختبار جماعي</option></select></label>
+<label>المشاركون<select id="quizTarget"></select></label>
+<label>النطاق<select id="quizScope"><option value="surah">سورة</option><option value="ayahs">نطاق آيات</option><option value="page">صفحة</option><option value="hizb">حزب</option><option value="juz">جزء</option></select></label>
+<select id="quizSurah" aria-label="السورة"></select><input id="quizValue" type="number" min="1" value="1" hidden>
+<div id="quizRange" class="tools" hidden><label>من آية <input id="quizFirst" type="number" min="1" max="286" value="1"></label><label>إلى آية <input id="quizLast" type="number" min="1" max="286" value="10"></label></div>
+<div class="tools"><label>عدد الأسئلة<select id="quizCount"><option>5</option><option selected>10</option><option>20</option><option>30</option></select></label><label>الصعوبة<select id="quizLevel"><option value="easy">سهل</option><option value="medium">متوسط</option><option value="hard">صعب</option><option value="mixed">شامل</option></select></label></div>
+<label>الوقت بالدقائق (0 = بدون مؤقت)<input id="quizMinutes" type="number" min="0" max="60" value="0"></label>
+<small>إذا كان النطاق قصيرًا جدًا لن يبدأ الاختبار؛ اختر نطاقًا أوسع.</small><button id="quizStart">ابدأ الأسئلة</button>
+</div><div id="quizContent"></div></section>
+<section id="lessonHomework" class="card" hidden><h2>الواجب الجديد</h2><div id="homeSetup" hidden>
+<label>نوع الواجب<select id="homeKind"><option value="hifz">حفظ</option><option value="review">مراجعة</option><option value="tasmee">تسميع</option></select></label>
+<label>إرسال إلى<select id="homeTarget"></select></label>
+<label>النطاق<select id="homeScope"><option value="ayahs">سورة وآيات</option><option value="page">صفحة</option><option value="hizb">حزب</option></select></label>
+<select id="homeSurah" aria-label="السورة"></select><input id="homeValue" type="number" min="1" value="1" hidden>
+<div id="homeRange" class="tools"><label>من آية <input id="homeFirst" type="number" min="1" max="286" value="1"></label><label>إلى آية <input id="homeLast" type="number" min="1" max="286" value="5"></label></div>
+<label>موعد التسليم (اختياري)<input id="homeDue" type="datetime-local"></label>
+<button id="homeSend">إرسال الواجب</button><strong id="homeSent"></strong><small id="homeCount"></small>
+</div><small>الواجبات الجديدة تصل إلى صفحة الواجبات دون الخروج من الحصة.</small></section>
+<section id="lessonReport" class="card" hidden><h2>ختام الحصة</h2><p id="reportSummary"></p><button id="lessonReportButton">عرض التقرير</button></section>
