@@ -53,7 +53,7 @@ jobs:
           from pathlib import Path
           import lzma,base64,hashlib
           data=lzma.decompress(base64.b64decode(Path("tools/p157/live-room.patch.xz.b64").read_text()))
-          assert hashlib.sha256(data).hexdigest()=="f281f121d45e3f11b22f08ec1a2dcd534b8a8d27964885b8c0e31a446d93feb8"
+          assert hashlib.sha256(data).hexdigest()=="f3986f567203d592823e82eadccb4d72218b965e02a68d2ae4227ef147f15d64"
           Path("p157.patch").write_bytes(data)
           PY
           (cd "$S" && export GIT_CEILING_DIRECTORIES="$GITHUB_WORKSPACE/src" && git apply --check "$GITHUB_WORKSPACE/p157.patch" && git apply "$GITHUB_WORKSPACE/p157.patch")
@@ -62,7 +62,7 @@ jobs:
           097573664a7165bed618332ed173cdacde2ee310cda32c7303e6ef44ef5cd357  VERSION.txt
           db0ce120ed5def0fd815a2cc082cb981ff77aaea5f6ba3e0589220a34dade027  app/build.gradle.kts
           f4b2f9eafa74aa77551f5423009cef1ee91bdac283488831bdd301b94f6dbc22  app/src/main/assets/p146/lesson.js
-          d637018f7798eab9a553464f73ec066e90b65b28d029ec2da01f44e00a6c1b29  app/src/main/assets/p146/live.html
+          8518a15c17b7d71a6821a1250c2a0abe5f434bdda80ae94180860801def595b0  app/src/main/assets/p146/live.html
           4a6a7340251b76bbf1531e0251895f550a2fc99c3552688d9ce9dce5edd24f8c  app/src/main/assets/p146/room.js
           95ac4efb13b2f78fe5199e690ba73fd4beff8830c5e0d13950973572dce80edc  app/src/main/assets/p146/live.js
           HASHES
